@@ -6,106 +6,106 @@
    "n": "Xavier Hutchinson",
    "p": "WR",
    "t": "HOU",
-   "c": 3570588,
+   "c": 3560956,
    "h": "BROCKSTARxD"
   },
   {
    "n": "Michael Mayer",
    "p": "TE",
    "t": "LV",
-   "c": 3397698,
+   "c": 3486204,
    "h": "Jbird531"
   },
   {
    "n": "Detroit Lions",
    "p": "DEF",
    "t": "DET",
-   "c": 2704329,
+   "c": 2763846,
    "h": null
-  },
-  {
-   "n": "Chimere Dike",
-   "p": "WR",
-   "t": "TEN",
-   "c": 2318364,
-   "h": "Jbird531"
   },
   {
    "n": "Pat Bryant",
    "p": "WR",
    "t": "DEN",
-   "c": 2170128,
+   "c": 2221128,
    "h": "Wallner"
   },
   {
-   "n": "Emmett Johnson",
-   "p": "RB",
-   "t": "KC",
-   "c": 2161305,
-   "h": "YoungBuck04"
-  },
-  {
-   "n": "Seth McGowan",
-   "p": "RB",
-   "t": "IND",
-   "c": 1944184,
+   "n": "Chimere Dike",
+   "p": "WR",
+   "t": "TEN",
+   "c": 2014821,
    "h": "Jbird531"
   },
   {
    "n": "Mark Andrews",
    "p": "TE",
    "t": "BAL",
-   "c": 1904130,
+   "c": 1977597,
    "h": "brettmn13"
+  },
+  {
+   "n": "Seth McGowan",
+   "p": "RB",
+   "t": "IND",
+   "c": 1912272,
+   "h": "Jbird531"
   },
   {
    "n": "Ryan Flournoy",
    "p": "WR",
    "t": "DAL",
-   "c": 1876592,
+   "c": 1899096,
    "h": "triccster"
   },
   {
    "n": "Elic Ayomanor",
    "p": "WR",
    "t": "TEN",
-   "c": 1655388,
+   "c": 1655644,
    "h": "butterygoop"
-  },
-  {
-   "n": "Justice Hill",
-   "p": "RB",
-   "t": "BAL",
-   "c": 1555488,
-   "h": "DMsourbeer"
   },
   {
    "n": "Cairo Santos",
    "p": "K",
    "t": "CHI",
-   "c": 1407133,
+   "c": 1487304,
    "h": null
+  },
+  {
+   "n": "Justice Hill",
+   "p": "RB",
+   "t": "BAL",
+   "c": 1480464,
+   "h": "DMsourbeer"
   },
   {
    "n": "Jordyn Tyson",
    "p": "WR",
    "t": "NO",
-   "c": 1363488,
+   "c": 1354088,
    "h": "Wallner"
   },
   {
    "n": "Jacory Croskey-Merritt",
    "p": "RB",
    "t": "WAS",
-   "c": 998829,
+   "c": 1049832,
    "h": "brettmn13"
   },
   {
    "n": "Bo Nix",
    "p": "QB",
    "t": "DEN",
-   "c": 953688,
+   "c": 976074,
    "h": "Wallner"
+  },
+  {
+   "n": "Chase McLaughlin",
+   "p": "K",
+   "t": "TB",
+   "c": 911256,
+   "h": null
   }
  ],
  "drop": [
@@ -113,106 +113,106 @@
    "n": "Corey Kiner",
    "p": "RB",
    "t": "NE",
-   "c": 2104710,
+   "c": 2120220,
    "h": "HillBillyWorm"
   },
   {
    "n": "Devin Singletary",
    "p": "RB",
    "t": "NYG",
-   "c": 1922895,
+   "c": 1864071,
    "h": "triccster"
-  },
-  {
-   "n": "Darren Waller",
-   "p": "TE",
-   "t": "CAR",
-   "c": 1125927,
-   "h": "butterygoop"
   },
   {
    "n": "Jason Myers",
    "p": "K",
    "t": "SEA",
-   "c": 1119735,
+   "c": 1157630,
    "h": null
+  },
+  {
+   "n": "Darren Waller",
+   "p": "TE",
+   "t": "CAR",
+   "c": 1143027,
+   "h": "butterygoop"
   },
   {
    "n": "Konata Mumpfield",
    "p": "WR",
    "t": "LAR",
-   "c": 1060866,
+   "c": 1035153,
    "h": "DMsourbeer"
   },
   {
    "n": "Jordan Addison",
    "p": "WR",
    "t": "MIN",
-   "c": 1005849,
+   "c": 1010763,
    "h": "Jbird531"
-  },
-  {
-   "n": "Tutu Atwell",
-   "p": "WR",
-   "t": "LAR",
-   "c": 970956,
-   "h": "triccster"
   },
   {
    "n": "Tyler Higbee",
    "p": "TE",
    "t": "LAR",
-   "c": 969714,
+   "c": 967779,
    "h": "YoungBuck04"
+  },
+  {
+   "n": "Tutu Atwell",
+   "p": "WR",
+   "t": "LAR",
+   "c": 964761,
+   "h": "triccster"
   },
   {
    "n": "New England Patriots",
    "p": "DEF",
    "t": "NE",
-   "c": 961723,
+   "c": 953365,
    "h": null
   },
   {
    "n": "Devaughn Vele",
    "p": "WR",
    "t": "NO",
-   "c": 943334,
+   "c": 920136,
    "h": "butterygoop"
-  },
-  {
-   "n": "Demarcus Robinson",
-   "p": "WR",
-   "t": "SF",
-   "c": 894072,
-   "h": "Thnu"
   },
   {
    "n": "Omar Cooper Jr.",
    "p": "WR",
    "t": "NYJ",
-   "c": 890032,
+   "c": 906952,
    "h": "Jbird531"
   },
   {
    "n": "Chris Rodriguez Jr.",
    "p": "RB",
    "t": "JAX",
-   "c": 885150,
+   "c": 890847,
    "h": "BROCKSTARxD"
+  },
+  {
+   "n": "Demarcus Robinson",
+   "p": "WR",
+   "t": "SF",
+   "c": 877980,
+   "h": "Thnu"
   },
   {
    "n": "Audric Estime",
    "p": "RB",
    "t": "NO",
-   "c": 843096,
+   "c": 810027,
    "h": "triccster"
   },
   {
-   "n": "Xavier Worthy",
-   "p": "WR",
-   "t": "KC",
-   "c": 727335,
-   "h": "BROCKSTARxD"
+   "n": "Baltimore Ravens",
+   "p": "DEF",
+   "t": "BAL",
+   "c": 727383,
+   "h": null
   }
  ]
 }

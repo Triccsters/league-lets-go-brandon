@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-21T13:15:46+00:00",
+ "generated": "2026-11-22T13:16:23+00:00",
  "season": 2026,
  "week": 11,
  "playoff": false,
@@ -7,7 +7,7 @@
   {
    "a": "DMsourbeer",
    "b": "Thnu",
-   "a_win": 81.1,
+   "a_win": 79.1,
    "rec": {
     "DMsourbeer": [
      5,
@@ -35,8 +35,8 @@
     ]
    },
    "proj": {
-    "DMsourbeer": 142.12,
-    "Thnu": 101.31
+    "DMsourbeer": 140.14,
+    "Thnu": 102.7
    },
    "h2h": {
     "DMsourbeer": 0,
@@ -50,29 +50,6 @@
     "Upset watch: {Thnu} is the underdog"
    ],
    "nfl": [
-    {
-     "headline": "Bucs QB Baker Mayfield hopes to play Sunday despite foot injury: 'I feel ready'",
-     "url": "https://www.espn.com/nfl/story/_/id/50533151/buccaneers-baker-mayfield-hopes-play-foot-injury",
-     "date": "2026-11-19",
-     "both": true,
-     "score": 17.0,
-     "touches": {
-      "DMsourbeer": [
-       {
-        "n": "Chris Godwin Jr.",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ],
-      "Thnu": [
-       {
-        "n": "Tez Johnson",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
     {
      "headline": "Jets QB Geno Smith suffers ankle injury, replaced by rookie Cade Klubnik",
      "url": "https://www.espn.com/nfl/story/_/id/50493391/jets-qb-geno-smith-suffers-ankle-injury-bills",
@@ -112,9 +89,9 @@
      }
     },
     {
-     "headline": "Rams' Puka Nacua has MCL surgery, likely done for regular season",
-     "url": "https://www.espn.com/nfl/story/_/id/50542028/rams-puka-nacua-needs-mcl-surgery-likely-done-season",
-     "date": "2026-11-20",
+     "headline": "Sources: Rams' Puka Nacua out 4-5 months after knee surgery, will miss playoffs",
+     "url": "https://www.espn.com/nfl/story/_/id/50556613/sources-rams-puka-nacua-4-5-months-knee-surgery",
+     "date": "2026-11-22",
      "both": true,
      "score": 16.0,
      "touches": {
@@ -129,6 +106,29 @@
        {
         "n": "Davante Adams",
         "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Cardinals rule out rookie Carson Beck, turn to 40-year-old Josh Johnson vs. Chiefs",
+     "url": "https://www.espn.com/nfl/story/_/id/50553035/cardinals-downgrade-qb-carson-beck-josh-johnson-set-start",
+     "date": "2026-11-21",
+     "both": true,
+     "score": 16.0,
+     "touches": {
+      "DMsourbeer": [
+       {
+        "n": "Carson Beck",
+        "p": "QB",
+        "how": "named"
+       }
+      ],
+      "Thnu": [
+       {
+        "n": "Jeremiyah Love",
+        "p": "RB",
         "how": "ripple"
        }
       ]
@@ -177,7 +177,7 @@
   {
    "a": "Jbird531",
    "b": "YoungBuck04",
-   "a_win": 40.5,
+   "a_win": 37.6,
    "rec": {
     "Jbird531": [
      1,
@@ -205,8 +205,8 @@
     ]
    },
    "proj": {
-    "Jbird531": 110.76,
-    "YoungBuck04": 121.87
+    "Jbird531": 110.05,
+    "YoungBuck04": 124.62
    },
    "h2h": {
     "Jbird531": 0,
@@ -257,6 +257,29 @@
        {
         "n": "Devin Neal",
         "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Steelers activate WR Roman Wilson off IR for Eagles game",
+     "url": "https://www.espn.com/nfl/story/_/id/50552701/sources-steelers-activate-wr-roman-wilson-ir-eagles-game",
+     "date": "2026-11-21",
+     "both": true,
+     "score": 17.0,
+     "touches": {
+      "Jbird531": [
+       {
+        "n": "Germie Bernard",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ],
+      "YoungBuck04": [
+       {
+        "n": "Aaron Rodgers",
+        "p": "QB",
         "how": "ripple"
        }
       ]
@@ -322,36 +345,13 @@
        }
       ]
      }
-    },
-    {
-     "headline": "Patriots QB Drake Maye has fractured fibula, sources say",
-     "url": "https://www.espn.com/nfl/story/_/id/50542578/patriots-qb-drake-maye-fractured-fibula-sources-say",
-     "date": "2026-11-20",
-     "both": true,
-     "score": 17.0,
-     "touches": {
-      "Jbird531": [
-       {
-        "n": "Drake Maye",
-        "p": "QB",
-        "how": "named"
-       }
-      ],
-      "YoungBuck04": [
-       {
-        "n": "Eli Raridon",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ]
-     }
     }
    ]
   },
   {
    "a": "TuanonStan",
    "b": "Wallner",
-   "a_win": 26.2,
+   "a_win": 27.4,
    "rec": {
     "TuanonStan": [
      7,
@@ -379,8 +379,8 @@
     ]
    },
    "proj": {
-    "TuanonStan": 112.82,
-    "Wallner": 142.25
+    "TuanonStan": 113.02,
+    "Wallner": 140.77
    },
    "h2h": {
     "TuanonStan": 4,
@@ -491,32 +491,9 @@
      }
     },
     {
-     "headline": "Back at practice again, Bengals QB Burrow optimistic he'll be at full strength",
-     "url": "https://www.espn.com/nfl/story/_/id/50544261/burrow-practices-again-full-strength-mnf",
-     "date": "2026-11-21",
-     "both": true,
-     "score": 16.0,
-     "touches": {
-      "TuanonStan": [
-       {
-        "n": "Samaje Perine",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ],
-      "Wallner": [
-       {
-        "n": "Chase Brown",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Rams' Puka Nacua has MCL surgery, likely done for regular season",
-     "url": "https://www.espn.com/nfl/story/_/id/50542028/rams-puka-nacua-needs-mcl-surgery-likely-done-season",
-     "date": "2026-11-20",
+     "headline": "Sources: Rams' Puka Nacua out 4-5 months after knee surgery, will miss playoffs",
+     "url": "https://www.espn.com/nfl/story/_/id/50556613/sources-rams-puka-nacua-4-5-months-knee-surgery",
+     "date": "2026-11-22",
      "both": true,
      "score": 16.0,
      "touches": {
@@ -555,13 +532,41 @@
        }
       ]
      }
+    },
+    {
+     "headline": "Cardinals rule out rookie Carson Beck, turn to 40-year-old Josh Johnson vs. Chiefs",
+     "url": "https://www.espn.com/nfl/story/_/id/50553035/cardinals-downgrade-qb-carson-beck-josh-johnson-set-start",
+     "date": "2026-11-21",
+     "both": true,
+     "score": 16.0,
+     "touches": {
+      "TuanonStan": [
+       {
+        "n": "Michael Wilson",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ],
+      "Wallner": [
+       {
+        "n": "Zonovan Knight",
+        "p": "RB",
+        "how": "ripple"
+       },
+       {
+        "n": "Tyler Allgeier",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
     }
    ]
   },
   {
    "a": "brettmn13",
    "b": "triccster",
-   "a_win": 29.8,
+   "a_win": 29.4,
    "rec": {
     "brettmn13": [
      3,
@@ -589,8 +594,8 @@
     ]
    },
    "proj": {
-    "brettmn13": 117.19,
-    "triccster": 141.72
+    "brettmn13": 116.76,
+    "triccster": 141.8
    },
    "h2h": {
     "brettmn13": 1,
@@ -671,23 +676,33 @@
      }
     },
     {
-     "headline": "Bucs QB Baker Mayfield hopes to play Sunday despite foot injury: 'I feel ready'",
-     "url": "https://www.espn.com/nfl/story/_/id/50533151/buccaneers-baker-mayfield-hopes-play-foot-injury",
-     "date": "2026-11-19",
+     "headline": "Kirk Cousins on pace to make history as 1st QB to play 18 regular-season games",
+     "url": "https://www.espn.com/nfl/story/_/id/50557919/vikings-qb-kirk-cousins-pace-make-nfl-history",
+     "date": "2026-11-22",
      "both": true,
-     "score": 17.0,
+     "score": 16.0,
      "touches": {
       "brettmn13": [
        {
-        "n": "Sean Tucker",
+        "n": "Myles Price",
+        "p": "WR",
+        "how": "ripple"
+       },
+       {
+        "n": "Carson Wentz",
+        "p": "QB",
+        "how": "ripple"
+       },
+       {
+        "n": "Jordan Mason",
         "p": "RB",
         "how": "ripple"
        }
       ],
       "triccster": [
        {
-        "n": "Bucky Irving",
-        "p": "RB",
+        "n": "Gavin Bartholomew",
+        "p": "TE",
         "how": "ripple"
        }
       ]
@@ -726,7 +741,7 @@
   {
    "a": "BROCKSTARxD",
    "b": "HillBillyWorm",
-   "a_win": 40.1,
+   "a_win": 38.8,
    "rec": {
     "BROCKSTARxD": [
      3,
@@ -754,8 +769,8 @@
     ]
    },
    "proj": {
-    "BROCKSTARxD": 126.98,
-    "HillBillyWorm": 138.55
+    "BROCKSTARxD": 126.03,
+    "HillBillyWorm": 139.18
    },
    "h2h": {
     "BROCKSTARxD": 0,
@@ -863,27 +878,27 @@
      }
     },
     {
-     "headline": "Bucs QB Baker Mayfield hopes to play Sunday despite foot injury: 'I feel ready'",
-     "url": "https://www.espn.com/nfl/story/_/id/50533151/buccaneers-baker-mayfield-hopes-play-foot-injury",
-     "date": "2026-11-19",
+     "headline": "Kirk Cousins on pace to make history as 1st QB to play 18 regular-season games",
+     "url": "https://www.espn.com/nfl/story/_/id/50557919/vikings-qb-kirk-cousins-pace-make-nfl-history",
+     "date": "2026-11-22",
      "both": true,
-     "score": 17.0,
+     "score": 16.0,
      "touches": {
       "BROCKSTARxD": [
        {
-        "n": "Baker Mayfield",
-        "p": "QB",
-        "how": "named"
-       },
-       {
-        "n": "Emeka Egbuka",
+        "n": "Odell Beckham Jr.",
         "p": "WR",
         "how": "ripple"
        }
       ],
       "HillBillyWorm": [
        {
-        "n": "Kenny Gainwell",
+        "n": "Tai Felton",
+        "p": "WR",
+        "how": "ripple"
+       },
+       {
+        "n": "Demond Claiborne",
         "p": "RB",
         "how": "ripple"
        }
@@ -895,7 +910,7 @@
   {
    "a": "butterygoop",
    "b": "Colt45Johnson",
-   "a_win": 57.6,
+   "a_win": 57.3,
    "rec": {
     "butterygoop": [
      9,
@@ -923,8 +938,8 @@
     ]
    },
    "proj": {
-    "butterygoop": 172.43,
-    "Colt45Johnson": 163.59
+    "butterygoop": 172.52,
+    "Colt45Johnson": 163.97
    },
    "h2h": {
     "butterygoop": 2,
@@ -946,6 +961,29 @@
    },
    "flags": [],
    "nfl": [
+    {
+     "headline": "Steelers activate WR Roman Wilson off IR for Eagles game",
+     "url": "https://www.espn.com/nfl/story/_/id/50552701/sources-steelers-activate-wr-roman-wilson-ir-eagles-game",
+     "date": "2026-11-21",
+     "both": true,
+     "score": 17.0,
+     "touches": {
+      "butterygoop": [
+       {
+        "n": "Jaylen Warren",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ],
+      "Colt45Johnson": [
+       {
+        "n": "Rico Dowdle",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
     {
      "headline": "Bears rule out CB Kyler Gordon; RB Kyle Monangai cleared to return",
      "url": "https://www.espn.com/nfl/story/_/id/50542720/bears-rule-cb-kyler-gordon-vs-saints",
@@ -1029,29 +1067,6 @@
        }
       ]
      }
-    },
-    {
-     "headline": "Jets QB Geno Smith (ankle) cleared to start vs. Chargers",
-     "url": "https://www.espn.com/nfl/story/_/id/50543665/jets-qb-geno-smith-ankle-cleared-start-vs-chargers",
-     "date": "2026-11-20",
-     "both": true,
-     "score": 16.0,
-     "touches": {
-      "butterygoop": [
-       {
-        "n": "Adonai Mitchell",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ],
-      "Colt45Johnson": [
-       {
-        "n": "Isaiah Davis",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ]
-     }
     }
    ]
   }
@@ -1059,6 +1074,6 @@
  "league_note": "",
  "byline": "",
  "note": "Win chances use each team's scoring this season, pulled toward last season while the sample is small.",
- "nfl_read_at": "2026-11-21T13:15+00:00",
+ "nfl_read_at": "2026-11-22T13:16+00:00",
  "nfl_note": "NFL headlines from ESPN that touch a player on either roster. A 'ripple' player was not in the headline; he plays on that NFL offence, so the story moves his value too."
 }
