@@ -1,10 +1,10 @@
 {
  "season": 2026,
- "through_week": 10,
+ "through_week": 11,
  "stale": false,
  "projections": true,
  "positions": true,
- "coverage": 0.984,
+ "coverage": 0.983,
  "teams": [
   {
    "weeks": [
@@ -137,13 +137,26 @@
       "WR": 46.5,
       "TE": 16.4
      }
+    },
+    {
+     "w": 11,
+     "proj": 161.83,
+     "act": 211.1,
+     "d": 49.27,
+     "unproj": [],
+     "pos": {
+      "QB": 55.8,
+      "RB": 89.1,
+      "WR": 46.3,
+      "TE": 19.9
+     }
     }
    ],
    "name": "Colt45Johnson",
-   "proj": 1593.36,
-   "act": 1744.74,
-   "d": 151.38,
-   "beat": 6,
+   "proj": 1755.19,
+   "act": 1955.84,
+   "d": 200.65,
+   "beat": 7,
    "missed": 4
   },
   {
@@ -282,296 +295,29 @@
       "WR": 75.4,
       "TE": 16.4
      }
+    },
+    {
+     "w": 11,
+     "proj": 84.39,
+     "act": 92.9,
+     "d": 8.51,
+     "unproj": [
+      "Matthew Stafford"
+     ],
+     "pos": {
+      "QB": 0.0,
+      "RB": 13.7,
+      "WR": 50.2,
+      "TE": 29.0
+     }
     }
    ],
    "name": "TuanonStan",
-   "proj": 1348.82,
-   "act": 1431.44,
-   "d": 82.62,
-   "beat": 7,
+   "proj": 1433.21,
+   "act": 1524.34,
+   "d": 91.13,
+   "beat": 8,
    "missed": 3
-  },
-  {
-   "weeks": [
-    {
-     "w": 1,
-     "proj": 167.35,
-     "act": 194.06,
-     "d": 26.71,
-     "unproj": [],
-     "pos": {
-      "QB": 34.66,
-      "RB": 47.7,
-      "WR": 70.4,
-      "TE": 41.3
-     }
-    },
-    {
-     "w": 2,
-     "proj": 165.55,
-     "act": 191.64,
-     "d": 26.09,
-     "unproj": [],
-     "pos": {
-      "QB": 56.84,
-      "RB": 25.7,
-      "WR": 66.8,
-      "TE": 42.3
-     }
-    },
-    {
-     "w": 3,
-     "proj": 168.95,
-     "act": 175.24,
-     "d": 6.29,
-     "unproj": [],
-     "pos": {
-      "QB": 30.14,
-      "RB": 46.9,
-      "WR": 68.3,
-      "TE": 29.9
-     }
-    },
-    {
-     "w": 4,
-     "proj": 166.95,
-     "act": 209.4,
-     "d": 42.45,
-     "unproj": [
-      "Saquon Barkley"
-     ],
-     "pos": {
-      "QB": 41.6,
-      "RB": 47.9,
-      "WR": 106.3,
-      "TE": 13.6
-     }
-    },
-    {
-     "w": 5,
-     "proj": 187.78,
-     "act": 189.04,
-     "d": 1.26,
-     "unproj": [],
-     "pos": {
-      "QB": 51.44,
-      "RB": 70.6,
-      "WR": 40.9,
-      "TE": 26.1
-     }
-    },
-    {
-     "w": 6,
-     "proj": 187.27,
-     "act": 143.98,
-     "d": -43.29,
-     "unproj": [],
-     "pos": {
-      "QB": 42.28,
-      "RB": 32.5,
-      "WR": 53.4,
-      "TE": 15.8
-     }
-    },
-    {
-     "w": 7,
-     "proj": 173.1,
-     "act": 169.92,
-     "d": -3.18,
-     "unproj": [],
-     "pos": {
-      "QB": 16.52,
-      "RB": 55.3,
-      "WR": 66.0,
-      "TE": 32.1
-     }
-    },
-    {
-     "w": 8,
-     "proj": 175.69,
-     "act": 136.16,
-     "d": -39.53,
-     "unproj": [],
-     "pos": {
-      "QB": 27.56,
-      "RB": 50.9,
-      "WR": 26.0,
-      "TE": 31.7
-     }
-    },
-    {
-     "w": 9,
-     "proj": 182.21,
-     "act": 182.42,
-     "d": 0.21,
-     "unproj": [],
-     "pos": {
-      "QB": 50.22,
-      "RB": 31.5,
-      "WR": 76.6,
-      "TE": 24.1
-     }
-    },
-    {
-     "w": 10,
-     "proj": 177.48,
-     "act": 143.48,
-     "d": -34.0,
-     "unproj": [],
-     "pos": {
-      "QB": 44.78,
-      "RB": 20.0,
-      "WR": 67.5,
-      "TE": 11.2
-     }
-    }
-   ],
-   "name": "butterygoop",
-   "proj": 1752.33,
-   "act": 1735.34,
-   "d": -16.99,
-   "beat": 6,
-   "missed": 4
-  },
-  {
-   "weeks": [
-    {
-     "w": 1,
-     "proj": 133.01,
-     "act": 134.34,
-     "d": 1.33,
-     "unproj": [],
-     "pos": {
-      "QB": 38.64,
-      "RB": 65.1,
-      "WR": 18.4,
-      "TE": 12.2
-     }
-    },
-    {
-     "w": 2,
-     "proj": 121.86,
-     "act": 110.46,
-     "d": -11.4,
-     "unproj": [],
-     "pos": {
-      "QB": 49.16,
-      "RB": 31.8,
-      "WR": 8.1,
-      "TE": 21.4
-     }
-    },
-    {
-     "w": 3,
-     "proj": 129.68,
-     "act": 136.16,
-     "d": 6.48,
-     "unproj": [],
-     "pos": {
-      "QB": 42.16,
-      "RB": 32.1,
-      "WR": 32.3,
-      "TE": 29.6
-     }
-    },
-    {
-     "w": 4,
-     "proj": 132.02,
-     "act": 117.92,
-     "d": -14.1,
-     "unproj": [],
-     "pos": {
-      "QB": 36.42,
-      "RB": 34.9,
-      "WR": 19.7,
-      "TE": 26.9
-     }
-    },
-    {
-     "w": 5,
-     "proj": 142.9,
-     "act": 128.68,
-     "d": -14.22,
-     "unproj": [],
-     "pos": {
-      "QB": 29.78,
-      "RB": 44.7,
-      "WR": 37.4,
-      "TE": 16.8
-     }
-    },
-    {
-     "w": 6,
-     "proj": 124.94,
-     "act": 98.36,
-     "d": -26.58,
-     "unproj": [],
-     "pos": {
-      "QB": 48.06,
-      "RB": 23.3,
-      "WR": 24.6,
-      "TE": 2.4
-     }
-    },
-    {
-     "w": 7,
-     "proj": 143.9,
-     "act": 149.94,
-     "d": 6.04,
-     "unproj": [],
-     "pos": {
-      "QB": 29.84,
-      "RB": 48.3,
-      "WR": 56.7,
-      "TE": 15.1
-     }
-    },
-    {
-     "w": 8,
-     "proj": 143.93,
-     "act": 153.74,
-     "d": 9.81,
-     "unproj": [],
-     "pos": {
-      "QB": 11.14,
-      "RB": 57.3,
-      "WR": 50.4,
-      "TE": 34.9
-     }
-    },
-    {
-     "w": 9,
-     "proj": 146.91,
-     "act": 136.96,
-     "d": -9.95,
-     "unproj": [],
-     "pos": {
-      "QB": 20.78,
-      "RB": 57.78,
-      "WR": 45.2,
-      "TE": 13.2
-     }
-    },
-    {
-     "w": 10,
-     "proj": 133.5,
-     "act": 167.6,
-     "d": 34.1,
-     "unproj": [],
-     "pos": {
-      "QB": 32.4,
-      "RB": 51.8,
-      "WR": 58.6,
-      "TE": 24.8
-     }
-    }
-   ],
-   "name": "triccster",
-   "proj": 1352.65,
-   "act": 1334.16,
-   "d": -18.49,
-   "beat": 5,
-   "missed": 5
   },
   {
    "weeks": [
@@ -708,14 +454,182 @@
       "WR": 60.0,
       "TE": 12.2
      }
+    },
+    {
+     "w": 11,
+     "proj": 124.28,
+     "act": 130.52,
+     "d": 6.24,
+     "unproj": [],
+     "pos": {
+      "QB": 30.72,
+      "RB": 31.5,
+      "WR": 63.0,
+      "TE": 5.3
+     }
     }
    ],
    "name": "YoungBuck04",
-   "proj": 1113.99,
-   "act": 1093.68,
-   "d": -20.31,
-   "beat": 4,
+   "proj": 1238.27,
+   "act": 1224.2,
+   "d": -14.07,
+   "beat": 5,
    "missed": 6
+  },
+  {
+   "weeks": [
+    {
+     "w": 1,
+     "proj": 167.35,
+     "act": 194.06,
+     "d": 26.71,
+     "unproj": [],
+     "pos": {
+      "QB": 34.66,
+      "RB": 47.7,
+      "WR": 70.4,
+      "TE": 41.3
+     }
+    },
+    {
+     "w": 2,
+     "proj": 165.55,
+     "act": 191.64,
+     "d": 26.09,
+     "unproj": [],
+     "pos": {
+      "QB": 56.84,
+      "RB": 25.7,
+      "WR": 66.8,
+      "TE": 42.3
+     }
+    },
+    {
+     "w": 3,
+     "proj": 168.95,
+     "act": 175.24,
+     "d": 6.29,
+     "unproj": [],
+     "pos": {
+      "QB": 30.14,
+      "RB": 46.9,
+      "WR": 68.3,
+      "TE": 29.9
+     }
+    },
+    {
+     "w": 4,
+     "proj": 166.95,
+     "act": 209.4,
+     "d": 42.45,
+     "unproj": [
+      "Saquon Barkley"
+     ],
+     "pos": {
+      "QB": 41.6,
+      "RB": 47.9,
+      "WR": 106.3,
+      "TE": 13.6
+     }
+    },
+    {
+     "w": 5,
+     "proj": 187.78,
+     "act": 189.04,
+     "d": 1.26,
+     "unproj": [],
+     "pos": {
+      "QB": 51.44,
+      "RB": 70.6,
+      "WR": 40.9,
+      "TE": 26.1
+     }
+    },
+    {
+     "w": 6,
+     "proj": 187.27,
+     "act": 143.98,
+     "d": -43.29,
+     "unproj": [],
+     "pos": {
+      "QB": 42.28,
+      "RB": 32.5,
+      "WR": 53.4,
+      "TE": 15.8
+     }
+    },
+    {
+     "w": 7,
+     "proj": 173.1,
+     "act": 169.92,
+     "d": -3.18,
+     "unproj": [],
+     "pos": {
+      "QB": 16.52,
+      "RB": 55.3,
+      "WR": 66.0,
+      "TE": 32.1
+     }
+    },
+    {
+     "w": 8,
+     "proj": 175.69,
+     "act": 136.16,
+     "d": -39.53,
+     "unproj": [],
+     "pos": {
+      "QB": 27.56,
+      "RB": 50.9,
+      "WR": 26.0,
+      "TE": 31.7
+     }
+    },
+    {
+     "w": 9,
+     "proj": 182.21,
+     "act": 182.42,
+     "d": 0.21,
+     "unproj": [],
+     "pos": {
+      "QB": 50.22,
+      "RB": 31.5,
+      "WR": 76.6,
+      "TE": 24.1
+     }
+    },
+    {
+     "w": 10,
+     "proj": 177.48,
+     "act": 143.48,
+     "d": -34.0,
+     "unproj": [],
+     "pos": {
+      "QB": 44.78,
+      "RB": 20.0,
+      "WR": 67.5,
+      "TE": 11.2
+     }
+    },
+    {
+     "w": 11,
+     "proj": 176.68,
+     "act": 172.32,
+     "d": -4.36,
+     "unproj": [],
+     "pos": {
+      "QB": 35.62,
+      "RB": 42.5,
+      "WR": 64.2,
+      "TE": 30.0
+     }
+    }
+   ],
+   "name": "butterygoop",
+   "proj": 1929.01,
+   "act": 1907.66,
+   "d": -21.35,
+   "beat": 6,
+   "missed": 5
   },
   {
    "weeks": [
@@ -857,154 +771,184 @@
       "WR": 8.1,
       "TE": 8.2
      }
+    },
+    {
+     "w": 11,
+     "proj": 56.32,
+     "act": 65.42,
+     "d": 9.1,
+     "unproj": [
+      "Woody Marks",
+      "Brock Bowers",
+      "Demarcus Robinson"
+     ],
+     "pos": {
+      "QB": 21.22,
+      "RB": 22.3,
+      "WR": 17.0,
+      "TE": 4.9
+     }
     }
    ],
    "name": "Thnu",
-   "proj": 1166.15,
-   "act": 1133.14,
-   "d": -33.01,
-   "beat": 5,
+   "proj": 1222.47,
+   "act": 1198.56,
+   "d": -23.91,
+   "beat": 6,
    "missed": 5
   },
   {
    "weeks": [
     {
      "w": 1,
-     "proj": 137.44,
-     "act": 146.82,
-     "d": 9.38,
+     "proj": 133.01,
+     "act": 134.34,
+     "d": 1.33,
      "unproj": [],
      "pos": {
-      "QB": 51.52,
-      "RB": 55.0,
-      "WR": 24.4,
-      "TE": 15.9
+      "QB": 38.64,
+      "RB": 65.1,
+      "WR": 18.4,
+      "TE": 12.2
      }
     },
     {
      "w": 2,
-     "proj": 142.82,
-     "act": 110.78,
-     "d": -32.04,
+     "proj": 121.86,
+     "act": 110.46,
+     "d": -11.4,
      "unproj": [],
      "pos": {
-      "QB": 14.88,
-      "RB": 29.3,
-      "WR": 54.0,
-      "TE": 12.6
+      "QB": 49.16,
+      "RB": 31.8,
+      "WR": 8.1,
+      "TE": 21.4
      }
     },
     {
      "w": 3,
-     "proj": 141.92,
-     "act": 162.82,
-     "d": 20.9,
+     "proj": 129.68,
+     "act": 136.16,
+     "d": 6.48,
      "unproj": [],
      "pos": {
-      "QB": 34.52,
-      "RB": 52.5,
-      "WR": 49.5,
-      "TE": 26.3
+      "QB": 42.16,
+      "RB": 32.1,
+      "WR": 32.3,
+      "TE": 29.6
      }
     },
     {
      "w": 4,
-     "proj": 146.21,
-     "act": 179.7,
-     "d": 33.49,
+     "proj": 132.02,
+     "act": 117.92,
+     "d": -14.1,
      "unproj": [],
      "pos": {
-      "QB": 27.4,
-      "RB": 38.8,
-      "WR": 98.6,
-      "TE": 14.9
+      "QB": 36.42,
+      "RB": 34.9,
+      "WR": 19.7,
+      "TE": 26.9
      }
     },
     {
      "w": 5,
-     "proj": 140.16,
-     "act": 102.54,
-     "d": -37.62,
+     "proj": 142.9,
+     "act": 128.68,
+     "d": -14.22,
      "unproj": [],
      "pos": {
-      "QB": 31.04,
-      "RB": 28.1,
-      "WR": 35.8,
-      "TE": 7.6
+      "QB": 29.78,
+      "RB": 44.7,
+      "WR": 37.4,
+      "TE": 16.8
      }
     },
     {
      "w": 6,
-     "proj": 144.94,
-     "act": 142.06,
-     "d": -2.88,
+     "proj": 124.94,
+     "act": 98.36,
+     "d": -26.58,
      "unproj": [],
      "pos": {
-      "QB": 41.36,
-      "RB": 46.6,
-      "WR": 42.2,
-      "TE": 11.9
+      "QB": 48.06,
+      "RB": 23.3,
+      "WR": 24.6,
+      "TE": 2.4
      }
     },
     {
      "w": 7,
-     "proj": 141.33,
-     "act": 107.42,
-     "d": -33.91,
+     "proj": 143.9,
+     "act": 149.94,
+     "d": 6.04,
      "unproj": [],
      "pos": {
-      "QB": 22.12,
-      "RB": 30.2,
-      "WR": 52.9,
-      "TE": 2.2
+      "QB": 29.84,
+      "RB": 48.3,
+      "WR": 56.7,
+      "TE": 15.1
      }
     },
     {
      "w": 8,
-     "proj": 151.52,
-     "act": 163.08,
-     "d": 11.56,
+     "proj": 143.93,
+     "act": 153.74,
+     "d": 9.81,
      "unproj": [],
      "pos": {
-      "QB": 32.38,
-      "RB": 43.4,
-      "WR": 78.8,
-      "TE": 8.5
+      "QB": 11.14,
+      "RB": 57.3,
+      "WR": 50.4,
+      "TE": 34.9
      }
     },
     {
      "w": 9,
-     "proj": 148.48,
-     "act": 153.74,
-     "d": 5.26,
+     "proj": 146.91,
+     "act": 136.96,
+     "d": -9.95,
      "unproj": [],
      "pos": {
-      "QB": 30.34,
-      "RB": 46.4,
-      "WR": 71.8,
-      "TE": 5.2
+      "QB": 20.78,
+      "RB": 57.78,
+      "WR": 45.2,
+      "TE": 13.2
      }
     },
     {
      "w": 10,
-     "proj": 141.37,
-     "act": 129.08,
-     "d": -12.29,
+     "proj": 133.5,
+     "act": 167.6,
+     "d": 34.1,
      "unproj": [],
      "pos": {
-      "QB": 27.78,
-      "RB": 61.3,
-      "WR": 30.1,
-      "TE": 9.9
+      "QB": 32.4,
+      "RB": 51.8,
+      "WR": 58.6,
+      "TE": 24.8
+     }
+    },
+    {
+     "w": 11,
+     "proj": 152.33,
+     "act": 134.34,
+     "d": -17.99,
+     "unproj": [],
+     "pos": {
+      "QB": 35.64,
+      "RB": 76.8,
+      "WR": 19.3,
+      "TE": 2.6
      }
     }
    ],
-   "name": "HillBillyWorm",
-   "proj": 1436.19,
-   "act": 1398.04,
-   "d": -38.15,
+   "name": "triccster",
+   "proj": 1504.98,
+   "act": 1468.5,
+   "d": -36.48,
    "beat": 5,
-   "missed": 5
+   "missed": 6
   },
   {
    "weeks": [
@@ -1137,299 +1081,179 @@
       "WR": 48.56,
       "TE": 6.0
      }
+    },
+    {
+     "w": 11,
+     "proj": 125.66,
+     "act": 125.98,
+     "d": 0.32,
+     "unproj": [],
+     "pos": {
+      "QB": 40.28,
+      "RB": 33.2,
+      "WR": 24.1,
+      "TE": 28.4
+     }
     }
    ],
    "name": "BROCKSTARxD",
-   "proj": 1264.93,
-   "act": 1219.12,
-   "d": -45.81,
-   "beat": 2,
+   "proj": 1390.59,
+   "act": 1345.1,
+   "d": -45.49,
+   "beat": 3,
    "missed": 8
   },
   {
    "weeks": [
     {
      "w": 1,
-     "proj": 149.67,
-     "act": 149.7,
-     "d": 0.03,
+     "proj": 137.44,
+     "act": 146.82,
+     "d": 9.38,
      "unproj": [],
      "pos": {
-      "QB": 27.4,
-      "RB": 57.7,
-      "WR": 44.1,
-      "TE": 20.5
+      "QB": 51.52,
+      "RB": 55.0,
+      "WR": 24.4,
+      "TE": 15.9
      }
     },
     {
      "w": 2,
-     "proj": 152.2,
-     "act": 142.32,
-     "d": -9.88,
+     "proj": 142.82,
+     "act": 110.78,
+     "d": -32.04,
      "unproj": [],
      "pos": {
-      "QB": 30.92,
-      "RB": 40.4,
-      "WR": 60.2,
-      "TE": 10.8
+      "QB": 14.88,
+      "RB": 29.3,
+      "WR": 54.0,
+      "TE": 12.6
      }
     },
     {
      "w": 3,
-     "proj": 159.21,
-     "act": 150.78,
-     "d": -8.43,
+     "proj": 141.92,
+     "act": 162.82,
+     "d": 20.9,
      "unproj": [],
      "pos": {
-      "QB": 45.58,
-      "RB": 18.1,
-      "WR": 83.3,
-      "TE": 3.8
+      "QB": 34.52,
+      "RB": 52.5,
+      "WR": 49.5,
+      "TE": 26.3
      }
     },
     {
      "w": 4,
-     "proj": 165.61,
-     "act": 113.74,
-     "d": -51.87,
+     "proj": 146.21,
+     "act": 179.7,
+     "d": 33.49,
      "unproj": [],
      "pos": {
-      "QB": 32.44,
-      "RB": 41.8,
-      "WR": 37.3,
+      "QB": 27.4,
+      "RB": 38.8,
+      "WR": 98.6,
+      "TE": 14.9
+     }
+    },
+    {
+     "w": 5,
+     "proj": 140.16,
+     "act": 102.54,
+     "d": -37.62,
+     "unproj": [],
+     "pos": {
+      "QB": 31.04,
+      "RB": 28.1,
+      "WR": 35.8,
+      "TE": 7.6
+     }
+    },
+    {
+     "w": 6,
+     "proj": 144.94,
+     "act": 142.06,
+     "d": -2.88,
+     "unproj": [],
+     "pos": {
+      "QB": 41.36,
+      "RB": 46.6,
+      "WR": 42.2,
+      "TE": 11.9
+     }
+    },
+    {
+     "w": 7,
+     "proj": 141.33,
+     "act": 107.42,
+     "d": -33.91,
+     "unproj": [],
+     "pos": {
+      "QB": 22.12,
+      "RB": 30.2,
+      "WR": 52.9,
       "TE": 2.2
      }
     },
     {
-     "w": 5,
-     "proj": 144.47,
-     "act": 170.86,
-     "d": 26.39,
-     "unproj": [],
-     "pos": {
-      "QB": 29.96,
-      "RB": 17.2,
-      "WR": 81.6,
-      "TE": 42.1
-     }
-    },
-    {
-     "w": 6,
-     "proj": 149.99,
-     "act": 118.88,
-     "d": -31.11,
-     "unproj": [],
-     "pos": {
-      "QB": 16.88,
-      "RB": 25.9,
-      "WR": 34.9,
-      "TE": 41.2
-     }
-    },
-    {
-     "w": 7,
-     "proj": 132.06,
-     "act": 129.0,
-     "d": -3.06,
-     "unproj": [],
-     "pos": {
-      "QB": 41.3,
-      "RB": 36.7,
-      "WR": 34.5,
-      "TE": 16.5
-     }
-    },
-    {
      "w": 8,
-     "proj": 129.33,
-     "act": 132.88,
-     "d": 3.55,
+     "proj": 151.52,
+     "act": 163.08,
+     "d": 11.56,
      "unproj": [],
      "pos": {
-      "QB": 18.28,
-      "RB": 57.8,
-      "WR": 36.2,
-      "TE": 20.6
+      "QB": 32.38,
+      "RB": 43.4,
+      "WR": 78.8,
+      "TE": 8.5
      }
     },
     {
      "w": 9,
-     "proj": 136.81,
-     "act": 101.48,
-     "d": -35.33,
+     "proj": 148.48,
+     "act": 153.74,
+     "d": 5.26,
      "unproj": [],
      "pos": {
-      "QB": 16.38,
-      "RB": 25.5,
-      "WR": 33.5,
-      "TE": 26.1
+      "QB": 30.34,
+      "RB": 46.4,
+      "WR": 71.8,
+      "TE": 5.2
      }
     },
     {
      "w": 10,
-     "proj": 116.97,
-     "act": 138.9,
-     "d": 21.93,
-     "unproj": [
-      "Joe Fagnano"
-     ],
+     "proj": 141.37,
+     "act": 129.08,
+     "d": -12.29,
+     "unproj": [],
      "pos": {
-      "QB": 0.0,
-      "RB": 41.0,
-      "WR": 57.9,
-      "TE": 40.0
+      "QB": 27.78,
+      "RB": 61.3,
+      "WR": 30.1,
+      "TE": 9.9
+     }
+    },
+    {
+     "w": 11,
+     "proj": 134.58,
+     "act": 110.38,
+     "d": -24.2,
+     "unproj": [],
+     "pos": {
+      "QB": 28.08,
+      "RB": 24.6,
+      "WR": 40.1,
+      "TE": 17.6
      }
     }
    ],
-   "name": "Wallner",
-   "proj": 1436.32,
-   "act": 1348.54,
-   "d": -87.78,
-   "beat": 4,
-   "missed": 6
-  },
-  {
-   "weeks": [
-    {
-     "w": 1,
-     "proj": 134.12,
-     "act": 132.16,
-     "d": -1.96,
-     "unproj": [],
-     "pos": {
-      "QB": 34.36,
-      "RB": 71.4,
-      "WR": 15.5,
-      "TE": 10.9
-     }
-    },
-    {
-     "w": 2,
-     "proj": 139.65,
-     "act": 109.16,
-     "d": -30.49,
-     "unproj": [],
-     "pos": {
-      "QB": 19.06,
-      "RB": 43.0,
-      "WR": 33.2,
-      "TE": 13.9
-     }
-    },
-    {
-     "w": 3,
-     "proj": 130.46,
-     "act": 117.46,
-     "d": -13.0,
-     "unproj": [],
-     "pos": {
-      "QB": 20.76,
-      "RB": 38.0,
-      "WR": 51.8,
-      "TE": 6.9
-     }
-    },
-    {
-     "w": 4,
-     "proj": 118.08,
-     "act": 141.16,
-     "d": 23.08,
-     "unproj": [
-      "Ja'Marr Chase"
-     ],
-     "pos": {
-      "QB": 41.46,
-      "RB": 29.3,
-      "WR": 54.2,
-      "TE": 16.2
-     }
-    },
-    {
-     "w": 5,
-     "proj": 124.49,
-     "act": 110.32,
-     "d": -14.17,
-     "unproj": [],
-     "pos": {
-      "QB": 43.62,
-      "RB": 51.1,
-      "WR": 9.8,
-      "TE": 5.8
-     }
-    },
-    {
-     "w": 6,
-     "proj": 120.92,
-     "act": 120.98,
-     "d": 0.06,
-     "unproj": [],
-     "pos": {
-      "QB": 29.48,
-      "RB": 54.8,
-      "WR": 34.8,
-      "TE": 1.9
-     }
-    },
-    {
-     "w": 7,
-     "proj": 125.32,
-     "act": 135.14,
-     "d": 9.82,
-     "unproj": [],
-     "pos": {
-      "QB": 32.44,
-      "RB": 78.0,
-      "WR": 17.9,
-      "TE": 6.8
-     }
-    },
-    {
-     "w": 8,
-     "proj": 128.86,
-     "act": 110.74,
-     "d": -18.12,
-     "unproj": [],
-     "pos": {
-      "QB": 26.34,
-      "RB": 68.3,
-      "WR": 10.2,
-      "TE": 5.9
-     }
-    },
-    {
-     "w": 9,
-     "proj": 123.21,
-     "act": 49.28,
-     "d": -73.93,
-     "unproj": [],
-     "pos": {
-      "QB": 18.38,
-      "RB": 17.0,
-      "WR": 10.0,
-      "TE": 3.9
-     }
-    },
-    {
-     "w": 10,
-     "proj": 83.71,
-     "act": 113.66,
-     "d": 29.95,
-     "unproj": [
-      "Malik Willis"
-     ],
-     "pos": {
-      "QB": 22.76,
-      "RB": 39.2,
-      "WR": 31.5,
-      "TE": 20.2
-     }
-    }
-   ],
-   "name": "brettmn13",
-   "proj": 1228.82,
-   "act": 1140.06,
-   "d": -88.76,
-   "beat": 4,
+   "name": "HillBillyWorm",
+   "proj": 1570.77,
+   "act": 1508.42,
+   "d": -62.35,
+   "beat": 5,
    "missed": 6
   },
   {
@@ -1569,13 +1393,183 @@
       "WR": 15.2,
       "TE": 8.2
      }
+    },
+    {
+     "w": 11,
+     "proj": 109.28,
+     "act": 102.1,
+     "d": -7.18,
+     "unproj": [],
+     "pos": {
+      "QB": 38.1,
+      "RB": 17.7,
+      "WR": 27.3,
+      "TE": 19.0
+     }
     }
    ],
    "name": "Jbird531",
-   "proj": 1135.0,
-   "act": 1042.64,
-   "d": -92.36,
+   "proj": 1244.28,
+   "act": 1144.74,
+   "d": -99.54,
    "beat": 3,
+   "missed": 8
+  },
+  {
+   "weeks": [
+    {
+     "w": 1,
+     "proj": 134.12,
+     "act": 132.16,
+     "d": -1.96,
+     "unproj": [],
+     "pos": {
+      "QB": 34.36,
+      "RB": 71.4,
+      "WR": 15.5,
+      "TE": 10.9
+     }
+    },
+    {
+     "w": 2,
+     "proj": 139.65,
+     "act": 109.16,
+     "d": -30.49,
+     "unproj": [],
+     "pos": {
+      "QB": 19.06,
+      "RB": 43.0,
+      "WR": 33.2,
+      "TE": 13.9
+     }
+    },
+    {
+     "w": 3,
+     "proj": 130.46,
+     "act": 117.46,
+     "d": -13.0,
+     "unproj": [],
+     "pos": {
+      "QB": 20.76,
+      "RB": 38.0,
+      "WR": 51.8,
+      "TE": 6.9
+     }
+    },
+    {
+     "w": 4,
+     "proj": 118.08,
+     "act": 141.16,
+     "d": 23.08,
+     "unproj": [
+      "Ja'Marr Chase"
+     ],
+     "pos": {
+      "QB": 41.46,
+      "RB": 29.3,
+      "WR": 54.2,
+      "TE": 16.2
+     }
+    },
+    {
+     "w": 5,
+     "proj": 124.49,
+     "act": 110.32,
+     "d": -14.17,
+     "unproj": [],
+     "pos": {
+      "QB": 43.62,
+      "RB": 51.1,
+      "WR": 9.8,
+      "TE": 5.8
+     }
+    },
+    {
+     "w": 6,
+     "proj": 120.92,
+     "act": 120.98,
+     "d": 0.06,
+     "unproj": [],
+     "pos": {
+      "QB": 29.48,
+      "RB": 54.8,
+      "WR": 34.8,
+      "TE": 1.9
+     }
+    },
+    {
+     "w": 7,
+     "proj": 125.32,
+     "act": 135.14,
+     "d": 9.82,
+     "unproj": [],
+     "pos": {
+      "QB": 32.44,
+      "RB": 78.0,
+      "WR": 17.9,
+      "TE": 6.8
+     }
+    },
+    {
+     "w": 8,
+     "proj": 128.86,
+     "act": 110.74,
+     "d": -18.12,
+     "unproj": [],
+     "pos": {
+      "QB": 26.34,
+      "RB": 68.3,
+      "WR": 10.2,
+      "TE": 5.9
+     }
+    },
+    {
+     "w": 9,
+     "proj": 123.21,
+     "act": 49.28,
+     "d": -73.93,
+     "unproj": [],
+     "pos": {
+      "QB": 18.38,
+      "RB": 17.0,
+      "WR": 10.0,
+      "TE": 3.9
+     }
+    },
+    {
+     "w": 10,
+     "proj": 83.71,
+     "act": 113.66,
+     "d": 29.95,
+     "unproj": [
+      "Malik Willis"
+     ],
+     "pos": {
+      "QB": 22.76,
+      "RB": 39.2,
+      "WR": 31.5,
+      "TE": 20.2
+     }
+    },
+    {
+     "w": 11,
+     "proj": 114.42,
+     "act": 89.92,
+     "d": -24.5,
+     "unproj": [],
+     "pos": {
+      "QB": 34.02,
+      "RB": 40.0,
+      "WR": 11.5,
+      "TE": 4.4
+     }
+    }
+   ],
+   "name": "brettmn13",
+   "proj": 1343.24,
+   "act": 1229.98,
+   "d": -113.26,
+   "beat": 4,
    "missed": 7
   },
   {
@@ -1709,17 +1703,196 @@
       "WR": 47.3,
       "TE": 12.4
      }
+    },
+    {
+     "w": 11,
+     "proj": 148.73,
+     "act": 144.6,
+     "d": -4.13,
+     "unproj": [],
+     "pos": {
+      "QB": 44.4,
+      "RB": 32.6,
+      "WR": 40.2,
+      "TE": 27.4
+     }
     }
    ],
    "name": "DMsourbeer",
-   "proj": 1374.69,
-   "act": 1252.7,
-   "d": -121.99,
+   "proj": 1523.42,
+   "act": 1397.3,
+   "d": -126.12,
    "beat": 4,
-   "missed": 6
+   "missed": 7
+  },
+  {
+   "weeks": [
+    {
+     "w": 1,
+     "proj": 149.67,
+     "act": 149.7,
+     "d": 0.03,
+     "unproj": [],
+     "pos": {
+      "QB": 27.4,
+      "RB": 57.7,
+      "WR": 44.1,
+      "TE": 20.5
+     }
+    },
+    {
+     "w": 2,
+     "proj": 152.2,
+     "act": 142.32,
+     "d": -9.88,
+     "unproj": [],
+     "pos": {
+      "QB": 30.92,
+      "RB": 40.4,
+      "WR": 60.2,
+      "TE": 10.8
+     }
+    },
+    {
+     "w": 3,
+     "proj": 159.21,
+     "act": 150.78,
+     "d": -8.43,
+     "unproj": [],
+     "pos": {
+      "QB": 45.58,
+      "RB": 18.1,
+      "WR": 83.3,
+      "TE": 3.8
+     }
+    },
+    {
+     "w": 4,
+     "proj": 165.61,
+     "act": 113.74,
+     "d": -51.87,
+     "unproj": [],
+     "pos": {
+      "QB": 32.44,
+      "RB": 41.8,
+      "WR": 37.3,
+      "TE": 2.2
+     }
+    },
+    {
+     "w": 5,
+     "proj": 144.47,
+     "act": 170.86,
+     "d": 26.39,
+     "unproj": [],
+     "pos": {
+      "QB": 29.96,
+      "RB": 17.2,
+      "WR": 81.6,
+      "TE": 42.1
+     }
+    },
+    {
+     "w": 6,
+     "proj": 149.99,
+     "act": 118.88,
+     "d": -31.11,
+     "unproj": [],
+     "pos": {
+      "QB": 16.88,
+      "RB": 25.9,
+      "WR": 34.9,
+      "TE": 41.2
+     }
+    },
+    {
+     "w": 7,
+     "proj": 132.06,
+     "act": 129.0,
+     "d": -3.06,
+     "unproj": [],
+     "pos": {
+      "QB": 41.3,
+      "RB": 36.7,
+      "WR": 34.5,
+      "TE": 16.5
+     }
+    },
+    {
+     "w": 8,
+     "proj": 129.33,
+     "act": 132.88,
+     "d": 3.55,
+     "unproj": [],
+     "pos": {
+      "QB": 18.28,
+      "RB": 57.8,
+      "WR": 36.2,
+      "TE": 20.6
+     }
+    },
+    {
+     "w": 9,
+     "proj": 136.81,
+     "act": 101.48,
+     "d": -35.33,
+     "unproj": [],
+     "pos": {
+      "QB": 16.38,
+      "RB": 25.5,
+      "WR": 33.5,
+      "TE": 26.1
+     }
+    },
+    {
+     "w": 10,
+     "proj": 116.97,
+     "act": 138.9,
+     "d": 21.93,
+     "unproj": [
+      "Joe Fagnano"
+     ],
+     "pos": {
+      "QB": 0.0,
+      "RB": 41.0,
+      "WR": 57.9,
+      "TE": 40.0
+     }
+    },
+    {
+     "w": 11,
+     "proj": 140.56,
+     "act": 84.34,
+     "d": -56.22,
+     "unproj": [],
+     "pos": {
+      "QB": 17.84,
+      "RB": 15.3,
+      "WR": 46.2,
+      "TE": 5.0
+     }
+    }
+   ],
+   "name": "Wallner",
+   "proj": 1576.88,
+   "act": 1432.88,
+   "d": -144.0,
+   "beat": 4,
+   "missed": 7
   }
  ],
  "surprises": [
+  {
+   "w": 11,
+   "h": "BROCKSTARxD",
+   "pos": "TE",
+   "kind": "breakout",
+   "pts": 28.4,
+   "avg": 12.18,
+   "league": 18.65,
+   "rank": 4,
+   "of": 12
+  },
   {
    "w": 10,
    "h": "YoungBuck04",
@@ -1932,168 +2105,155 @@
  ],
  "week_best": [
   {
-   "w": 10,
-   "h": "TuanonStan",
-   "n": "George Pickens",
-   "p": "WR",
-   "proj": 13.53,
-   "act": 43.5,
-   "d": 29.97
-  },
-  {
-   "w": 10,
-   "h": "BROCKSTARxD",
-   "n": "Christian McCaffrey",
+   "w": 11,
+   "h": "triccster",
+   "n": "Jonah Coleman",
    "p": "RB",
-   "proj": 22.36,
-   "act": 46.3,
-   "d": 23.94
+   "proj": 17.3,
+   "act": 34.9,
+   "d": 17.6
   },
   {
-   "w": 10,
-   "h": "Colt45Johnson",
-   "n": "Jahmyr Gibbs",
-   "p": "RB",
-   "proj": 24.45,
-   "act": 44.2,
-   "d": 19.75
-  },
-  {
-   "w": 10,
+   "w": 11,
    "h": "Colt45Johnson",
    "n": "Dak Prescott",
    "p": "QB",
-   "proj": 17.87,
-   "act": 35.42,
-   "d": 17.55
+   "proj": 20.4,
+   "act": 35.9,
+   "d": 15.5
   },
   {
-   "w": 10,
-   "h": "YoungBuck04",
-   "n": "Emmett Johnson",
+   "w": 11,
+   "h": "Colt45Johnson",
+   "n": "Ashton Jeanty",
    "p": "RB",
-   "proj": 16.59,
-   "act": 34.1,
-   "d": 17.51
+   "proj": 12.54,
+   "act": 27.9,
+   "d": 15.36
   },
   {
-   "w": 10,
-   "h": "Wallner",
-   "n": "Isaiah Likely",
+   "w": 11,
+   "h": "BROCKSTARxD",
+   "n": "Travis Kelce",
    "p": "TE",
-   "proj": 14.51,
-   "act": 31.2,
-   "d": 16.69
+   "proj": 15.11,
+   "act": 28.4,
+   "d": 13.29
   },
   {
-   "w": 10,
-   "h": "DMsourbeer",
-   "n": "Patrick Mahomes",
+   "w": 11,
+   "h": "YoungBuck04",
+   "n": "Antonio Williams",
+   "p": "WR",
+   "proj": 8.26,
+   "act": 21.2,
+   "d": 12.94
+  },
+  {
+   "w": 11,
+   "h": "Jbird531",
+   "n": "Fernando Mendoza",
    "p": "QB",
-   "proj": 19.56,
-   "act": 35.42,
-   "d": 15.86
+   "proj": 11.71,
+   "act": 23.88,
+   "d": 12.17
   },
   {
-   "w": 10,
+   "w": 11,
+   "h": "TuanonStan",
+   "n": "DJ Moore",
+   "p": "WR",
+   "proj": 12.87,
+   "act": 23.1,
+   "d": 10.23
+  },
+  {
+   "w": 11,
    "h": "Colt45Johnson",
    "n": "Chuba Hubbard",
    "p": "RB",
-   "proj": 19.08,
-   "act": 34.2,
-   "d": 15.12
+   "proj": 16.4,
+   "act": 26.0,
+   "d": 9.6
   }
  ],
  "week_worst": [
   {
-   "w": 10,
-   "h": "Jbird531",
-   "n": "Drake Maye",
-   "p": "QB",
-   "proj": 22.84,
-   "act": 3.02,
-   "d": -19.82
-  },
-  {
-   "w": 10,
-   "h": "Thnu",
-   "n": "Brock Bowers",
-   "p": "TE",
-   "proj": 17.99,
-   "act": 4.8,
-   "d": -13.19
-  },
-  {
-   "w": 10,
-   "h": "Jbird531",
-   "n": "Tyler Warren",
-   "p": "TE",
-   "proj": 15.49,
-   "act": 3.4,
-   "d": -12.09
-  },
-  {
-   "w": 10,
-   "h": "butterygoop",
-   "n": "Kyren Williams",
-   "p": "RB",
-   "proj": 16.91,
-   "act": 5.2,
-   "d": -11.71
-  },
-  {
-   "w": 10,
-   "h": "butterygoop",
-   "n": "Javonte Williams",
-   "p": "RB",
-   "proj": 17.35,
-   "act": 6.7,
-   "d": -10.65
-  },
-  {
-   "w": 10,
-   "h": "butterygoop",
-   "n": "Chris Olave",
+   "w": 11,
+   "h": "triccster",
+   "n": "Ja'Marr Chase",
    "p": "WR",
-   "proj": 16.09,
-   "act": 6.0,
+   "proj": 22.01,
+   "act": 8.1,
+   "d": -13.91
+  },
+  {
+   "w": 11,
+   "h": "Wallner",
+   "n": "Isaiah Likely",
+   "p": "TE",
+   "proj": 17.17,
+   "act": 5.0,
+   "d": -12.17
+  },
+  {
+   "w": 11,
+   "h": "Jbird531",
+   "n": "Michael Mayer",
+   "p": "TE",
+   "proj": 13.77,
+   "act": 1.9,
+   "d": -11.87
+  },
+  {
+   "w": 11,
+   "h": "TuanonStan",
+   "n": "Luther Burden III",
+   "p": "WR",
+   "proj": 15.03,
+   "act": 3.3,
+   "d": -11.73
+  },
+  {
+   "w": 11,
+   "h": "triccster",
+   "n": "Cam Skattebo",
+   "p": "RB",
+   "proj": 16.21,
+   "act": 4.8,
+   "d": -11.41
+  },
+  {
+   "w": 11,
+   "h": "butterygoop",
+   "n": "Jaylen Warren",
+   "p": "RB",
+   "proj": 15.66,
+   "act": 4.9,
+   "d": -10.76
+  },
+  {
+   "w": 11,
+   "h": "butterygoop",
+   "n": "Josh Allen",
+   "p": "QB",
+   "proj": 24.25,
+   "act": 14.16,
    "d": -10.09
   },
   {
-   "w": 10,
+   "w": 11,
    "h": "Jbird531",
-   "n": "Germie Bernard",
-   "p": "WR",
-   "proj": 11.01,
-   "act": 1.0,
-   "d": -10.01
-  },
-  {
-   "w": 10,
-   "h": "Colt45Johnson",
-   "n": "Malik Nabers",
-   "p": "WR",
-   "proj": 16.36,
-   "act": 6.4,
-   "d": -9.96
+   "n": "Tyler Warren",
+   "p": "TE",
+   "proj": 13.32,
+   "act": 3.7,
+   "d": -9.62
   }
  ],
  "source": "Sleeper projections, re-scored with this league's scoring",
  "boombust": {
   "players": [
-   {
-    "n": "David Montgomery",
-    "p": "RB",
-    "h": "DMsourbeer",
-    "g": 5,
-    "avg": 9.1,
-    "proj": 14.8,
-    "hi": 28.9,
-    "lo": 1.1,
-    "boom": 1,
-    "bust": 4,
-    "label": "Busting"
-   },
    {
     "n": "Terrance Ferguson",
     "p": "TE",
@@ -2111,13 +2271,13 @@
     "n": "Devin Singletary",
     "p": "RB",
     "h": "triccster",
-    "g": 4,
-    "avg": 5.4,
-    "proj": 7.6,
+    "g": 5,
+    "avg": 4.7,
+    "proj": 7.0,
     "hi": 14.5,
     "lo": 0.3,
     "boom": 1,
-    "bust": 3,
+    "bust": 4,
     "label": "Busting"
    },
    {
@@ -2160,19 +2320,6 @@
     "label": "Busting"
    },
    {
-    "n": "Noah Fant",
-    "p": "TE",
-    "h": "Thnu",
-    "g": 7,
-    "avg": 4.3,
-    "proj": 5.9,
-    "hi": 21.3,
-    "lo": 0,
-    "boom": 1,
-    "bust": 5,
-    "label": "Busting"
-   },
-   {
     "n": "Emanuel Wilson",
     "p": "RB",
     "h": "BROCKSTARxD",
@@ -2183,6 +2330,32 @@
     "lo": 0,
     "boom": 2,
     "bust": 3,
+    "label": "Boom or bust"
+   },
+   {
+    "n": "David Montgomery",
+    "p": "RB",
+    "h": "DMsourbeer",
+    "g": 6,
+    "avg": 10.2,
+    "proj": 14.6,
+    "hi": 28.9,
+    "lo": 1.1,
+    "boom": 1,
+    "bust": 4,
+    "label": "Busting"
+   },
+   {
+    "n": "Kyle Monangai",
+    "p": "RB",
+    "h": "Jbird531",
+    "g": 5,
+    "avg": 12.2,
+    "proj": 7.7,
+    "hi": 28.0,
+    "lo": 1.8,
+    "boom": 2,
+    "bust": 2,
     "label": "Boom or bust"
    },
    {
@@ -2199,45 +2372,6 @@
     "label": "Busting"
    },
    {
-    "n": "Jauan Jennings",
-    "p": "WR",
-    "h": "Colt45Johnson",
-    "g": 5,
-    "avg": 1.7,
-    "proj": 7.5,
-    "hi": 5.4,
-    "lo": 0,
-    "boom": 0,
-    "bust": 4,
-    "label": "Busting"
-   },
-   {
-    "n": "Kyle Monangai",
-    "p": "RB",
-    "h": "Jbird531",
-    "g": 4,
-    "avg": 14.8,
-    "proj": 7.5,
-    "hi": 28.0,
-    "lo": 3.1,
-    "boom": 2,
-    "bust": 1,
-    "label": "Mixed"
-   },
-   {
-    "n": "Roman Wilson",
-    "p": "WR",
-    "h": "HillBillyWorm",
-    "g": 4,
-    "avg": 9.8,
-    "proj": 7.0,
-    "hi": 16.4,
-    "lo": 0,
-    "boom": 2,
-    "bust": 1,
-    "label": "Mixed"
-   },
-   {
     "n": "A.J. Brown",
     "p": "WR",
     "h": "butterygoop",
@@ -2248,6 +2382,19 @@
     "lo": 4.7,
     "boom": 0,
     "bust": 3,
+    "label": "Busting"
+   },
+   {
+    "n": "Noah Fant",
+    "p": "TE",
+    "h": "Thnu",
+    "g": 8,
+    "avg": 4.4,
+    "proj": 5.8,
+    "hi": 21.3,
+    "lo": 0,
+    "boom": 1,
+    "bust": 5,
     "label": "Busting"
    },
    {
@@ -2319,11 +2466,24 @@
     "n": "Isaiah Likely",
     "p": "TE",
     "h": "Wallner",
-    "g": 9,
-    "avg": 20.2,
-    "proj": 13.9,
+    "g": 10,
+    "avg": 18.7,
+    "proj": 14.2,
     "hi": 37.9,
     "lo": 4.2,
+    "boom": 4,
+    "bust": 3,
+    "label": "Boom or bust"
+   },
+   {
+    "n": "Ja'Marr Chase",
+    "p": "WR",
+    "h": "triccster",
+    "g": 9,
+    "avg": 21.7,
+    "proj": 19.3,
+    "hi": 33.1,
+    "lo": 3.2,
     "boom": 4,
     "bust": 2,
     "label": "Mixed"
@@ -2342,19 +2502,6 @@
     "label": "Boom or bust"
    },
    {
-    "n": "Emmett Johnson",
-    "p": "RB",
-    "h": "YoungBuck04",
-    "g": 6,
-    "avg": 12.8,
-    "proj": 7.2,
-    "hi": 34.1,
-    "lo": 1.7,
-    "boom": 2,
-    "bust": 2,
-    "label": "Boom or bust"
-   },
-   {
     "n": "Dalton Kincaid",
     "p": "TE",
     "h": "Wallner",
@@ -2368,6 +2515,19 @@
     "label": "Boom or bust"
    },
    {
+    "n": "Cam Skattebo",
+    "p": "RB",
+    "h": "triccster",
+    "g": 9,
+    "avg": 10.9,
+    "proj": 13.1,
+    "hi": 27.2,
+    "lo": 0,
+    "boom": 2,
+    "bust": 4,
+    "label": "Busting"
+   },
+   {
     "n": "Omar Cooper Jr.",
     "p": "WR",
     "h": "Jbird531",
@@ -2378,6 +2538,19 @@
     "lo": 0,
     "boom": 2,
     "bust": 2,
+    "label": "Boom or bust"
+   },
+   {
+    "n": "Jordyn Tyson",
+    "p": "WR",
+    "h": "Wallner",
+    "g": 3,
+    "avg": 8.3,
+    "proj": 8.2,
+    "hi": 19.0,
+    "lo": 2.0,
+    "boom": 1,
+    "bust": 1,
     "label": "Boom or bust"
    },
    {
@@ -2407,19 +2580,6 @@
     "label": "Busting"
    },
    {
-    "n": "David Njoku",
-    "p": "TE",
-    "h": "brettmn13",
-    "g": 3,
-    "avg": 5.2,
-    "proj": 5.1,
-    "hi": 13.3,
-    "lo": 0,
-    "boom": 1,
-    "bust": 1,
-    "label": "Boom or bust"
-   },
-   {
     "n": "Kyle Williams",
     "p": "WR",
     "h": "TuanonStan",
@@ -2430,6 +2590,19 @@
     "lo": 0,
     "boom": 0,
     "bust": 2,
+    "label": "Busting"
+   },
+   {
+    "n": "Ja'Kobi Lane",
+    "p": "WR",
+    "h": "HillBillyWorm",
+    "g": 6,
+    "avg": 3.2,
+    "proj": 5.8,
+    "hi": 9.1,
+    "lo": 0,
+    "boom": 0,
+    "bust": 4,
     "label": "Busting"
    },
    {
@@ -2472,6 +2645,32 @@
     "label": "Busting"
    },
    {
+    "n": "Jauan Jennings",
+    "p": "WR",
+    "h": "Colt45Johnson",
+    "g": 6,
+    "avg": 2.2,
+    "proj": 7.1,
+    "hi": 5.4,
+    "lo": 0,
+    "boom": 0,
+    "bust": 4,
+    "label": "Busting"
+   },
+   {
+    "n": "Tez Johnson",
+    "p": "WR",
+    "h": "Thnu",
+    "g": 3,
+    "avg": 1.1,
+    "proj": 6.4,
+    "hi": 3.7,
+    "lo": -0.4,
+    "boom": 0,
+    "bust": 2,
+    "label": "Busting"
+   },
+   {
     "n": "Elijah Arroyo",
     "p": "TE",
     "h": "triccster",
@@ -2482,58 +2681,6 @@
     "lo": 0,
     "boom": 0,
     "bust": 2,
-    "label": "Busting"
-   },
-   {
-    "n": "Ja'Marr Chase",
-    "p": "WR",
-    "h": "triccster",
-    "g": 8,
-    "avg": 23.4,
-    "proj": 19.0,
-    "hi": 33.1,
-    "lo": 3.2,
-    "boom": 4,
-    "bust": 1,
-    "label": "Booming"
-   },
-   {
-    "n": "Justin Jefferson",
-    "p": "WR",
-    "h": "YoungBuck04",
-    "g": 8,
-    "avg": 13.8,
-    "proj": 17.4,
-    "hi": 31.2,
-    "lo": 5.2,
-    "boom": 1,
-    "bust": 4,
-    "label": "Busting"
-   },
-   {
-    "n": "Cam Skattebo",
-    "p": "RB",
-    "h": "triccster",
-    "g": 8,
-    "avg": 11.7,
-    "proj": 12.7,
-    "hi": 27.2,
-    "lo": 0,
-    "boom": 2,
-    "bust": 3,
-    "label": "Mixed"
-   },
-   {
-    "n": "Jalen Coker",
-    "p": "WR",
-    "h": "HillBillyWorm",
-    "g": 8,
-    "avg": 10.5,
-    "proj": 13.8,
-    "hi": 33.8,
-    "lo": 0.3,
-    "boom": 1,
-    "bust": 4,
     "label": "Busting"
    },
    {
@@ -2576,17 +2723,17 @@
     "label": "Busting"
    },
    {
-    "n": "Tre Tucker",
+    "n": "Roman Wilson",
     "p": "WR",
-    "h": "Wallner",
-    "g": 10,
-    "avg": 11.1,
-    "proj": 9.3,
-    "hi": 26.7,
+    "h": "HillBillyWorm",
+    "g": 5,
+    "avg": 9.3,
+    "proj": 6.7,
+    "hi": 16.4,
     "lo": 0,
-    "boom": 3,
-    "bust": 3,
-    "label": "Boom or bust"
+    "boom": 2,
+    "bust": 1,
+    "label": "Mixed"
    },
    {
     "n": "Terry McLaurin",
@@ -2628,13 +2775,52 @@
     "label": "Busting"
    },
    {
-    "n": "Kenyon Sadiq",
+    "n": "Tommy Tremble",
+    "p": "TE",
+    "h": "Thnu",
+    "g": 5,
+    "avg": 6.8,
+    "proj": 6.0,
+    "hi": 14.4,
+    "lo": 2.3,
+    "boom": 1,
+    "bust": 2,
+    "label": "Busting"
+   },
+   {
+    "n": "Evan Engram",
+    "p": "TE",
+    "h": "TuanonStan",
+    "g": 10,
+    "avg": 6.5,
+    "proj": 6.1,
+    "hi": 16.4,
+    "lo": 0,
+    "boom": 2,
+    "bust": 4,
+    "label": "Busting"
+   },
+   {
+    "n": "J.K. Dobbins",
+    "p": "RB",
+    "h": "BROCKSTARxD",
+    "g": 10,
+    "avg": 6.2,
+    "proj": 9.5,
+    "hi": 15.4,
+    "lo": 0,
+    "boom": 0,
+    "bust": 6,
+    "label": "Busting"
+   },
+   {
+    "n": "Gunnar Helm",
     "p": "TE",
     "h": "DMsourbeer",
     "g": 10,
-    "avg": 6.6,
-    "proj": 7.4,
-    "hi": 27.0,
+    "avg": 5.8,
+    "proj": 8.1,
+    "hi": 17.1,
     "lo": 0,
     "boom": 1,
     "bust": 5,
@@ -2654,13 +2840,13 @@
     "label": "Busting"
    },
    {
-    "n": "Ja'Kobi Lane",
-    "p": "WR",
-    "h": "HillBillyWorm",
+    "n": "Daniel Bellinger",
+    "p": "TE",
+    "h": "YoungBuck04",
     "g": 5,
-    "avg": 3.8,
-    "proj": 5.7,
-    "hi": 9.1,
+    "avg": 4.4,
+    "proj": 5.0,
+    "hi": 9.6,
     "lo": 0,
     "boom": 0,
     "bust": 3,
@@ -2693,17 +2879,17 @@
     "label": "Busting"
    },
    {
-    "n": "Chig Okonkwo",
-    "p": "TE",
-    "h": "TuanonStan",
+    "n": "Emmett Johnson",
+    "p": "RB",
+    "h": "YoungBuck04",
     "g": 7,
-    "avg": 9.0,
-    "proj": 9.7,
-    "hi": 17.4,
-    "lo": 3.2,
-    "boom": 1,
-    "bust": 3,
-    "label": "Busting"
+    "avg": 14.5,
+    "proj": 9.0,
+    "hi": 34.1,
+    "lo": 1.7,
+    "boom": 2,
+    "bust": 2,
+    "label": "Mixed"
    },
    {
     "n": "Tyler Higbee",
@@ -2716,19 +2902,6 @@
     "lo": 2.8,
     "boom": 0,
     "bust": 4,
-    "label": "Busting"
-   },
-   {
-    "n": "Kaelon Black",
-    "p": "RB",
-    "h": "brettmn13",
-    "g": 7,
-    "avg": 5.8,
-    "proj": 5.8,
-    "hi": 13.6,
-    "lo": 1.3,
-    "boom": 1,
-    "bust": 3,
     "label": "Busting"
    },
    {
@@ -2745,79 +2918,27 @@
     "label": "Busting"
    },
    {
-    "n": "D'Andre Swift",
-    "p": "RB",
-    "h": "brettmn13",
-    "g": 9,
-    "avg": 16.9,
-    "proj": 15.3,
-    "hi": 32.4,
-    "lo": 3.1,
-    "boom": 3,
-    "bust": 2,
-    "label": "Mixed"
-   },
-   {
-    "n": "Malik Nabers",
+    "n": "Justin Jefferson",
     "p": "WR",
-    "h": "Colt45Johnson",
+    "h": "YoungBuck04",
     "g": 9,
-    "avg": 15.0,
-    "proj": 14.3,
-    "hi": 29.1,
-    "lo": 1.1,
-    "boom": 3,
-    "bust": 2,
-    "label": "Mixed"
-   },
-   {
-    "n": "Colston Loveland",
-    "p": "TE",
-    "h": "Jbird531",
-    "g": 9,
-    "avg": 11.2,
-    "proj": 12.6,
-    "hi": 23.4,
-    "lo": 0,
-    "boom": 2,
-    "bust": 3,
-    "label": "Mixed"
-   },
-   {
-    "n": "Mike Gesicki",
-    "p": "TE",
-    "h": "DMsourbeer",
-    "g": 9,
-    "avg": 10.2,
-    "proj": 9.3,
-    "hi": 21.3,
-    "lo": 0,
-    "boom": 2,
-    "bust": 3,
-    "label": "Mixed"
-   },
-   {
-    "n": "Omarion Hampton",
-    "p": "RB",
-    "h": "Jbird531",
-    "g": 9,
-    "avg": 9.2,
-    "proj": 11.0,
-    "hi": 16.5,
-    "lo": 4.7,
+    "avg": 13.7,
+    "proj": 17.5,
+    "hi": 31.2,
+    "lo": 5.2,
     "boom": 1,
     "bust": 4,
     "label": "Busting"
    },
    {
-    "n": "Jaylen Waddle",
+    "n": "Jalen Coker",
     "p": "WR",
-    "h": "triccster",
+    "h": "HillBillyWorm",
     "g": 9,
-    "avg": 9.1,
-    "proj": 12.4,
-    "hi": 21.8,
-    "lo": 1.2,
+    "avg": 10.3,
+    "proj": 13.7,
+    "hi": 33.8,
+    "lo": 0.3,
     "boom": 1,
     "bust": 4,
     "label": "Busting"
@@ -2836,6 +2957,19 @@
     "label": "Busting"
    },
    {
+    "n": "Keon Coleman",
+    "p": "WR",
+    "h": "Jbird531",
+    "g": 9,
+    "avg": 7.2,
+    "proj": 7.8,
+    "hi": 23.6,
+    "lo": 1.1,
+    "boom": 1,
+    "bust": 4,
+    "label": "Busting"
+   },
+   {
     "n": "Jake Ferguson",
     "p": "TE",
     "h": "DMsourbeer",
@@ -2849,43 +2983,82 @@
     "label": "Busting"
    },
    {
-    "n": "J.K. Dobbins",
-    "p": "RB",
-    "h": "BROCKSTARxD",
+    "n": "Kalif Raymond",
+    "p": "WR",
+    "h": "HillBillyWorm",
     "g": 9,
-    "avg": 6.8,
-    "proj": 9.6,
-    "hi": 15.4,
-    "lo": 1.3,
-    "boom": 0,
+    "avg": 6.2,
+    "proj": 7.3,
+    "hi": 21.0,
+    "lo": 0,
+    "boom": 1,
+    "bust": 4,
+    "label": "Busting"
+   },
+   {
+    "n": "Tre Tucker",
+    "p": "WR",
+    "h": "Wallner",
+    "g": 11,
+    "avg": 10.7,
+    "proj": 9.3,
+    "hi": 26.7,
+    "lo": 0,
+    "boom": 3,
+    "bust": 3,
+    "label": "Mixed"
+   },
+   {
+    "n": "Mark Andrews",
+    "p": "TE",
+    "h": "brettmn13",
+    "g": 11,
+    "avg": 8.8,
+    "proj": 11.1,
+    "hi": 20.2,
+    "lo": 1.9,
+    "boom": 1,
     "bust": 5,
     "label": "Busting"
    },
    {
-    "n": "Gunnar Helm",
-    "p": "TE",
-    "h": "DMsourbeer",
-    "g": 9,
-    "avg": 6.0,
-    "proj": 8.0,
-    "hi": 17.1,
-    "lo": 0,
+    "n": "Tyler Allgeier",
+    "p": "RB",
+    "h": "Wallner",
+    "g": 11,
+    "avg": 8.6,
+    "proj": 9.3,
+    "hi": 36.1,
+    "lo": 1.4,
     "boom": 1,
-    "bust": 4,
+    "bust": 5,
     "label": "Busting"
    },
    {
-    "n": "Evan Engram",
+    "n": "Kenyon Sadiq",
     "p": "TE",
-    "h": "TuanonStan",
-    "g": 9,
-    "avg": 5.4,
-    "proj": 6.0,
-    "hi": 16.3,
+    "h": "DMsourbeer",
+    "g": 11,
+    "avg": 6.7,
+    "proj": 7.5,
+    "hi": 27.0,
     "lo": 0,
     "boom": 1,
-    "bust": 4,
+    "bust": 5,
     "label": "Busting"
+   },
+   {
+    "n": "Chuba Hubbard",
+    "p": "RB",
+    "h": "Colt45Johnson",
+    "g": 10,
+    "avg": 20.6,
+    "proj": 15.5,
+    "hi": 34.2,
+    "lo": 10.0,
+    "boom": 5,
+    "bust": 0,
+    "label": "Booming"
    },
    {
     "n": "Bijan Robinson",
@@ -2901,17 +3074,30 @@
     "label": "Mixed"
    },
    {
-    "n": "DeVonta Smith",
+    "n": "George Pickens",
     "p": "WR",
-    "h": "DMsourbeer",
-    "g": 4,
+    "h": "TuanonStan",
+    "g": 10,
     "avg": 17.2,
-    "proj": 14.3,
-    "hi": 27.7,
-    "lo": 8.3,
-    "boom": 2,
-    "bust": 0,
-    "label": "Booming"
+    "proj": 14.2,
+    "hi": 43.5,
+    "lo": 5.8,
+    "boom": 3,
+    "bust": 2,
+    "label": "Mixed"
+   },
+   {
+    "n": "D'Andre Swift",
+    "p": "RB",
+    "h": "brettmn13",
+    "g": 10,
+    "avg": 16.3,
+    "proj": 15.7,
+    "hi": 32.4,
+    "lo": 3.1,
+    "boom": 3,
+    "bust": 2,
+    "label": "Mixed"
    },
    {
     "n": "Kyren Williams",
@@ -2924,6 +3110,19 @@
     "lo": 5.2,
     "boom": 2,
     "bust": 3,
+    "label": "Mixed"
+   },
+   {
+    "n": "Malik Nabers",
+    "p": "WR",
+    "h": "Colt45Johnson",
+    "g": 10,
+    "avg": 15.4,
+    "proj": 14.5,
+    "hi": 29.1,
+    "lo": 1.1,
+    "boom": 3,
+    "bust": 2,
     "label": "Mixed"
    },
    {
@@ -2966,16 +3165,16 @@
     "label": "Mixed"
    },
    {
-    "n": "Caleb Douglas",
+    "n": "DJ Moore",
     "p": "WR",
-    "h": "Jbird531",
-    "g": 6,
-    "avg": 11.8,
-    "proj": 7.8,
-    "hi": 21.0,
-    "lo": 3.9,
+    "h": "TuanonStan",
+    "g": 8,
+    "avg": 12.6,
+    "proj": 12.7,
+    "hi": 23.1,
+    "lo": -0.1,
     "boom": 2,
-    "bust": 1,
+    "bust": 2,
     "label": "Mixed"
    },
    {
@@ -2992,16 +3191,29 @@
     "label": "Mixed"
    },
    {
-    "n": "Adonai Mitchell",
-    "p": "WR",
-    "h": "butterygoop",
-    "g": 6,
-    "avg": 9.6,
-    "proj": 7.5,
-    "hi": 27.2,
+    "n": "Colston Loveland",
+    "p": "TE",
+    "h": "Jbird531",
+    "g": 10,
+    "avg": 11.4,
+    "proj": 12.6,
+    "hi": 23.4,
     "lo": 0,
-    "boom": 1,
-    "bust": 2,
+    "boom": 2,
+    "bust": 3,
+    "label": "Mixed"
+   },
+   {
+    "n": "Mike Gesicki",
+    "p": "TE",
+    "h": "DMsourbeer",
+    "g": 10,
+    "avg": 10.7,
+    "proj": 9.4,
+    "hi": 21.3,
+    "lo": 0,
+    "boom": 2,
+    "bust": 3,
     "label": "Mixed"
    },
    {
@@ -3018,27 +3230,40 @@
     "label": "Mixed"
    },
    {
-    "n": "Mark Andrews",
-    "p": "TE",
-    "h": "brettmn13",
-    "g": 10,
-    "avg": 9.2,
-    "proj": 11.3,
-    "hi": 20.2,
-    "lo": 1.9,
+    "n": "Jack Bech",
+    "p": "WR",
+    "h": "Wallner",
+    "g": 4,
+    "avg": 9.4,
+    "proj": 5.3,
+    "hi": 22.8,
+    "lo": 0,
     "boom": 1,
-    "bust": 4,
-    "label": "Busting"
+    "bust": 1,
+    "label": "Mixed"
    },
    {
-    "n": "Tyler Allgeier",
+    "n": "Chig Okonkwo",
+    "p": "TE",
+    "h": "TuanonStan",
+    "g": 8,
+    "avg": 9.4,
+    "proj": 10.0,
+    "hi": 17.4,
+    "lo": 3.2,
+    "boom": 1,
+    "bust": 3,
+    "label": "Mixed"
+   },
+   {
+    "n": "Omarion Hampton",
     "p": "RB",
-    "h": "Wallner",
+    "h": "Jbird531",
     "g": 10,
-    "avg": 9.2,
-    "proj": 9.4,
-    "hi": 36.1,
-    "lo": 1.4,
+    "avg": 9.3,
+    "proj": 11.0,
+    "hi": 16.5,
+    "lo": 4.7,
     "boom": 1,
     "bust": 4,
     "label": "Busting"
@@ -3057,106 +3282,15 @@
     "label": "Mixed"
    },
    {
-    "n": "Ladd McConkey",
+    "n": "Jaylen Waddle",
     "p": "WR",
-    "h": "YoungBuck04",
-    "g": 6,
-    "avg": 8.6,
-    "proj": 12.6,
-    "hi": 19.2,
-    "lo": 0,
-    "boom": 0,
-    "bust": 3,
-    "label": "Busting"
-   },
-   {
-    "n": "Germie Bernard",
-    "p": "WR",
-    "h": "Jbird531",
-    "g": 8,
-    "avg": 8.1,
-    "proj": 8.0,
-    "hi": 25.7,
-    "lo": 0,
+    "h": "triccster",
+    "g": 10,
+    "avg": 9.1,
+    "proj": 12.2,
+    "hi": 21.8,
+    "lo": 1.2,
     "boom": 1,
-    "bust": 3,
-    "label": "Mixed"
-   },
-   {
-    "n": "Baker Mayfield",
-    "p": "QB",
-    "h": "BROCKSTARxD",
-    "g": 6,
-    "avg": 8.1,
-    "proj": 16.1,
-    "hi": 13.2,
-    "lo": -1.6,
-    "boom": 0,
-    "bust": 3,
-    "label": "Busting"
-   },
-   {
-    "n": "Mason Taylor",
-    "p": "TE",
-    "h": "DMsourbeer",
-    "g": 8,
-    "avg": 8.0,
-    "proj": 6.9,
-    "hi": 27.7,
-    "lo": 0,
-    "boom": 1,
-    "bust": 3,
-    "label": "Mixed"
-   },
-   {
-    "n": "Keon Coleman",
-    "p": "WR",
-    "h": "Jbird531",
-    "g": 8,
-    "avg": 7.7,
-    "proj": 7.7,
-    "hi": 23.6,
-    "lo": 1.1,
-    "boom": 1,
-    "bust": 3,
-    "label": "Mixed"
-   },
-   {
-    "n": "Tommy Tremble",
-    "p": "TE",
-    "h": "Thnu",
-    "g": 4,
-    "avg": 7.7,
-    "proj": 5.8,
-    "hi": 14.4,
-    "lo": 2.3,
-    "boom": 1,
-    "bust": 1,
-    "label": "Mixed"
-   },
-   {
-    "n": "Kalif Raymond",
-    "p": "WR",
-    "h": "HillBillyWorm",
-    "g": 8,
-    "avg": 6.7,
-    "proj": 7.3,
-    "hi": 21.0,
-    "lo": 0,
-    "boom": 1,
-    "bust": 3,
-    "label": "Mixed"
-   },
-   {
-    "n": "Chris Rodriguez Jr.",
-    "p": "RB",
-    "h": "BROCKSTARxD",
-    "g": 8,
-    "avg": 6.2,
-    "proj": 6.1,
-    "hi": 12.8,
-    "lo": 0.5,
-    "boom": 0,
     "bust": 4,
     "label": "Busting"
    },
@@ -3174,17 +3308,30 @@
     "label": "Mixed"
    },
    {
-    "n": "Daniel Bellinger",
+    "n": "Kaelon Black",
+    "p": "RB",
+    "h": "brettmn13",
+    "g": 8,
+    "avg": 5.4,
+    "proj": 5.7,
+    "hi": 13.6,
+    "lo": 1.3,
+    "boom": 1,
+    "bust": 3,
+    "label": "Mixed"
+   },
+   {
+    "n": "David Njoku",
     "p": "TE",
-    "h": "YoungBuck04",
+    "h": "brettmn13",
     "g": 4,
-    "avg": 5.0,
-    "proj": 5.0,
-    "hi": 9.6,
+    "avg": 5.2,
+    "proj": 5.2,
+    "hi": 13.3,
     "lo": 0,
-    "boom": 0,
-    "bust": 2,
-    "label": "Busting"
+    "boom": 1,
+    "bust": 1,
+    "label": "Mixed"
    },
    {
     "n": "Rashid Shaheed",
@@ -3265,16 +3412,16 @@
     "label": "Busting"
    },
    {
-    "n": "Tai Felton",
-    "p": "WR",
-    "h": "HillBillyWorm",
-    "g": 4,
-    "avg": 3.4,
-    "proj": 5.2,
-    "hi": 6.3,
-    "lo": 0,
+    "n": "Sione Vaki",
+    "p": "RB",
+    "h": "butterygoop",
+    "g": 6,
+    "avg": 2.6,
+    "proj": 4.3,
+    "hi": 5.5,
+    "lo": 0.5,
     "boom": 0,
-    "bust": 2,
+    "bust": 3,
     "label": "Busting"
    },
    {
@@ -3291,183 +3438,53 @@
     "label": "Busting"
    },
    {
-    "n": "Chuba Hubbard",
+    "n": "Jonathan Taylor",
     "p": "RB",
-    "h": "Colt45Johnson",
-    "g": 9,
-    "avg": 20.0,
-    "proj": 15.4,
-    "hi": 34.2,
-    "lo": 10.0,
-    "boom": 4,
-    "bust": 0,
-    "label": "Booming"
-   },
-   {
-    "n": "Patrick Mahomes",
-    "p": "QB",
-    "h": "DMsourbeer",
-    "g": 9,
-    "avg": 19.8,
-    "proj": 18.3,
-    "hi": 35.4,
-    "lo": 6.0,
-    "boom": 3,
-    "bust": 1,
-    "label": "Mixed"
-   },
-   {
-    "n": "Tee Higgins",
-    "p": "WR",
-    "h": "HillBillyWorm",
-    "g": 9,
-    "avg": 19.0,
-    "proj": 15.4,
-    "hi": 37.5,
-    "lo": 4.2,
-    "boom": 3,
-    "bust": 1,
-    "label": "Mixed"
-   },
-   {
-    "n": "Bucky Irving",
-    "p": "RB",
-    "h": "triccster",
-    "g": 9,
-    "avg": 17.2,
-    "proj": 15.2,
-    "hi": 31.5,
-    "lo": 6.1,
-    "boom": 2,
-    "bust": 2,
-    "label": "Mixed"
-   },
-   {
-    "n": "George Pickens",
-    "p": "WR",
-    "h": "TuanonStan",
-    "g": 9,
-    "avg": 16.4,
-    "proj": 14.2,
-    "hi": 43.5,
-    "lo": 5.8,
-    "boom": 2,
-    "bust": 2,
-    "label": "Mixed"
-   },
-   {
-    "n": "Tony Pollard",
-    "p": "RB",
-    "h": "Thnu",
-    "g": 9,
-    "avg": 15.5,
-    "proj": 11.4,
-    "hi": 36.5,
-    "lo": 4.4,
-    "boom": 3,
-    "bust": 1,
-    "label": "Mixed"
-   },
-   {
-    "n": "Zay Flowers",
-    "p": "WR",
-    "h": "DMsourbeer",
-    "g": 9,
-    "avg": 15.3,
-    "proj": 16.2,
-    "hi": 27.7,
-    "lo": 0,
-    "boom": 2,
-    "bust": 2,
-    "label": "Mixed"
-   },
-   {
-    "n": "Parker Washington",
-    "p": "WR",
     "h": "Wallner",
-    "g": 9,
+    "g": 11,
     "avg": 15.2,
-    "proj": 14.4,
-    "hi": 30.4,
-    "lo": 2.0,
-    "boom": 2,
-    "bust": 2,
-    "label": "Mixed"
-   },
-   {
-    "n": "Aaron Rodgers",
-    "p": "QB",
-    "h": "YoungBuck04",
-    "g": 9,
-    "avg": 15.1,
-    "proj": 15.4,
-    "hi": 24.0,
-    "lo": 3.0,
-    "boom": 2,
-    "bust": 2,
-    "label": "Mixed"
-   },
-   {
-    "n": "Pat Freiermuth",
-    "p": "TE",
-    "h": "HillBillyWorm",
-    "g": 9,
-    "avg": 11.6,
-    "proj": 10.2,
-    "hi": 24.0,
-    "lo": 4.1,
-    "boom": 2,
-    "bust": 2,
-    "label": "Mixed"
-   },
-   {
-    "n": "Darren Waller",
-    "p": "TE",
-    "h": "butterygoop",
-    "g": 9,
-    "avg": 10.4,
-    "proj": 9.5,
-    "hi": 27.0,
-    "lo": 0,
-    "boom": 2,
-    "bust": 2,
-    "label": "Mixed"
-   },
-   {
-    "n": "Xavier Worthy",
-    "p": "WR",
-    "h": "BROCKSTARxD",
-    "g": 9,
-    "avg": 7.4,
-    "proj": 9.7,
-    "hi": 14.3,
-    "lo": 0,
-    "boom": 0,
+    "proj": 18.4,
+    "hi": 29.2,
+    "lo": 5.7,
+    "boom": 1,
     "bust": 4,
-    "label": "Busting"
+    "label": "Mixed"
    },
    {
-    "n": "Greg Dulcich",
-    "p": "TE",
+    "n": "Rashod Bateman",
+    "p": "WR",
+    "h": "butterygoop",
+    "g": 11,
+    "avg": 7.0,
+    "proj": 6.8,
+    "hi": 21.8,
+    "lo": 0,
+    "boom": 2,
+    "bust": 3,
+    "label": "Mixed"
+   },
+   {
+    "n": "Germie Bernard",
+    "p": "WR",
     "h": "Jbird531",
     "g": 9,
-    "avg": 7.2,
-    "proj": 8.7,
-    "hi": 16.1,
+    "avg": 8.3,
+    "proj": 8.0,
+    "hi": 25.7,
     "lo": 0,
     "boom": 1,
     "bust": 3,
     "label": "Mixed"
    },
    {
-    "n": "Samaje Perine",
-    "p": "RB",
-    "h": "TuanonStan",
+    "n": "Mason Taylor",
+    "p": "TE",
+    "h": "DMsourbeer",
     "g": 9,
-    "avg": 6.5,
-    "proj": 6.2,
-    "hi": 15.8,
-    "lo": 0.7,
+    "avg": 7.7,
+    "proj": 7.2,
+    "hi": 27.7,
+    "lo": 0,
     "boom": 1,
     "bust": 3,
     "label": "Mixed"
@@ -3486,27 +3503,92 @@
     "label": "Busting"
    },
    {
-    "n": "Nico Collins",
+    "n": "Chris Rodriguez Jr.",
+    "p": "RB",
+    "h": "BROCKSTARxD",
+    "g": 9,
+    "avg": 6.1,
+    "proj": 6.1,
+    "hi": 12.8,
+    "lo": 0.5,
+    "boom": 0,
+    "bust": 4,
+    "label": "Busting"
+   },
+   {
+    "n": "Quentin Johnston",
     "p": "WR",
-    "h": "butterygoop",
+    "h": "Jbird531",
+    "g": 9,
+    "avg": 5.5,
+    "proj": 8.5,
+    "hi": 13.3,
+    "lo": 1.6,
+    "boom": 0,
+    "bust": 4,
+    "label": "Busting"
+   },
+   {
+    "n": "Mike Washington Jr.",
+    "p": "RB",
+    "h": "DMsourbeer",
+    "g": 9,
+    "avg": 3.6,
+    "proj": 6.1,
+    "hi": 8.3,
+    "lo": -0.3,
+    "boom": 0,
+    "bust": 4,
+    "label": "Busting"
+   },
+   {
+    "n": "Caleb Douglas",
+    "p": "WR",
+    "h": "Jbird531",
     "g": 7,
-    "avg": 16.6,
-    "proj": 17.2,
-    "hi": 30.8,
-    "lo": 2.6,
+    "avg": 10.8,
+    "proj": 7.9,
+    "hi": 21.0,
+    "lo": 3.9,
     "boom": 2,
     "bust": 1,
     "label": "Mixed"
    },
    {
-    "n": "DJ Moore",
+    "n": "Ladd McConkey",
     "p": "WR",
-    "h": "TuanonStan",
+    "h": "YoungBuck04",
     "g": 7,
-    "avg": 11.1,
-    "proj": 12.7,
-    "hi": 21.0,
-    "lo": -0.1,
+    "avg": 10.2,
+    "proj": 12.5,
+    "hi": 19.7,
+    "lo": 0,
+    "boom": 0,
+    "bust": 3,
+    "label": "Busting"
+   },
+   {
+    "n": "Baker Mayfield",
+    "p": "QB",
+    "h": "BROCKSTARxD",
+    "g": 7,
+    "avg": 9.6,
+    "proj": 15.9,
+    "hi": 18.1,
+    "lo": -1.6,
+    "boom": 0,
+    "bust": 3,
+    "label": "Busting"
+   },
+   {
+    "n": "Adonai Mitchell",
+    "p": "WR",
+    "h": "butterygoop",
+    "g": 7,
+    "avg": 8.9,
+    "proj": 7.8,
+    "hi": 27.2,
+    "lo": 0,
     "boom": 1,
     "bust": 2,
     "label": "Mixed"
@@ -3538,30 +3620,30 @@
     "label": "Mixed"
    },
    {
-    "n": "Kayshon Boutte",
-    "p": "WR",
-    "h": "Colt45Johnson",
-    "g": 7,
-    "avg": 4.4,
-    "proj": 7.2,
-    "hi": 6.8,
-    "lo": 0,
-    "boom": 0,
-    "bust": 3,
-    "label": "Busting"
-   },
-   {
-    "n": "CeeDee Lamb",
-    "p": "WR",
-    "h": "butterygoop",
+    "n": "Patrick Mahomes",
+    "p": "QB",
+    "h": "DMsourbeer",
     "g": 10,
-    "avg": 22.1,
-    "proj": 19.0,
-    "hi": 41.3,
-    "lo": 2.9,
+    "avg": 20.3,
+    "proj": 18.8,
+    "hi": 35.4,
+    "lo": 6.0,
     "boom": 3,
     "bust": 1,
     "label": "Mixed"
+   },
+   {
+    "n": "Jonah Coleman",
+    "p": "RB",
+    "h": "triccster",
+    "g": 5,
+    "avg": 19.6,
+    "proj": 11.1,
+    "hi": 34.9,
+    "lo": 8.9,
+    "boom": 2,
+    "bust": 0,
+    "label": "Booming"
    },
    {
     "n": "Drake Maye",
@@ -3574,6 +3656,19 @@
     "lo": 3.0,
     "boom": 1,
     "bust": 3,
+    "label": "Mixed"
+   },
+   {
+    "n": "Tee Higgins",
+    "p": "WR",
+    "h": "HillBillyWorm",
+    "g": 10,
+    "avg": 18.4,
+    "proj": 15.8,
+    "hi": 37.5,
+    "lo": 4.2,
+    "boom": 3,
+    "bust": 1,
     "label": "Mixed"
    },
    {
@@ -3590,42 +3685,120 @@
     "label": "Mixed"
    },
    {
-    "n": "Javonte Williams",
-    "p": "RB",
-    "h": "butterygoop",
-    "g": 10,
-    "avg": 16.4,
-    "proj": 17.3,
-    "hi": 31.3,
-    "lo": 5.7,
-    "boom": 1,
-    "bust": 3,
-    "label": "Mixed"
-   },
-   {
-    "n": "Jonathan Taylor",
-    "p": "RB",
-    "h": "Wallner",
-    "g": 10,
-    "avg": 16.1,
-    "proj": 18.8,
-    "hi": 29.2,
-    "lo": 5.7,
-    "boom": 1,
-    "bust": 3,
-    "label": "Mixed"
-   },
-   {
-    "n": "Derrick Henry",
+    "n": "Bucky Irving",
     "p": "RB",
     "h": "triccster",
     "g": 10,
-    "avg": 16.0,
-    "proj": 16.3,
-    "hi": 35.3,
-    "lo": 4.0,
+    "avg": 17.4,
+    "proj": 15.5,
+    "hi": 31.5,
+    "lo": 6.1,
+    "boom": 2,
+    "bust": 2,
+    "label": "Mixed"
+   },
+   {
+    "n": "DeVonta Smith",
+    "p": "WR",
+    "h": "DMsourbeer",
+    "g": 5,
+    "avg": 15.6,
+    "proj": 14.2,
+    "hi": 27.7,
+    "lo": 8.3,
+    "boom": 2,
+    "bust": 0,
+    "label": "Booming"
+   },
+   {
+    "n": "Parker Washington",
+    "p": "WR",
+    "h": "Wallner",
+    "g": 10,
+    "avg": 15.5,
+    "proj": 14.4,
+    "hi": 30.4,
+    "lo": 2.0,
+    "boom": 2,
+    "bust": 2,
+    "label": "Mixed"
+   },
+   {
+    "n": "Zay Flowers",
+    "p": "WR",
+    "h": "DMsourbeer",
+    "g": 10,
+    "avg": 15.4,
+    "proj": 16.1,
+    "hi": 27.7,
+    "lo": 0,
+    "boom": 2,
+    "bust": 2,
+    "label": "Mixed"
+   },
+   {
+    "n": "Aaron Rodgers",
+    "p": "QB",
+    "h": "YoungBuck04",
+    "g": 10,
+    "avg": 15.2,
+    "proj": 15.5,
+    "hi": 24.0,
+    "lo": 3.0,
+    "boom": 2,
+    "bust": 2,
+    "label": "Mixed"
+   },
+   {
+    "n": "Travis Kelce",
+    "p": "TE",
+    "h": "BROCKSTARxD",
+    "g": 10,
+    "avg": 15.0,
+    "proj": 14.3,
+    "hi": 29.6,
+    "lo": 4.5,
+    "boom": 2,
+    "bust": 2,
+    "label": "Mixed"
+   },
+   {
+    "n": "Tony Pollard",
+    "p": "RB",
+    "h": "Thnu",
+    "g": 10,
+    "avg": 15.0,
+    "proj": 12.0,
+    "hi": 36.5,
+    "lo": 4.4,
+    "boom": 3,
+    "bust": 1,
+    "label": "Mixed"
+   },
+   {
+    "n": "Garrett Wilson",
+    "p": "WR",
+    "h": "Wallner",
+    "g": 10,
+    "avg": 13.5,
+    "proj": 15.9,
+    "hi": 26.7,
+    "lo": 4.6,
     "boom": 1,
     "bust": 3,
+    "label": "Mixed"
+   },
+   {
+    "n": "Pat Freiermuth",
+    "p": "TE",
+    "h": "HillBillyWorm",
+    "g": 10,
+    "avg": 11.6,
+    "proj": 10.2,
+    "hi": 24.0,
+    "lo": 4.1,
+    "boom": 2,
+    "bust": 2,
     "label": "Mixed"
    },
    {
@@ -3642,6 +3815,19 @@
     "label": "Mixed"
    },
    {
+    "n": "Devaughn Vele",
+    "p": "WR",
+    "h": "butterygoop",
+    "g": 10,
+    "avg": 10.8,
+    "proj": 9.2,
+    "hi": 19.9,
+    "lo": 3.4,
+    "boom": 2,
+    "bust": 2,
+    "label": "Mixed"
+   },
+   {
     "n": "Jeremiyah Love",
     "p": "RB",
     "h": "Thnu",
@@ -3655,6 +3841,19 @@
     "label": "Busting"
    },
    {
+    "n": "Darren Waller",
+    "p": "TE",
+    "h": "butterygoop",
+    "g": 10,
+    "avg": 10.2,
+    "proj": 9.6,
+    "hi": 27.0,
+    "lo": 0,
+    "boom": 2,
+    "bust": 2,
+    "label": "Mixed"
+   },
+   {
     "n": "KC Concepcion Jr.",
     "p": "WR",
     "h": "BROCKSTARxD",
@@ -3665,6 +3864,19 @@
     "lo": 1.5,
     "boom": 2,
     "bust": 2,
+    "label": "Mixed"
+   },
+   {
+    "n": "Juwan Johnson",
+    "p": "TE",
+    "h": "HillBillyWorm",
+    "g": 10,
+    "avg": 9.8,
+    "proj": 12.2,
+    "hi": 26.3,
+    "lo": 0,
+    "boom": 1,
+    "bust": 3,
     "label": "Mixed"
    },
    {
@@ -3681,19 +3893,6 @@
     "label": "Mixed"
    },
    {
-    "n": "Pat Bryant",
-    "p": "WR",
-    "h": "Wallner",
-    "g": 5,
-    "avg": 9.5,
-    "proj": 7.4,
-    "hi": 15.6,
-    "lo": 1.6,
-    "boom": 1,
-    "bust": 1,
-    "label": "Mixed"
-   },
-   {
     "n": "Daniel Jones",
     "p": "QB",
     "h": "Colt45Johnson",
@@ -3707,30 +3906,95 @@
     "label": "Busting"
    },
    {
-    "n": "Josh Downs",
+    "n": "DK Metcalf",
     "p": "WR",
-    "h": "BROCKSTARxD",
+    "h": "brettmn13",
     "g": 10,
-    "avg": 8.9,
-    "proj": 10.7,
-    "hi": 14.3,
-    "lo": 3.8,
+    "avg": 9.3,
+    "proj": 11.7,
+    "hi": 20.3,
+    "lo": 1.2,
     "boom": 0,
     "bust": 4,
     "label": "Busting"
    },
    {
-    "n": "Rashod Bateman",
+    "n": "Xavier Worthy",
     "p": "WR",
-    "h": "butterygoop",
+    "h": "BROCKSTARxD",
     "g": 10,
-    "avg": 6.3,
-    "proj": 7.0,
-    "hi": 21.8,
+    "avg": 7.9,
+    "proj": 9.4,
+    "hi": 14.3,
+    "lo": 0,
+    "boom": 0,
+    "bust": 4,
+    "label": "Busting"
+   },
+   {
+    "n": "Makai Lemon",
+    "p": "WR",
+    "h": "triccster",
+    "g": 10,
+    "avg": 7.5,
+    "proj": 7.5,
+    "hi": 19.7,
+    "lo": 1.3,
+    "boom": 1,
+    "bust": 3,
+    "label": "Mixed"
+   },
+   {
+    "n": "Samaje Perine",
+    "p": "RB",
+    "h": "TuanonStan",
+    "g": 10,
+    "avg": 7.2,
+    "proj": 6.3,
+    "hi": 15.8,
+    "lo": 0.7,
+    "boom": 1,
+    "bust": 3,
+    "label": "Mixed"
+   },
+   {
+    "n": "Greg Dulcich",
+    "p": "TE",
+    "h": "Jbird531",
+    "g": 10,
+    "avg": 6.9,
+    "proj": 8.6,
+    "hi": 16.1,
     "lo": 0,
     "boom": 1,
     "bust": 3,
     "label": "Mixed"
+   },
+   {
+    "n": "Courtland Sutton",
+    "p": "WR",
+    "h": "BROCKSTARxD",
+    "g": 10,
+    "avg": 6.4,
+    "proj": 9.0,
+    "hi": 15.5,
+    "lo": 0,
+    "boom": 1,
+    "bust": 3,
+    "label": "Mixed"
+   },
+   {
+    "n": "Cade Otton",
+    "p": "TE",
+    "h": "Colt45Johnson",
+    "g": 10,
+    "avg": 5.7,
+    "proj": 9.4,
+    "hi": 10.3,
+    "lo": 0,
+    "boom": 0,
+    "bust": 4,
+    "label": "Busting"
    },
    {
     "n": "Roschon Johnson",
@@ -3746,16 +4010,29 @@
     "label": "Busting"
    },
    {
-    "n": "Austin Ekeler",
-    "p": "RB",
-    "h": "HillBillyWorm",
-    "g": 5,
-    "avg": 5.1,
-    "proj": 6.8,
-    "hi": 9.2,
-    "lo": 2.4,
+    "n": "Oronde Gadsden",
+    "p": "TE",
+    "h": "YoungBuck04",
+    "g": 10,
+    "avg": 5.4,
+    "proj": 6.7,
+    "hi": 12.7,
+    "lo": 0,
     "boom": 0,
-    "bust": 2,
+    "bust": 4,
+    "label": "Busting"
+   },
+   {
+    "n": "Keaton Mitchell",
+    "p": "RB",
+    "h": "Colt45Johnson",
+    "g": 10,
+    "avg": 5.0,
+    "proj": 6.6,
+    "hi": 13.7,
+    "lo": -0.6,
+    "boom": 0,
+    "bust": 4,
     "label": "Busting"
    },
    {
@@ -3772,27 +4049,14 @@
     "label": "Busting"
    },
    {
-    "n": "Marvin Mims Jr.",
+    "n": "Tai Felton",
     "p": "WR",
-    "h": "brettmn13",
+    "h": "HillBillyWorm",
     "g": 5,
-    "avg": 3.5,
-    "proj": 4.5,
-    "hi": 7.6,
+    "avg": 4.7,
+    "proj": 5.2,
+    "hi": 10.2,
     "lo": 0,
-    "boom": 0,
-    "bust": 2,
-    "label": "Busting"
-   },
-   {
-    "n": "Sione Vaki",
-    "p": "RB",
-    "h": "butterygoop",
-    "g": 5,
-    "avg": 2.8,
-    "proj": 4.4,
-    "hi": 5.5,
-    "lo": 0.5,
     "boom": 0,
     "bust": 2,
     "label": "Busting"
@@ -3824,6 +4088,19 @@
     "label": "Mixed"
    },
    {
+    "n": "Nico Collins",
+    "p": "WR",
+    "h": "butterygoop",
+    "g": 8,
+    "avg": 16.4,
+    "proj": 17.1,
+    "hi": 30.8,
+    "lo": 2.6,
+    "boom": 2,
+    "bust": 1,
+    "label": "Mixed"
+   },
+   {
     "n": "Malik Willis",
     "p": "QB",
     "h": "brettmn13",
@@ -3837,40 +4114,27 @@
     "label": "Mixed"
    },
    {
-    "n": "T.J. Hockenson",
+    "n": "Dallas Goedert",
     "p": "TE",
     "h": "YoungBuck04",
     "g": 8,
-    "avg": 12.9,
+    "avg": 11.8,
     "proj": 11.9,
-    "hi": 31.4,
-    "lo": 2.2,
+    "hi": 25.7,
+    "lo": 1.9,
     "boom": 1,
     "bust": 2,
     "label": "Mixed"
    },
    {
-    "n": "Alvin Kamara",
-    "p": "RB",
-    "h": "YoungBuck04",
-    "g": 8,
-    "avg": 11.3,
-    "proj": 8.7,
-    "hi": 22.8,
-    "lo": 2.6,
-    "boom": 2,
-    "bust": 1,
-    "label": "Mixed"
-   },
-   {
-    "n": "Quentin Johnston",
+    "n": "Kayshon Boutte",
     "p": "WR",
-    "h": "Jbird531",
+    "h": "Colt45Johnson",
     "g": 8,
-    "avg": 5.9,
-    "proj": 8.6,
-    "hi": 13.3,
-    "lo": 1.6,
+    "avg": 5.4,
+    "proj": 7.1,
+    "hi": 12.0,
+    "lo": 0,
     "boom": 0,
     "bust": 3,
     "label": "Mixed"
@@ -3889,42 +4153,81 @@
     "label": "Mixed"
    },
    {
-    "n": "Mike Washington Jr.",
+    "n": "CeeDee Lamb",
+    "p": "WR",
+    "h": "butterygoop",
+    "g": 11,
+    "avg": 22.8,
+    "proj": 19.2,
+    "hi": 41.3,
+    "lo": 2.9,
+    "boom": 3,
+    "bust": 1,
+    "label": "Mixed"
+   },
+   {
+    "n": "Kirk Cousins",
+    "p": "QB",
+    "h": "Colt45Johnson",
+    "g": 11,
+    "avg": 18.3,
+    "proj": 15.3,
+    "hi": 28.2,
+    "lo": 7.4,
+    "boom": 3,
+    "bust": 1,
+    "label": "Mixed"
+   },
+   {
+    "n": "Javonte Williams",
     "p": "RB",
-    "h": "DMsourbeer",
-    "g": 8,
-    "avg": 3.6,
-    "proj": 6.1,
-    "hi": 8.3,
-    "lo": -0.3,
-    "boom": 0,
+    "h": "butterygoop",
+    "g": 11,
+    "avg": 17.1,
+    "proj": 17.7,
+    "hi": 31.3,
+    "lo": 5.7,
+    "boom": 1,
     "bust": 3,
     "label": "Mixed"
    },
    {
-    "n": "Caleb Williams",
-    "p": "QB",
-    "h": "HillBillyWorm",
-    "g": 6,
-    "avg": 18.9,
-    "proj": 17.2,
-    "hi": 37.3,
-    "lo": 7.7,
+    "n": "Derrick Henry",
+    "p": "RB",
+    "h": "triccster",
+    "g": 11,
+    "avg": 16.2,
+    "proj": 16.2,
+    "hi": 35.3,
+    "lo": 4.0,
     "boom": 1,
-    "bust": 1,
+    "bust": 3,
+    "label": "Mixed"
+   },
+   {
+    "n": "Michael Mayer",
+    "p": "TE",
+    "h": "Jbird531",
+    "g": 11,
+    "avg": 9.7,
+    "proj": 9.1,
+    "hi": 20.2,
+    "lo": 1.7,
+    "boom": 2,
+    "bust": 2,
     "label": "Steady"
    },
    {
-    "n": "Bryce Young",
-    "p": "QB",
-    "h": "brettmn13",
-    "g": 9,
-    "avg": 17.6,
-    "proj": 17.2,
-    "hi": 32.4,
-    "lo": 6.4,
-    "boom": 1,
-    "bust": 2,
+    "n": "Josh Downs",
+    "p": "WR",
+    "h": "BROCKSTARxD",
+    "g": 11,
+    "avg": 9.0,
+    "proj": 10.6,
+    "hi": 14.3,
+    "lo": 3.8,
+    "boom": 0,
+    "bust": 4,
     "label": "Mixed"
    },
    {
@@ -3954,105 +4257,27 @@
     "label": "Mixed"
    },
    {
-    "n": "Tetairoa McMillan",
-    "p": "WR",
-    "h": "HillBillyWorm",
+    "n": "T.J. Hockenson",
+    "p": "TE",
+    "h": "YoungBuck04",
     "g": 9,
-    "avg": 14.3,
-    "proj": 14.5,
-    "hi": 44.2,
-    "lo": 3.7,
+    "avg": 13.1,
+    "proj": 11.8,
+    "hi": 31.4,
+    "lo": 2.2,
     "boom": 1,
     "bust": 2,
     "label": "Mixed"
    },
    {
-    "n": "Garrett Wilson",
-    "p": "WR",
-    "h": "Wallner",
+    "n": "Tyler Warren",
+    "p": "TE",
+    "h": "Jbird531",
     "g": 9,
-    "avg": 14.3,
-    "proj": 15.9,
-    "hi": 26.7,
-    "lo": 4.6,
-    "boom": 1,
-    "bust": 2,
-    "label": "Mixed"
-   },
-   {
-    "n": "Bo Nix",
-    "p": "QB",
-    "h": "Wallner",
-    "g": 9,
-    "avg": 14.1,
-    "proj": 16.2,
-    "hi": 25.2,
+    "avg": 12.2,
+    "proj": 14.3,
+    "hi": 24.9,
     "lo": 3.4,
-    "boom": 0,
-    "bust": 3,
-    "label": "Mixed"
-   },
-   {
-    "n": "Deebo Samuel Sr.",
-    "p": "WR",
-    "h": "Wallner",
-    "g": 6,
-    "avg": 14.1,
-    "proj": 10.3,
-    "hi": 25.9,
-    "lo": 1.5,
-    "boom": 1,
-    "bust": 1,
-    "label": "Steady"
-   },
-   {
-    "n": "Cam Ward",
-    "p": "QB",
-    "h": "Thnu",
-    "g": 9,
-    "avg": 13.6,
-    "proj": 13.1,
-    "hi": 24.3,
-    "lo": 6.0,
-    "boom": 2,
-    "bust": 1,
-    "label": "Mixed"
-   },
-   {
-    "n": "Travis Kelce",
-    "p": "TE",
-    "h": "BROCKSTARxD",
-    "g": 9,
-    "avg": 13.5,
-    "proj": 14.2,
-    "hi": 29.6,
-    "lo": 4.5,
-    "boom": 1,
-    "bust": 2,
-    "label": "Mixed"
-   },
-   {
-    "n": "Jameson Williams",
-    "p": "WR",
-    "h": "Colt45Johnson",
-    "g": 9,
-    "avg": 12.7,
-    "proj": 12.3,
-    "hi": 26.1,
-    "lo": 5.0,
-    "boom": 1,
-    "bust": 2,
-    "label": "Mixed"
-   },
-   {
-    "n": "Sam LaPorta",
-    "p": "TE",
-    "h": "butterygoop",
-    "g": 9,
-    "avg": 12.6,
-    "proj": 14.7,
-    "hi": 26.4,
-    "lo": 3.1,
     "boom": 1,
     "bust": 2,
     "label": "Mixed"
@@ -4071,19 +4296,6 @@
     "label": "Mixed"
    },
    {
-    "n": "J.J. McCarthy",
-    "p": "QB",
-    "h": "Jbird531",
-    "g": 3,
-    "avg": 11.5,
-    "proj": 14.8,
-    "hi": 18.1,
-    "lo": 6.3,
-    "boom": 0,
-    "bust": 1,
-    "label": "Mixed"
-   },
-   {
     "n": "Jordan Watkins",
     "p": "WR",
     "h": "Wallner",
@@ -4097,43 +4309,43 @@
     "label": "Mixed"
    },
    {
-    "n": "Juwan Johnson",
-    "p": "TE",
-    "h": "HillBillyWorm",
+    "n": "Alvin Kamara",
+    "p": "RB",
+    "h": "YoungBuck04",
     "g": 9,
-    "avg": 10.9,
-    "proj": 12.4,
-    "hi": 26.3,
-    "lo": 0,
-    "boom": 1,
-    "bust": 2,
+    "avg": 10.8,
+    "proj": 8.5,
+    "hi": 22.8,
+    "lo": 2.6,
+    "boom": 2,
+    "bust": 1,
     "label": "Mixed"
    },
    {
-    "n": "Devaughn Vele",
-    "p": "WR",
-    "h": "butterygoop",
-    "g": 9,
-    "avg": 10.3,
-    "proj": 9.6,
-    "hi": 19.9,
-    "lo": 3.4,
-    "boom": 1,
-    "bust": 2,
-    "label": "Mixed"
-   },
-   {
-    "n": "DK Metcalf",
-    "p": "WR",
+    "n": "Jacory Croskey-Merritt",
+    "p": "RB",
     "h": "brettmn13",
-    "g": 9,
-    "avg": 10.3,
-    "proj": 11.9,
-    "hi": 20.3,
-    "lo": 1.4,
-    "boom": 0,
-    "bust": 3,
-    "label": "Mixed"
+    "g": 6,
+    "avg": 9.9,
+    "proj": 10.2,
+    "hi": 15.7,
+    "lo": 5.3,
+    "boom": 1,
+    "bust": 1,
+    "label": "Steady"
+   },
+   {
+    "n": "Pat Bryant",
+    "p": "WR",
+    "h": "Wallner",
+    "g": 6,
+    "avg": 8.9,
+    "proj": 7.6,
+    "hi": 15.6,
+    "lo": 1.6,
+    "boom": 1,
+    "bust": 1,
+    "label": "Steady"
    },
    {
     "n": "Brian Robinson Jr.",
@@ -4149,16 +4361,16 @@
     "label": "Steady"
    },
    {
-    "n": "Makai Lemon",
-    "p": "WR",
-    "h": "triccster",
+    "n": "Rachaad White",
+    "p": "RB",
+    "h": "TuanonStan",
     "g": 9,
     "avg": 8.2,
-    "proj": 7.5,
-    "hi": 19.7,
-    "lo": 1.9,
-    "boom": 1,
-    "bust": 2,
+    "proj": 9.3,
+    "hi": 15.7,
+    "lo": 0,
+    "boom": 0,
+    "bust": 3,
     "label": "Mixed"
    },
    {
@@ -4175,45 +4387,6 @@
     "label": "Mixed"
    },
    {
-    "n": "Darnell Washington",
-    "p": "TE",
-    "h": "DMsourbeer",
-    "g": 9,
-    "avg": 8.2,
-    "proj": 6.5,
-    "hi": 14.5,
-    "lo": 2.0,
-    "boom": 1,
-    "bust": 2,
-    "label": "Mixed"
-   },
-   {
-    "n": "Courtland Sutton",
-    "p": "WR",
-    "h": "BROCKSTARxD",
-    "g": 9,
-    "avg": 7.1,
-    "proj": 9.1,
-    "hi": 15.5,
-    "lo": 1.4,
-    "boom": 1,
-    "bust": 2,
-    "label": "Mixed"
-   },
-   {
-    "n": "Kenny Gainwell",
-    "p": "RB",
-    "h": "HillBillyWorm",
-    "g": 9,
-    "avg": 7.1,
-    "proj": 8.2,
-    "hi": 14.0,
-    "lo": 2.8,
-    "boom": 0,
-    "bust": 3,
-    "label": "Mixed"
-   },
-   {
     "n": "Jadarian Price",
     "p": "RB",
     "h": "HillBillyWorm",
@@ -4224,32 +4397,6 @@
     "lo": 0.2,
     "boom": 0,
     "bust": 2,
-    "label": "Mixed"
-   },
-   {
-    "n": "Cade Otton",
-    "p": "TE",
-    "h": "Colt45Johnson",
-    "g": 9,
-    "avg": 6.1,
-    "proj": 9.4,
-    "hi": 10.3,
-    "lo": 0,
-    "boom": 0,
-    "bust": 3,
-    "label": "Mixed"
-   },
-   {
-    "n": "Oronde Gadsden",
-    "p": "TE",
-    "h": "YoungBuck04",
-    "g": 9,
-    "avg": 6.0,
-    "proj": 6.8,
-    "hi": 12.7,
-    "lo": 0,
-    "boom": 0,
-    "bust": 3,
     "label": "Mixed"
    },
    {
@@ -4266,42 +4413,29 @@
     "label": "Mixed"
    },
    {
-    "n": "Noah Gray",
-    "p": "TE",
-    "h": "DMsourbeer",
-    "g": 9,
-    "avg": 5.4,
-    "proj": 4.7,
-    "hi": 10.5,
-    "lo": 0,
-    "boom": 0,
-    "bust": 3,
-    "label": "Mixed"
-   },
-   {
-    "n": "Keaton Mitchell",
+    "n": "Zonovan Knight",
     "p": "RB",
-    "h": "Colt45Johnson",
-    "g": 9,
-    "avg": 5.4,
-    "proj": 6.7,
-    "hi": 13.7,
-    "lo": -0.6,
-    "boom": 0,
-    "bust": 3,
-    "label": "Mixed"
-   },
-   {
-    "n": "Jack Bech",
-    "p": "WR",
     "h": "Wallner",
     "g": 3,
-    "avg": 4.9,
-    "proj": 5.3,
-    "hi": 11.3,
-    "lo": 0,
+    "avg": 5.6,
+    "proj": 7.6,
+    "hi": 9.3,
+    "lo": 1.9,
     "boom": 0,
     "bust": 1,
+    "label": "Mixed"
+   },
+   {
+    "n": "Austin Ekeler",
+    "p": "RB",
+    "h": "HillBillyWorm",
+    "g": 6,
+    "avg": 5.3,
+    "proj": 6.4,
+    "hi": 9.2,
+    "lo": 2.4,
+    "boom": 0,
+    "bust": 2,
     "label": "Mixed"
    },
    {
@@ -4315,6 +4449,19 @@
     "lo": 0,
     "boom": 0,
     "bust": 1,
+    "label": "Mixed"
+   },
+   {
+    "n": "Marvin Mims Jr.",
+    "p": "WR",
+    "h": "brettmn13",
+    "g": 6,
+    "avg": 3.8,
+    "proj": 4.5,
+    "hi": 7.6,
+    "lo": 0,
+    "boom": 0,
+    "bust": 2,
     "label": "Mixed"
    },
    {
@@ -4344,16 +4491,81 @@
     "label": "Mixed"
    },
    {
-    "n": "Kirk Cousins",
+    "n": "Bryce Young",
     "p": "QB",
-    "h": "Colt45Johnson",
+    "h": "brettmn13",
     "g": 10,
-    "avg": 19.4,
-    "proj": 15.2,
-    "hi": 28.2,
-    "lo": 12.7,
-    "boom": 3,
-    "bust": 0,
+    "avg": 17.6,
+    "proj": 17.3,
+    "hi": 32.4,
+    "lo": 6.4,
+    "boom": 1,
+    "bust": 2,
+    "label": "Mixed"
+   },
+   {
+    "n": "Jaylen Warren",
+    "p": "RB",
+    "h": "butterygoop",
+    "g": 10,
+    "avg": 15.2,
+    "proj": 15.8,
+    "hi": 36.8,
+    "lo": 4.9,
+    "boom": 1,
+    "bust": 2,
+    "label": "Mixed"
+   },
+   {
+    "n": "Tetairoa McMillan",
+    "p": "WR",
+    "h": "HillBillyWorm",
+    "g": 10,
+    "avg": 14.8,
+    "proj": 14.6,
+    "hi": 44.2,
+    "lo": 3.7,
+    "boom": 1,
+    "bust": 2,
+    "label": "Mixed"
+   },
+   {
+    "n": "Cam Ward",
+    "p": "QB",
+    "h": "Thnu",
+    "g": 10,
+    "avg": 14.4,
+    "proj": 13.5,
+    "hi": 24.3,
+    "lo": 6.0,
+    "boom": 2,
+    "bust": 1,
+    "label": "Mixed"
+   },
+   {
+    "n": "Bo Nix",
+    "p": "QB",
+    "h": "Wallner",
+    "g": 10,
+    "avg": 13.9,
+    "proj": 16.3,
+    "hi": 25.2,
+    "lo": 3.4,
+    "boom": 0,
+    "bust": 3,
+    "label": "Mixed"
+   },
+   {
+    "n": "Luther Burden III",
+    "p": "WR",
+    "h": "TuanonStan",
+    "g": 10,
+    "avg": 13.8,
+    "proj": 12.5,
+    "hi": 23.7,
+    "lo": 3.3,
+    "boom": 2,
+    "bust": 1,
     "label": "Mixed"
    },
    {
@@ -4370,16 +4582,29 @@
     "label": "Mixed"
    },
    {
-    "n": "Geno Smith",
-    "p": "QB",
-    "h": "DMsourbeer",
+    "n": "Jameson Williams",
+    "p": "WR",
+    "h": "Colt45Johnson",
     "g": 10,
-    "avg": 13.5,
-    "proj": 14.9,
-    "hi": 25.0,
-    "lo": 5.9,
-    "boom": 2,
-    "bust": 1,
+    "avg": 13.4,
+    "proj": 12.3,
+    "hi": 26.1,
+    "lo": 5.0,
+    "boom": 1,
+    "bust": 2,
+    "label": "Mixed"
+   },
+   {
+    "n": "Sam LaPorta",
+    "p": "TE",
+    "h": "butterygoop",
+    "g": 10,
+    "avg": 12.4,
+    "proj": 14.7,
+    "hi": 26.4,
+    "lo": 3.1,
+    "boom": 1,
+    "bust": 2,
     "label": "Mixed"
    },
    {
@@ -4409,16 +4634,81 @@
     "label": "Mixed"
    },
    {
-    "n": "Michael Mayer",
+    "n": "Dalton Schultz",
     "p": "TE",
-    "h": "Jbird531",
+    "h": "triccster",
     "g": 10,
-    "avg": 10.5,
-    "proj": 8.7,
-    "hi": 20.2,
-    "lo": 1.7,
-    "boom": 2,
+    "avg": 10.0,
+    "proj": 11.2,
+    "hi": 32.0,
+    "lo": 2.6,
+    "boom": 1,
+    "bust": 2,
+    "label": "Mixed"
+   },
+   {
+    "n": "Darnell Washington",
+    "p": "TE",
+    "h": "DMsourbeer",
+    "g": 10,
+    "avg": 8.1,
+    "proj": 6.6,
+    "hi": 14.5,
+    "lo": 2.0,
+    "boom": 1,
+    "bust": 2,
+    "label": "Mixed"
+   },
+   {
+    "n": "Kenny Gainwell",
+    "p": "RB",
+    "h": "HillBillyWorm",
+    "g": 10,
+    "avg": 7.3,
+    "proj": 8.2,
+    "hi": 14.0,
+    "lo": 2.8,
+    "boom": 0,
+    "bust": 3,
+    "label": "Mixed"
+   },
+   {
+    "n": "Noah Gray",
+    "p": "TE",
+    "h": "DMsourbeer",
+    "g": 10,
+    "avg": 5.6,
+    "proj": 4.7,
+    "hi": 10.5,
+    "lo": 0,
+    "boom": 0,
+    "bust": 3,
+    "label": "Mixed"
+   },
+   {
+    "n": "Caleb Williams",
+    "p": "QB",
+    "h": "HillBillyWorm",
+    "g": 7,
+    "avg": 18.4,
+    "proj": 17.6,
+    "hi": 37.3,
+    "lo": 7.7,
+    "boom": 1,
     "bust": 1,
+    "label": "Steady"
+   },
+   {
+    "n": "Mike Evans",
+    "p": "WR",
+    "h": "Wallner",
+    "g": 7,
+    "avg": 16.0,
+    "proj": 13.7,
+    "hi": 26.3,
+    "lo": 8.4,
+    "boom": 2,
+    "bust": 0,
     "label": "Mixed"
    },
    {
@@ -4435,27 +4725,27 @@
     "label": "Steady"
    },
    {
-    "n": "Dallas Goedert",
-    "p": "TE",
-    "h": "YoungBuck04",
+    "n": "Deebo Samuel Sr.",
+    "p": "WR",
+    "h": "Wallner",
     "g": 7,
-    "avg": 12.8,
-    "proj": 12.0,
-    "hi": 25.7,
-    "lo": 1.9,
+    "avg": 13.1,
+    "proj": 10.1,
+    "hi": 25.9,
+    "lo": 1.5,
     "boom": 1,
     "bust": 1,
     "label": "Steady"
    },
    {
-    "n": "Carnell Tate",
+    "n": "Xavier Hutchinson",
     "p": "WR",
-    "h": "YoungBuck04",
+    "h": "BROCKSTARxD",
     "g": 7,
-    "avg": 10.6,
-    "proj": 10.7,
-    "hi": 19.5,
-    "lo": 1.6,
+    "avg": 9.2,
+    "proj": 6.2,
+    "hi": 15.8,
+    "lo": 3.3,
     "boom": 1,
     "bust": 1,
     "label": "Steady"
@@ -4474,19 +4764,6 @@
     "label": "Steady"
    },
    {
-    "n": "Elic Ayomanor",
-    "p": "WR",
-    "h": "butterygoop",
-    "g": 7,
-    "avg": 5.1,
-    "proj": 6.6,
-    "hi": 12.9,
-    "lo": 1.3,
-    "boom": 0,
-    "bust": 2,
-    "label": "Mixed"
-   },
-   {
     "n": "Cole Kmet",
     "p": "TE",
     "h": "butterygoop",
@@ -4500,53 +4777,105 @@
     "label": "Mixed"
    },
    {
-    "n": "Jonah Coleman",
-    "p": "RB",
-    "h": "triccster",
-    "g": 4,
-    "avg": 15.7,
-    "proj": 9.5,
-    "hi": 20.4,
-    "lo": 8.9,
-    "boom": 1,
+    "n": "Laquon Treadwell",
+    "p": "WR",
+    "h": "DMsourbeer",
+    "g": 7,
+    "avg": 3.9,
+    "proj": 5.5,
+    "hi": 11.4,
+    "lo": 0,
+    "boom": 0,
+    "bust": 2,
+    "label": "Mixed"
+   },
+   {
+    "n": "Dak Prescott",
+    "p": "QB",
+    "h": "Colt45Johnson",
+    "g": 11,
+    "avg": 22.1,
+    "proj": 18.8,
+    "hi": 35.9,
+    "lo": 13.0,
+    "boom": 3,
     "bust": 0,
     "label": "Mixed"
    },
    {
-    "n": "Stefon Diggs",
+    "n": "Geno Smith",
+    "p": "QB",
+    "h": "DMsourbeer",
+    "g": 11,
+    "avg": 14.1,
+    "proj": 15.0,
+    "hi": 25.0,
+    "lo": 5.9,
+    "boom": 2,
+    "bust": 1,
+    "label": "Steady"
+   },
+   {
+    "n": "Ryan Flournoy",
+    "p": "WR",
+    "h": "triccster",
+    "g": 11,
+    "avg": 9.5,
+    "proj": 8.5,
+    "hi": 19.1,
+    "lo": 2.1,
+    "boom": 2,
+    "bust": 1,
+    "label": "Steady"
+   },
+   {
+    "n": "Justice Hill",
+    "p": "RB",
+    "h": "DMsourbeer",
+    "g": 11,
+    "avg": 7.9,
+    "proj": 6.5,
+    "hi": 18.2,
+    "lo": 3.3,
+    "boom": 2,
+    "bust": 1,
+    "label": "Steady"
+   },
+   {
+    "n": "J.J. McCarthy",
+    "p": "QB",
+    "h": "Jbird531",
+    "g": 4,
+    "avg": 12.2,
+    "proj": 14.6,
+    "hi": 18.1,
+    "lo": 6.3,
+    "boom": 0,
+    "bust": 1,
+    "label": "Mixed"
+   },
+   {
+    "n": "Carnell Tate",
     "p": "WR",
     "h": "YoungBuck04",
     "g": 8,
-    "avg": 13.8,
-    "proj": 11.2,
-    "hi": 21.7,
-    "lo": 7.3,
-    "boom": 2,
-    "bust": 0,
-    "label": "Mixed"
-   },
-   {
-    "n": "Tyler Warren",
-    "p": "TE",
-    "h": "Jbird531",
-    "g": 8,
-    "avg": 13.3,
-    "proj": 14.4,
-    "hi": 24.9,
-    "lo": 3.4,
+    "avg": 11.0,
+    "proj": 11.0,
+    "hi": 19.5,
+    "lo": 1.6,
     "boom": 1,
     "bust": 1,
     "label": "Steady"
    },
    {
-    "n": "Rachaad White",
-    "p": "RB",
-    "h": "TuanonStan",
+    "n": "Emeka Egbuka",
+    "p": "WR",
+    "h": "BROCKSTARxD",
     "g": 8,
-    "avg": 9.2,
-    "proj": 9.4,
-    "hi": 15.7,
-    "lo": 3.0,
+    "avg": 10.2,
+    "proj": 10.7,
+    "hi": 17.8,
+    "lo": 3.3,
     "boom": 0,
     "bust": 2,
     "label": "Mixed"
@@ -4565,251 +4894,43 @@
     "label": "Mixed"
    },
    {
+    "n": "Elic Ayomanor",
+    "p": "WR",
+    "h": "butterygoop",
+    "g": 8,
+    "avg": 5.2,
+    "proj": 7.0,
+    "hi": 12.9,
+    "lo": 1.3,
+    "boom": 0,
+    "bust": 2,
+    "label": "Mixed"
+   },
+   {
+    "n": "Stefon Diggs",
+    "p": "WR",
+    "h": "YoungBuck04",
+    "g": 9,
+    "avg": 13.2,
+    "proj": 11.4,
+    "hi": 21.7,
+    "lo": 7.3,
+    "boom": 2,
+    "bust": 0,
+    "label": "Mixed"
+   },
+   {
     "n": "Jahmyr Gibbs",
     "p": "RB",
     "h": "Colt45Johnson",
-    "g": 9,
+    "g": 10,
     "avg": 27.9,
-    "proj": 24.6,
+    "proj": 24.5,
     "hi": 44.2,
     "lo": 13.4,
     "boom": 2,
     "bust": 0,
     "label": "Mixed"
-   },
-   {
-    "n": "Joe Burrow",
-    "p": "QB",
-    "h": "Colt45Johnson",
-    "g": 9,
-    "avg": 26.3,
-    "proj": 19.6,
-    "hi": 42.5,
-    "lo": 15.2,
-    "boom": 2,
-    "bust": 0,
-    "label": "Mixed"
-   },
-   {
-    "n": "Josh Allen",
-    "p": "QB",
-    "h": "butterygoop",
-    "g": 9,
-    "avg": 25.1,
-    "proj": 22.5,
-    "hi": 39.8,
-    "lo": 13.9,
-    "boom": 2,
-    "bust": 0,
-    "label": "Mixed"
-   },
-   {
-    "n": "C.J. Stroud",
-    "p": "QB",
-    "h": "butterygoop",
-    "g": 9,
-    "avg": 20.5,
-    "proj": 16.3,
-    "hi": 36.4,
-    "lo": 11.7,
-    "boom": 2,
-    "bust": 0,
-    "label": "Mixed"
-   },
-   {
-    "n": "Trevor Lawrence",
-    "p": "QB",
-    "h": "HillBillyWorm",
-    "g": 9,
-    "avg": 19.6,
-    "proj": 18.7,
-    "hi": 28.3,
-    "lo": 7.2,
-    "boom": 1,
-    "bust": 1,
-    "label": "Steady"
-   },
-   {
-    "n": "Jared Goff",
-    "p": "QB",
-    "h": "triccster",
-    "g": 9,
-    "avg": 18.4,
-    "proj": 18.4,
-    "hi": 27.9,
-    "lo": 6.3,
-    "boom": 1,
-    "bust": 1,
-    "label": "Steady"
-   },
-   {
-    "n": "Tyler Shough",
-    "p": "QB",
-    "h": "triccster",
-    "g": 9,
-    "avg": 17.1,
-    "proj": 16.3,
-    "hi": 27.0,
-    "lo": 1.8,
-    "boom": 1,
-    "bust": 1,
-    "label": "Steady"
-   },
-   {
-    "n": "George Kittle",
-    "p": "TE",
-    "h": "Colt45Johnson",
-    "g": 9,
-    "avg": 16.5,
-    "proj": 15.7,
-    "hi": 29.2,
-    "lo": 4.2,
-    "boom": 1,
-    "bust": 1,
-    "label": "Steady"
-   },
-   {
-    "n": "Bhayshul Tuten",
-    "p": "RB",
-    "h": "HillBillyWorm",
-    "g": 9,
-    "avg": 16.4,
-    "proj": 12.3,
-    "hi": 29.9,
-    "lo": 8.9,
-    "boom": 2,
-    "bust": 0,
-    "label": "Mixed"
-   },
-   {
-    "n": "Chris Olave",
-    "p": "WR",
-    "h": "butterygoop",
-    "g": 9,
-    "avg": 16.4,
-    "proj": 16.7,
-    "hi": 28.2,
-    "lo": 6.0,
-    "boom": 1,
-    "bust": 1,
-    "label": "Steady"
-   },
-   {
-    "n": "Jaylen Warren",
-    "p": "RB",
-    "h": "butterygoop",
-    "g": 9,
-    "avg": 16.3,
-    "proj": 15.8,
-    "hi": 36.8,
-    "lo": 8.1,
-    "boom": 1,
-    "bust": 1,
-    "label": "Steady"
-   },
-   {
-    "n": "Luther Burden III",
-    "p": "WR",
-    "h": "TuanonStan",
-    "g": 9,
-    "avg": 14.9,
-    "proj": 12.2,
-    "hi": 23.7,
-    "lo": 6.2,
-    "boom": 2,
-    "bust": 0,
-    "label": "Mixed"
-   },
-   {
-    "n": "Jacoby Brissett",
-    "p": "QB",
-    "h": "YoungBuck04",
-    "g": 9,
-    "avg": 14.6,
-    "proj": 14.6,
-    "hi": 26.3,
-    "lo": 4.5,
-    "boom": 1,
-    "bust": 1,
-    "label": "Steady"
-   },
-   {
-    "n": "Chase Brown",
-    "p": "RB",
-    "h": "Wallner",
-    "g": 9,
-    "avg": 14.2,
-    "proj": 16.1,
-    "hi": 28.3,
-    "lo": 6.0,
-    "boom": 1,
-    "bust": 1,
-    "label": "Steady"
-   },
-   {
-    "n": "Dalton Schultz",
-    "p": "TE",
-    "h": "triccster",
-    "g": 9,
-    "avg": 10.8,
-    "proj": 11.3,
-    "hi": 32.0,
-    "lo": 3.9,
-    "boom": 1,
-    "bust": 1,
-    "label": "Steady"
-   },
-   {
-    "n": "Brenton Strange",
-    "p": "TE",
-    "h": "HillBillyWorm",
-    "g": 9,
-    "avg": 10.6,
-    "proj": 11.2,
-    "hi": 19.0,
-    "lo": 4.7,
-    "boom": 0,
-    "bust": 2,
-    "label": "Mixed"
-   },
-   {
-    "n": "Aaron Jones Sr.",
-    "p": "RB",
-    "h": "Thnu",
-    "g": 9,
-    "avg": 10.3,
-    "proj": 11.8,
-    "hi": 17.7,
-    "lo": 2.6,
-    "boom": 0,
-    "bust": 2,
-    "label": "Mixed"
-   },
-   {
-    "n": "Keenan Allen",
-    "p": "WR",
-    "h": "YoungBuck04",
-    "g": 9,
-    "avg": 10.2,
-    "proj": 8.7,
-    "hi": 18.3,
-    "lo": 1.5,
-    "boom": 1,
-    "bust": 1,
-    "label": "Steady"
-   },
-   {
-    "n": "Jakobi Meyers",
-    "p": "WR",
-    "h": "triccster",
-    "g": 9,
-    "avg": 9.1,
-    "proj": 9.1,
-    "hi": 19.4,
-    "lo": 3.8,
-    "boom": 1,
-    "bust": 1,
-    "label": "Steady"
    },
    {
     "n": "Jaxon Smith-Njigba",
@@ -4825,30 +4946,69 @@
     "label": "Mixed"
    },
    {
-    "n": "Trey McBride",
-    "p": "TE",
-    "h": "butterygoop",
+    "n": "Joe Burrow",
+    "p": "QB",
+    "h": "Colt45Johnson",
     "g": 10,
-    "avg": 20.9,
-    "proj": 19.6,
-    "hi": 32.1,
-    "lo": 11.2,
+    "avg": 25.6,
+    "proj": 20.3,
+    "hi": 42.5,
+    "lo": 15.2,
     "boom": 2,
     "bust": 0,
     "label": "Mixed"
    },
    {
-    "n": "Dak Prescott",
+    "n": "Josh Allen",
     "p": "QB",
-    "h": "Colt45Johnson",
+    "h": "butterygoop",
     "g": 10,
-    "avg": 20.7,
-    "proj": 18.7,
-    "hi": 35.4,
-    "lo": 13.0,
+    "avg": 24.0,
+    "proj": 22.7,
+    "hi": 39.8,
+    "lo": 13.9,
     "boom": 2,
     "bust": 0,
     "label": "Mixed"
+   },
+   {
+    "n": "C.J. Stroud",
+    "p": "QB",
+    "h": "butterygoop",
+    "g": 10,
+    "avg": 20.6,
+    "proj": 16.7,
+    "hi": 36.4,
+    "lo": 11.7,
+    "boom": 2,
+    "bust": 0,
+    "label": "Mixed"
+   },
+   {
+    "n": "Trevor Lawrence",
+    "p": "QB",
+    "h": "HillBillyWorm",
+    "g": 10,
+    "avg": 18.9,
+    "proj": 18.8,
+    "hi": 28.3,
+    "lo": 7.2,
+    "boom": 1,
+    "bust": 1,
+    "label": "Steady"
+   },
+   {
+    "n": "Jared Goff",
+    "p": "QB",
+    "h": "triccster",
+    "g": 10,
+    "avg": 18.6,
+    "proj": 18.2,
+    "hi": 27.9,
+    "lo": 6.3,
+    "boom": 1,
+    "bust": 1,
+    "label": "Steady"
    },
    {
     "n": "Matthew Golden",
@@ -4877,6 +5037,45 @@
     "label": "Steady"
    },
    {
+    "n": "Tyler Shough",
+    "p": "QB",
+    "h": "triccster",
+    "g": 10,
+    "avg": 16.9,
+    "proj": 16.3,
+    "hi": 27.0,
+    "lo": 1.8,
+    "boom": 1,
+    "bust": 1,
+    "label": "Steady"
+   },
+   {
+    "n": "George Kittle",
+    "p": "TE",
+    "h": "Colt45Johnson",
+    "g": 10,
+    "avg": 16.9,
+    "proj": 15.5,
+    "hi": 29.2,
+    "lo": 4.2,
+    "boom": 1,
+    "bust": 1,
+    "label": "Steady"
+   },
+   {
+    "n": "Chris Olave",
+    "p": "WR",
+    "h": "butterygoop",
+    "g": 10,
+    "avg": 16.7,
+    "proj": 16.5,
+    "hi": 28.2,
+    "lo": 6.0,
+    "boom": 1,
+    "bust": 1,
+    "label": "Steady"
+   },
+   {
     "n": "Lamar Jackson",
     "p": "QB",
     "h": "Wallner",
@@ -4890,16 +5089,68 @@
     "label": "Mixed"
    },
    {
-    "n": "Ryan Flournoy",
-    "p": "WR",
-    "h": "triccster",
+    "n": "Bhayshul Tuten",
+    "p": "RB",
+    "h": "HillBillyWorm",
     "g": 10,
-    "avg": 10.3,
-    "proj": 8.4,
-    "hi": 19.1,
-    "lo": 4.2,
+    "avg": 15.6,
+    "proj": 12.6,
+    "hi": 29.9,
+    "lo": 8.3,
     "boom": 2,
     "bust": 0,
+    "label": "Mixed"
+   },
+   {
+    "n": "Jacoby Brissett",
+    "p": "QB",
+    "h": "YoungBuck04",
+    "g": 10,
+    "avg": 14.6,
+    "proj": 14.3,
+    "hi": 26.3,
+    "lo": 4.5,
+    "boom": 1,
+    "bust": 1,
+    "label": "Steady"
+   },
+   {
+    "n": "Chase Brown",
+    "p": "RB",
+    "h": "Wallner",
+    "g": 10,
+    "avg": 13.6,
+    "proj": 16.0,
+    "hi": 28.3,
+    "lo": 6.0,
+    "boom": 1,
+    "bust": 1,
+    "label": "Steady"
+   },
+   {
+    "n": "Aaron Jones Sr.",
+    "p": "RB",
+    "h": "Thnu",
+    "g": 10,
+    "avg": 10.4,
+    "proj": 11.5,
+    "hi": 17.7,
+    "lo": 2.6,
+    "boom": 0,
+    "bust": 2,
+    "label": "Mixed"
+   },
+   {
+    "n": "Brenton Strange",
+    "p": "TE",
+    "h": "HillBillyWorm",
+    "g": 10,
+    "avg": 10.2,
+    "proj": 11.2,
+    "hi": 19.0,
+    "lo": 4.7,
+    "boom": 0,
+    "bust": 2,
     "label": "Mixed"
    },
    {
@@ -4916,6 +5167,19 @@
     "label": "Mixed"
    },
    {
+    "n": "Keenan Allen",
+    "p": "WR",
+    "h": "YoungBuck04",
+    "g": 10,
+    "avg": 9.9,
+    "proj": 8.4,
+    "hi": 18.3,
+    "lo": 1.5,
+    "boom": 1,
+    "bust": 1,
+    "label": "Steady"
+   },
+   {
     "n": "Mack Hollins",
     "p": "WR",
     "h": "BROCKSTARxD",
@@ -4929,17 +5193,17 @@
     "label": "Mixed"
    },
    {
-    "n": "Jacory Croskey-Merritt",
-    "p": "RB",
-    "h": "brettmn13",
-    "g": 5,
-    "avg": 8.8,
-    "proj": 10.7,
-    "hi": 14.2,
-    "lo": 5.3,
-    "boom": 0,
+    "n": "Jakobi Meyers",
+    "p": "WR",
+    "h": "triccster",
+    "g": 10,
+    "avg": 9.4,
+    "proj": 9.0,
+    "hi": 19.4,
+    "lo": 3.8,
+    "boom": 1,
     "bust": 1,
-    "label": "Mixed"
+    "label": "Steady"
    },
    {
     "n": "AJ Barner",
@@ -4968,54 +5232,67 @@
     "label": "Mixed"
    },
    {
-    "n": "Justice Hill",
+    "n": "Seth McGowan",
     "p": "RB",
-    "h": "DMsourbeer",
-    "g": 10,
-    "avg": 7.0,
-    "proj": 6.4,
-    "hi": 18.2,
-    "lo": 3.3,
-    "boom": 1,
-    "bust": 1,
-    "label": "Steady"
-   },
-   {
-    "n": "Jordan Mason",
-    "p": "RB",
-    "h": "brettmn13",
+    "h": "Jbird531",
     "g": 5,
-    "avg": 6.6,
-    "proj": 9.4,
-    "hi": 11.9,
-    "lo": 2.0,
+    "avg": 6.5,
+    "proj": 5.8,
+    "hi": 13.7,
+    "lo": 1.8,
     "boom": 0,
     "bust": 1,
     "label": "Mixed"
    },
    {
-    "n": "Mike Evans",
+    "n": "Chris Godwin Jr.",
     "p": "WR",
-    "h": "Wallner",
-    "g": 6,
-    "avg": 14.8,
-    "proj": 13.7,
-    "hi": 26.3,
-    "lo": 8.4,
-    "boom": 1,
+    "h": "DMsourbeer",
+    "g": 10,
+    "avg": 6.2,
+    "proj": 10.1,
+    "hi": 9.1,
+    "lo": 0,
+    "boom": 0,
+    "bust": 2,
+    "label": "Mixed"
+   },
+   {
+    "n": "Dohnte Meyers",
+    "p": "WR",
+    "h": "YoungBuck04",
+    "g": 5,
+    "avg": 5.8,
+    "proj": 4.8,
+    "hi": 10.0,
+    "lo": 1.2,
+    "boom": 0,
+    "bust": 1,
+    "label": "Mixed"
+   },
+   {
+    "n": "Trey McBride",
+    "p": "TE",
+    "h": "butterygoop",
+    "g": 11,
+    "avg": 20.8,
+    "proj": 19.3,
+    "hi": 32.1,
+    "lo": 11.2,
+    "boom": 2,
     "bust": 0,
     "label": "Steady"
    },
    {
-    "n": "Ollie Gordon II",
+    "n": "Ashton Jeanty",
     "p": "RB",
-    "h": "brettmn13",
-    "g": 6,
-    "avg": 13.3,
-    "proj": 12.4,
-    "hi": 18.0,
-    "lo": 6.9,
-    "boom": 1,
+    "h": "Colt45Johnson",
+    "g": 11,
+    "avg": 16.1,
+    "proj": 14.4,
+    "hi": 32.7,
+    "lo": 7.0,
+    "boom": 2,
     "bust": 0,
     "label": "Steady"
    },
@@ -5046,32 +5323,6 @@
     "label": "Steady"
    },
    {
-    "n": "Xavier Hutchinson",
-    "p": "WR",
-    "h": "BROCKSTARxD",
-    "g": 6,
-    "avg": 10.2,
-    "proj": 6.0,
-    "hi": 15.8,
-    "lo": 6.7,
-    "boom": 1,
-    "bust": 0,
-    "label": "Steady"
-   },
-   {
-    "n": "Saquon Barkley",
-    "p": "RB",
-    "h": "butterygoop",
-    "g": 6,
-    "avg": 9.4,
-    "proj": 14.7,
-    "hi": 15.1,
-    "lo": 3.0,
-    "boom": 0,
-    "bust": 1,
-    "label": "Steady"
-   },
-   {
     "n": "Dontayvion Wicks",
     "p": "WR",
     "h": "Colt45Johnson",
@@ -5085,40 +5336,14 @@
     "label": "Steady"
    },
    {
-    "n": "Rico Dowdle",
+    "n": "Jordan Mason",
     "p": "RB",
-    "h": "Colt45Johnson",
+    "h": "brettmn13",
     "g": 6,
-    "avg": 8.2,
-    "proj": 9.4,
-    "hi": 14.6,
-    "lo": 4.1,
-    "boom": 0,
-    "bust": 1,
-    "label": "Steady"
-   },
-   {
-    "n": "Ty Johnson",
-    "p": "RB",
-    "h": "YoungBuck04",
-    "g": 6,
-    "avg": 5.2,
-    "proj": 5.1,
-    "hi": 11.2,
-    "lo": 1.4,
-    "boom": 0,
-    "bust": 1,
-    "label": "Steady"
-   },
-   {
-    "n": "Laquon Treadwell",
-    "p": "WR",
-    "h": "DMsourbeer",
-    "g": 6,
-    "avg": 4.6,
-    "proj": 5.3,
-    "hi": 11.4,
-    "lo": 0,
+    "avg": 6.2,
+    "proj": 9.3,
+    "hi": 11.9,
+    "lo": 2.0,
     "boom": 0,
     "bust": 1,
     "label": "Steady"
@@ -5137,42 +5362,68 @@
     "label": "Steady"
    },
    {
-    "n": "Jayden Daniels",
-    "p": "QB",
+    "n": "Ollie Gordon II",
+    "p": "RB",
     "h": "brettmn13",
     "g": 7,
-    "avg": 19.4,
-    "proj": 17.9,
-    "hi": 32.3,
-    "lo": 13.6,
+    "avg": 12.7,
+    "proj": 12.3,
+    "hi": 18.0,
+    "lo": 6.9,
     "boom": 1,
     "bust": 0,
     "label": "Steady"
    },
    {
-    "n": "Rashee Rice",
-    "p": "WR",
-    "h": "Wallner",
+    "n": "Saquon Barkley",
+    "p": "RB",
+    "h": "butterygoop",
     "g": 7,
-    "avg": 11.3,
-    "proj": 13.8,
-    "hi": 18.3,
-    "lo": 0,
+    "avg": 10.0,
+    "proj": 14.4,
+    "hi": 15.1,
+    "lo": 3.0,
     "boom": 0,
     "bust": 1,
     "label": "Steady"
    },
    {
-    "n": "Emeka Egbuka",
-    "p": "WR",
-    "h": "BROCKSTARxD",
+    "n": "Rico Dowdle",
+    "p": "RB",
+    "h": "Colt45Johnson",
     "g": 7,
-    "avg": 11.1,
-    "proj": 10.8,
-    "hi": 17.8,
-    "lo": 3.3,
+    "avg": 8.1,
+    "proj": 9.4,
+    "hi": 14.6,
+    "lo": 4.1,
     "boom": 0,
     "bust": 1,
+    "label": "Steady"
+   },
+   {
+    "n": "Ty Johnson",
+    "p": "RB",
+    "h": "YoungBuck04",
+    "g": 7,
+    "avg": 6.3,
+    "proj": 5.3,
+    "hi": 12.7,
+    "lo": 1.4,
+    "boom": 0,
+    "bust": 1,
+    "label": "Steady"
+   },
+   {
+    "n": "Jayden Daniels",
+    "p": "QB",
+    "h": "brettmn13",
+    "g": 8,
+    "avg": 19.1,
+    "proj": 18.3,
+    "hi": 32.3,
+    "lo": 13.6,
+    "boom": 1,
+    "bust": 0,
     "label": "Steady"
    },
    {
@@ -5189,12 +5440,38 @@
     "label": "Steady"
    },
    {
+    "n": "Rashee Rice",
+    "p": "WR",
+    "h": "Wallner",
+    "g": 8,
+    "avg": 11.3,
+    "proj": 14.0,
+    "hi": 18.3,
+    "lo": 0,
+    "boom": 0,
+    "bust": 1,
+    "label": "Steady"
+   },
+   {
+    "n": "Antonio Williams",
+    "p": "WR",
+    "h": "YoungBuck04",
+    "g": 9,
+    "avg": 8.6,
+    "proj": 7.6,
+    "hi": 21.2,
+    "lo": 3.5,
+    "boom": 1,
+    "bust": 0,
+    "label": "Steady"
+   },
+   {
     "n": "Tre' Harris",
     "p": "WR",
     "h": "Jbird531",
-    "g": 8,
-    "avg": 7.6,
-    "proj": 7.1,
+    "g": 9,
+    "avg": 7.3,
+    "proj": 7.0,
     "hi": 13.6,
     "lo": 3.6,
     "boom": 0,
@@ -5205,91 +5482,13 @@
     "n": "Christian McCaffrey",
     "p": "RB",
     "h": "BROCKSTARxD",
-    "g": 9,
-    "avg": 23.6,
+    "g": 10,
+    "avg": 22.6,
     "proj": 20.3,
     "hi": 46.3,
     "lo": 13.8,
     "boom": 1,
     "bust": 0,
-    "label": "Steady"
-   },
-   {
-    "n": "Amon-Ra St. Brown",
-    "p": "WR",
-    "h": "DMsourbeer",
-    "g": 9,
-    "avg": 20.2,
-    "proj": 19.4,
-    "hi": 35.2,
-    "lo": 10.9,
-    "boom": 1,
-    "bust": 0,
-    "label": "Steady"
-   },
-   {
-    "n": "Justin Herbert",
-    "p": "QB",
-    "h": "HillBillyWorm",
-    "g": 9,
-    "avg": 11.2,
-    "proj": 14.6,
-    "hi": 16.3,
-    "lo": 6.9,
-    "boom": 0,
-    "bust": 1,
-    "label": "Steady"
-   },
-   {
-    "n": "Malik Washington",
-    "p": "WR",
-    "h": "BROCKSTARxD",
-    "g": 9,
-    "avg": 9.8,
-    "proj": 9.6,
-    "hi": 15.0,
-    "lo": 4.1,
-    "boom": 0,
-    "bust": 1,
-    "label": "Steady"
-   },
-   {
-    "n": "Rome Odunze",
-    "p": "WR",
-    "h": "Colt45Johnson",
-    "g": 9,
-    "avg": 9.8,
-    "proj": 10.0,
-    "hi": 16.0,
-    "lo": 4.0,
-    "boom": 0,
-    "bust": 1,
-    "label": "Steady"
-   },
-   {
-    "n": "Khalil Shakir",
-    "p": "WR",
-    "h": "butterygoop",
-    "g": 9,
-    "avg": 9.2,
-    "proj": 9.9,
-    "hi": 13.4,
-    "lo": 1.6,
-    "boom": 0,
-    "bust": 1,
-    "label": "Steady"
-   },
-   {
-    "n": "Chris Godwin Jr.",
-    "p": "WR",
-    "h": "DMsourbeer",
-    "g": 9,
-    "avg": 6.4,
-    "proj": 10.3,
-    "hi": 9.1,
-    "lo": 0,
-    "boom": 0,
-    "bust": 1,
     "label": "Steady"
    },
    {
@@ -5306,27 +5505,66 @@
     "label": "Steady"
    },
    {
-    "n": "Ashton Jeanty",
-    "p": "RB",
-    "h": "Colt45Johnson",
+    "n": "Amon-Ra St. Brown",
+    "p": "WR",
+    "h": "DMsourbeer",
     "g": 10,
-    "avg": 15.0,
-    "proj": 14.6,
-    "hi": 32.7,
-    "lo": 7.0,
+    "avg": 19.6,
+    "proj": 19.4,
+    "hi": 35.2,
+    "lo": 10.9,
     "boom": 1,
     "bust": 0,
     "label": "Steady"
    },
    {
-    "n": "Braelon Allen",
-    "p": "RB",
-    "h": "triccster",
+    "n": "Justin Herbert",
+    "p": "QB",
+    "h": "HillBillyWorm",
     "g": 10,
-    "avg": 10.9,
-    "proj": 10.7,
-    "hi": 23.3,
+    "avg": 12.2,
+    "proj": 14.8,
+    "hi": 21.4,
+    "lo": 6.9,
+    "boom": 0,
+    "bust": 1,
+    "label": "Steady"
+   },
+   {
+    "n": "Khalil Shakir",
+    "p": "WR",
+    "h": "butterygoop",
+    "g": 10,
+    "avg": 9.8,
+    "proj": 9.9,
+    "hi": 15.3,
+    "lo": 1.6,
+    "boom": 0,
+    "bust": 1,
+    "label": "Steady"
+   },
+   {
+    "n": "Rome Odunze",
+    "p": "WR",
+    "h": "Colt45Johnson",
+    "g": 10,
+    "avg": 9.6,
+    "proj": 10.1,
+    "hi": 16.0,
     "lo": 4.0,
+    "boom": 0,
+    "bust": 1,
+    "label": "Steady"
+   },
+   {
+    "n": "Malik Washington",
+    "p": "WR",
+    "h": "BROCKSTARxD",
+    "g": 10,
+    "avg": 9.5,
+    "proj": 9.6,
+    "hi": 15.0,
+    "lo": 4.1,
     "boom": 0,
     "bust": 1,
     "label": "Steady"
@@ -5345,12 +5583,25 @@
     "label": "Steady"
    },
    {
+    "n": "Braelon Allen",
+    "p": "RB",
+    "h": "triccster",
+    "g": 11,
+    "avg": 10.7,
+    "proj": 10.6,
+    "hi": 23.3,
+    "lo": 4.0,
+    "boom": 0,
+    "bust": 1,
+    "label": "Steady"
+   },
+   {
     "n": "Brock Purdy",
     "p": "QB",
     "h": "BROCKSTARxD",
-    "g": 9,
-    "avg": 23.1,
-    "proj": 20.1,
+    "g": 10,
+    "avg": 23.0,
+    "proj": 19.8,
     "hi": 31.7,
     "lo": 14.0,
     "boom": 0,
@@ -5361,9 +5612,9 @@
     "n": "James Cook III",
     "p": "RB",
     "h": "DMsourbeer",
-    "g": 9,
-    "avg": 18.5,
-    "proj": 16.8,
+    "g": 10,
+    "avg": 18.3,
+    "proj": 17.1,
     "hi": 24.3,
     "lo": 8.9,
     "boom": 0,
@@ -5400,8 +5651,8 @@
     "n": "Breece Hall",
     "p": "RB",
     "h": "BROCKSTARxD",
-    "g": 5,
-    "avg": 13.8,
+    "g": 6,
+    "avg": 14.7,
     "proj": 13.6,
     "hi": 19.8,
     "lo": 8.5,
@@ -5439,9 +5690,9 @@
     "n": "Travis Etienne Jr.",
     "p": "RB",
     "h": "Wallner",
-    "g": 4,
-    "avg": 9.3,
-    "proj": 11.7,
+    "g": 5,
+    "avg": 9.0,
+    "proj": 11.3,
     "hi": 14.8,
     "lo": 6.4,
     "boom": 0,
@@ -5475,53 +5726,14 @@
     "label": "Steady"
    },
    {
-    "n": "Seth McGowan",
-    "p": "RB",
-    "h": "Jbird531",
-    "g": 4,
-    "avg": 7.6,
-    "proj": 5.7,
-    "hi": 13.7,
-    "lo": 2.7,
-    "boom": 0,
-    "bust": 0,
-    "label": "Steady"
-   },
-   {
-    "n": "Dohnte Meyers",
+    "n": "Treylon Burks",
     "p": "WR",
-    "h": "YoungBuck04",
-    "g": 4,
-    "avg": 7.0,
-    "proj": 4.9,
-    "hi": 10.0,
-    "lo": 3.2,
-    "boom": 0,
-    "bust": 0,
-    "label": "Steady"
-   },
-   {
-    "n": "Malachi Fields",
-    "p": "WR",
-    "h": "BROCKSTARxD",
-    "g": 9,
-    "avg": 7.0,
+    "h": "Wallner",
+    "g": 3,
+    "avg": 6.9,
     "proj": 6.0,
-    "hi": 13.2,
-    "lo": 3.9,
-    "boom": 0,
-    "bust": 0,
-    "label": "Steady"
-   },
-   {
-    "n": "Antonio Williams",
-    "p": "WR",
-    "h": "YoungBuck04",
-    "g": 8,
-    "avg": 7.0,
-    "proj": 7.5,
-    "hi": 12.2,
-    "lo": 3.5,
+    "hi": 11.1,
+    "lo": 4.7,
     "boom": 0,
     "bust": 0,
     "label": "Steady"
@@ -5540,12 +5752,25 @@
     "label": "Steady"
    },
    {
+    "n": "Malachi Fields",
+    "p": "WR",
+    "h": "BROCKSTARxD",
+    "g": 10,
+    "avg": 6.8,
+    "proj": 6.0,
+    "hi": 13.2,
+    "lo": 3.9,
+    "boom": 0,
+    "bust": 0,
+    "label": "Steady"
+   },
+   {
     "n": "Kimani Vidal",
     "p": "RB",
     "h": "Jbird531",
-    "g": 5,
-    "avg": 6.5,
-    "proj": 6.8,
+    "g": 6,
+    "avg": 6.7,
+    "proj": 6.9,
     "hi": 12.6,
     "lo": 3.4,
     "boom": 0,
@@ -5582,75 +5807,75 @@
   "teams": [
    {
     "h": "Colt45Johnson",
-    "starts": 100,
-    "boom": 17,
+    "starts": 110,
+    "boom": 20,
     "bust": 14
    },
    {
-    "h": "butterygoop",
-    "starts": 99,
-    "boom": 15,
-    "bust": 13
+    "h": "TuanonStan",
+    "starts": 104,
+    "boom": 20,
+    "bust": 18
    },
    {
-    "h": "TuanonStan",
-    "starts": 97,
-    "boom": 17,
-    "bust": 16
+    "h": "butterygoop",
+    "starts": 109,
+    "boom": 15,
+    "bust": 14
    },
    {
     "h": "HillBillyWorm",
-    "starts": 100,
+    "starts": 110,
     "boom": 14,
     "bust": 23
    },
    {
-    "h": "triccster",
-    "starts": 100,
-    "boom": 13,
-    "bust": 22
-   },
-   {
     "h": "Thnu",
-    "starts": 89,
+    "starts": 94,
     "boom": 11,
     "bust": 22
    },
    {
     "h": "YoungBuck04",
-    "starts": 97,
-    "boom": 12,
-    "bust": 23
+    "starts": 107,
+    "boom": 13,
+    "bust": 24
    },
    {
-    "h": "Wallner",
-    "starts": 99,
+    "h": "triccster",
+    "starts": 110,
     "boom": 14,
     "bust": 26
    },
    {
-    "h": "brettmn13",
-    "starts": 95,
+    "h": "DMsourbeer",
+    "starts": 110,
     "boom": 12,
     "bust": 25
    },
    {
-    "h": "DMsourbeer",
-    "starts": 100,
-    "boom": 12,
-    "bust": 25
+    "h": "brettmn13",
+    "starts": 105,
+    "boom": 13,
+    "bust": 27
+   },
+   {
+    "h": "Wallner",
+    "starts": 109,
+    "boom": 14,
+    "bust": 31
    },
    {
     "h": "Jbird531",
-    "starts": 96,
-    "boom": 12,
-    "bust": 29
+    "starts": 106,
+    "boom": 13,
+    "bust": 31
    },
    {
     "h": "BROCKSTARxD",
-    "starts": 99,
-    "boom": 6,
-    "bust": 24
+    "starts": 109,
+    "boom": 7,
+    "bust": 27
    }
   ],
   "rule": "Boom: beat his projection by half again and by 8 or more. Bust: under half his projection. Weeks projected under 4 don't count."

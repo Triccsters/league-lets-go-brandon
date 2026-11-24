@@ -1,0 +1,1523 @@
+{
+ "season": 2026,
+ "week": 11,
+ "slug": "2026-w11",
+ "title": "Week 11 recap",
+ "generated": "2026-11-24T13:15:42+00:00",
+ "intro": "",
+ "video": "",
+ "notes": [],
+ "slots": [
+  "Wed",
+  "Thu",
+  "Sun early",
+  "Sun late",
+  "SNF",
+  "MNF"
+ ],
+ "median": 118.18,
+ "awards": [
+  {
+   "key": "high",
+   "emoji": "🏆",
+   "name": "Team of the week",
+   "manager": "Colt45Johnson",
+   "value": 211.1,
+   "note": null,
+   "vs": null
+  },
+  {
+   "key": "top_player",
+   "emoji": "🔥",
+   "name": "Player of the week",
+   "manager": "Colt45Johnson",
+   "value": 35.9,
+   "note": "Dak Prescott",
+   "vs": null
+  },
+  {
+   "key": "sharp",
+   "emoji": "🎯",
+   "name": "Best lineup call",
+   "manager": "Colt45Johnson",
+   "value": "98%",
+   "note": "scored 211.1 of a possible 215.7",
+   "vs": null
+  },
+  {
+   "key": "lucky",
+   "emoji": "🍀",
+   "name": "Won anyway",
+   "manager": "TuanonStan",
+   "value": 92.9,
+   "note": "below the week's median of 118.18",
+   "vs": null
+  },
+  {
+   "key": "unlucky",
+   "emoji": "🥀",
+   "name": "Lost anyway",
+   "manager": "butterygoop",
+   "value": 172.32,
+   "note": "above the week's median of 118.18",
+   "vs": null
+  },
+  {
+   "key": "bench",
+   "emoji": "🪑",
+   "name": "Left on the bench",
+   "manager": "TuanonStan",
+   "value": 44.0,
+   "note": "Ted Hurst III scored 22.6 on his bench",
+   "vs": null
+  },
+  {
+   "key": "low",
+   "emoji": "💤",
+   "name": "Quietest week",
+   "manager": "Thnu",
+   "value": 65.42,
+   "note": null,
+   "vs": null
+  },
+  {
+   "key": "closest",
+   "emoji": "😬",
+   "name": "Closest game",
+   "manager": "TuanonStan",
+   "value": 8.56,
+   "note": null,
+   "vs": "Wallner"
+  },
+  {
+   "key": "blowout",
+   "emoji": "💀",
+   "name": "Biggest blowout",
+   "manager": "DMsourbeer",
+   "value": 79.18,
+   "note": null,
+   "vs": "Thnu"
+  }
+ ],
+ "scores": [
+  {
+   "manager": "Colt45Johnson",
+   "points": 211.1,
+   "optimal": 215.7
+  },
+  {
+   "manager": "butterygoop",
+   "points": 172.32,
+   "optimal": 187.16
+  },
+  {
+   "manager": "DMsourbeer",
+   "points": 144.6,
+   "optimal": 158.3
+  },
+  {
+   "manager": "triccster",
+   "points": 134.34,
+   "optimal": 149.34
+  },
+  {
+   "manager": "YoungBuck04",
+   "points": 130.52,
+   "optimal": 160.22
+  },
+  {
+   "manager": "BROCKSTARxD",
+   "points": 125.98,
+   "optimal": 140.28
+  },
+  {
+   "manager": "HillBillyWorm",
+   "points": 110.38,
+   "optimal": 125.58
+  },
+  {
+   "manager": "Jbird531",
+   "points": 102.1,
+   "optimal": 110.7
+  },
+  {
+   "manager": "TuanonStan",
+   "points": 92.9,
+   "optimal": 136.9
+  },
+  {
+   "manager": "brettmn13",
+   "points": 89.92,
+   "optimal": 99.32
+  },
+  {
+   "manager": "Wallner",
+   "points": 84.34,
+   "optimal": 123.7
+  },
+  {
+   "manager": "Thnu",
+   "points": 65.42,
+   "optimal": 72.42
+  }
+ ],
+ "games": [
+  {
+   "winner": {
+    "manager": "TuanonStan",
+    "team": "Dark Brandon",
+    "points": 92.9,
+    "optimal": 136.9,
+    "left_on_bench": 44.0,
+    "timeline": [
+     0.0,
+     0.0,
+     51.2,
+     67.6,
+     67.6,
+     92.9
+    ],
+    "by_pos": {
+     "QB": 0.0,
+     "RB": 13.7,
+     "TE": 29.0,
+     "WR": 50.2
+    },
+    "top": [
+     {
+      "name": "George Pickens",
+      "pos": "WR",
+      "id": "8137",
+      "nfl": "DAL",
+      "pts": 23.8
+     },
+     {
+      "name": "DJ Moore",
+      "pos": "WR",
+      "id": "4983",
+      "nfl": "BUF",
+      "pts": 23.1
+     },
+     {
+      "name": "Evan Engram",
+      "pos": "TE",
+      "id": "4066",
+      "nfl": "DEN",
+      "pts": 16.4
+     }
+    ],
+    "best_bench": {
+     "name": "Ted Hurst III",
+     "id": "13317",
+     "nfl": "TB",
+     "pts": 22.6
+    },
+    "worst_start": {
+     "name": "Matthew Stafford",
+     "id": "421",
+     "nfl": "LAR",
+     "pts": 0.0
+    }
+   },
+   "loser": {
+    "manager": "Wallner",
+    "team": "Big Nix Energy",
+    "points": 84.34,
+    "optimal": 123.7,
+    "left_on_bench": 39.36,
+    "timeline": [
+     0.0,
+     6.7,
+     25.34,
+     68.04,
+     75.74,
+     84.34
+    ],
+    "by_pos": {
+     "QB": 17.84,
+     "RB": 15.3,
+     "TE": 5.0,
+     "WR": 46.2
+    },
+    "top": [
+     {
+      "name": "Parker Washington",
+      "pos": "WR",
+      "id": "9487",
+      "nfl": "JAX",
+      "pts": 18.3
+     },
+     {
+      "name": "Bo Nix",
+      "pos": "QB",
+      "id": "11563",
+      "nfl": "DEN",
+      "pts": 12.5
+     },
+     {
+      "name": "Rashee Rice",
+      "pos": "WR",
+      "id": "10229",
+      "nfl": "KC",
+      "pts": 11.3
+     }
+    ],
+    "best_bench": {
+     "name": "Mike Evans",
+     "id": "2216",
+     "nfl": "SF",
+     "pts": 22.9
+    },
+    "worst_start": {
+     "name": "Jordyn Tyson",
+     "id": "13281",
+     "nfl": "NO",
+     "pts": 2.0
+    }
+   },
+   "margin": 8.56,
+   "cost": [
+    {
+     "name": "Isaiah Likely",
+     "pos": "TE",
+     "pts": 5.0,
+     "avg": 21.63,
+     "short": 16.63
+    },
+    {
+     "name": "Jonathan Taylor",
+     "pos": "RB",
+     "pts": 6.7,
+     "avg": 16.09,
+     "short": 9.39
+    },
+    {
+     "name": "Garrett Wilson",
+     "pos": "WR",
+     "pts": 6.9,
+     "avg": 14.26,
+     "short": 7.36
+    }
+   ],
+   "cost_decisive": [
+    {
+     "name": "Isaiah Likely",
+     "pos": "TE",
+     "pts": 5.0,
+     "avg": 21.63,
+     "short": 16.63
+    },
+    {
+     "name": "Jonathan Taylor",
+     "pos": "RB",
+     "pts": 6.7,
+     "avg": 16.09,
+     "short": 9.39
+    }
+   ],
+   "won_despite": [
+    {
+     "name": "Matthew Stafford",
+     "pos": "QB",
+     "pts": 0,
+     "avg": 17.16,
+     "short": 17.16
+    },
+    {
+     "name": "Luther Burden III",
+     "pos": "WR",
+     "pts": 3.3,
+     "avg": 14.92,
+     "short": 11.62
+    }
+   ],
+   "h2h_before": [
+    4,
+    2
+   ]
+  },
+  {
+   "winner": {
+    "manager": "BROCKSTARxD",
+    "team": "BrockSTARS",
+    "points": 125.98,
+    "optimal": 140.28,
+    "left_on_bench": 14.3,
+    "timeline": [
+     0.0,
+     3.3,
+     70.58,
+     89.58,
+     125.98,
+     125.98
+    ],
+    "by_pos": {
+     "QB": 40.28,
+     "RB": 33.2,
+     "TE": 28.4,
+     "WR": 24.1
+    },
+    "top": [
+     {
+      "name": "Travis Kelce",
+      "pos": "TE",
+      "id": "1466",
+      "nfl": "KC",
+      "pts": 28.4
+     },
+     {
+      "name": "Brock Purdy",
+      "pos": "QB",
+      "id": "8183",
+      "nfl": "SF",
+      "pts": 22.2
+     },
+     {
+      "name": "Breece Hall",
+      "pos": "RB",
+      "id": "8155",
+      "nfl": "NYJ",
+      "pts": 19.0
+     }
+    ],
+    "best_bench": {
+     "name": "Xavier Worthy",
+     "id": "11624",
+     "nfl": "KC",
+     "pts": 11.8
+    },
+    "worst_start": {
+     "name": "Courtland Sutton",
+     "id": "5045",
+     "nfl": "DEN",
+     "pts": 0.0
+    }
+   },
+   "loser": {
+    "manager": "HillBillyWorm",
+    "team": "Let’s go Trump Ocean",
+    "points": 110.38,
+    "optimal": 125.58,
+    "left_on_bench": 15.2,
+    "timeline": [
+     0.0,
+     0.0,
+     64.54,
+     91.68,
+     91.68,
+     110.38
+    ],
+    "by_pos": {
+     "QB": 28.08,
+     "RB": 24.6,
+     "TE": 17.6,
+     "WR": 40.1
+    },
+    "top": [
+     {
+      "name": "Tetairoa McMillan",
+      "pos": "WR",
+      "id": "12526",
+      "nfl": "CAR",
+      "pts": 19.1
+     },
+     {
+      "name": "Caleb Williams",
+      "pos": "QB",
+      "id": "11560",
+      "nfl": "CHI",
+      "pts": 15.34
+     },
+     {
+      "name": "Trevor Lawrence",
+      "pos": "QB",
+      "id": "7523",
+      "nfl": "JAX",
+      "pts": 12.74
+     }
+    ],
+    "best_bench": {
+     "name": "Justin Herbert",
+     "id": "6797",
+     "nfl": "LAC",
+     "pts": 21.44
+    },
+    "worst_start": {
+     "name": "Brenton Strange",
+     "id": "9480",
+     "nfl": "JAX",
+     "pts": 6.1
+    }
+   },
+   "margin": 15.6,
+   "cost": [
+    {
+     "name": "Bhayshul Tuten",
+     "pos": "RB",
+     "pts": 8.3,
+     "avg": 16.39,
+     "short": 8.09
+    },
+    {
+     "name": "Tee Higgins",
+     "pos": "WR",
+     "pts": 12.3,
+     "avg": 19.04,
+     "short": 6.74
+    },
+    {
+     "name": "Trevor Lawrence",
+     "pos": "QB",
+     "pts": 12.74,
+     "avg": 18.73,
+     "short": 5.99
+    }
+   ],
+   "cost_decisive": [],
+   "won_despite": [
+    {
+     "name": "Emeka Egbuka",
+     "pos": "WR",
+     "pts": 3.8,
+     "avg": 11.14,
+     "short": 7.34
+    }
+   ],
+   "h2h_before": [
+    0,
+    0
+   ]
+  },
+  {
+   "winner": {
+    "manager": "YoungBuck04",
+    "team": null,
+    "points": 130.52,
+    "optimal": 160.22,
+    "left_on_bench": 29.7,
+    "timeline": [
+     0.0,
+     0.0,
+     81.32,
+     81.32,
+     100.82,
+     130.52
+    ],
+    "by_pos": {
+     "QB": 30.72,
+     "RB": 31.5,
+     "TE": 5.3,
+     "WR": 63.0
+    },
+    "top": [
+     {
+      "name": "Emmett Johnson",
+      "pos": "RB",
+      "id": "13337",
+      "nfl": "KC",
+      "pts": 24.3
+     },
+     {
+      "name": "Antonio Williams",
+      "pos": "WR",
+      "id": "13301",
+      "nfl": "WAS",
+      "pts": 21.2
+     },
+     {
+      "name": "Aaron Rodgers",
+      "pos": "QB",
+      "id": "96",
+      "nfl": "PIT",
+      "pts": 15.98
+     }
+    ],
+    "best_bench": {
+     "name": "Ladd McConkey",
+     "id": "11635",
+     "nfl": "LAC",
+     "pts": 19.7
+    },
+    "worst_start": {
+     "name": "Dallas Goedert",
+     "id": "5022",
+     "nfl": "PHI",
+     "pts": 5.3
+    }
+   },
+   "loser": {
+    "manager": "Jbird531",
+    "team": "The dirty somalian",
+    "points": 102.1,
+    "optimal": 110.7,
+    "left_on_bench": 8.6,
+    "timeline": [
+     0.0,
+     3.7,
+     44.4,
+     102.1,
+     102.1,
+     102.1
+    ],
+    "by_pos": {
+     "QB": 38.1,
+     "RB": 17.7,
+     "TE": 19.0,
+     "WR": 27.3
+    },
+    "top": [
+     {
+      "name": "Fernando Mendoza",
+      "pos": "QB",
+      "id": "13269",
+      "nfl": "LV",
+      "pts": 23.88
+     },
+     {
+      "name": "J.J. McCarthy",
+      "pos": "QB",
+      "id": "11565",
+      "nfl": "NYG",
+      "pts": 14.22
+     },
+     {
+      "name": "Colston Loveland",
+      "pos": "TE",
+      "id": "12517",
+      "nfl": "CHI",
+      "pts": 13.4
+     }
+    ],
+    "best_bench": {
+     "name": "Josh Cameron",
+     "id": "13394",
+     "nfl": "JAX",
+     "pts": 7.4
+    },
+    "worst_start": {
+     "name": "Michael Mayer",
+     "id": "9482",
+     "nfl": "LV",
+     "pts": 1.9
+    }
+   },
+   "margin": 28.42,
+   "cost": [
+    {
+     "name": "Michael Mayer",
+     "pos": "TE",
+     "pts": 1.9,
+     "avg": 8.9,
+     "short": 7.0
+    },
+    {
+     "name": "Tyler Warren",
+     "pos": "TE",
+     "pts": 3.7,
+     "avg": 10.65,
+     "short": 6.95
+    },
+    {
+     "name": "Caleb Douglas",
+     "pos": "WR",
+     "pts": 5.0,
+     "avg": 9.0,
+     "short": 4.0
+    }
+   ],
+   "cost_decisive": [],
+   "won_despite": [
+    {
+     "name": "Dallas Goedert",
+     "pos": "TE",
+     "pts": 5.3,
+     "avg": 12.78,
+     "short": 7.48
+    }
+   ],
+   "h2h_before": [
+    0,
+    0
+   ]
+  },
+  {
+   "winner": {
+    "manager": "Colt45Johnson",
+    "team": "Gibble on my Njigba’s",
+    "points": 211.1,
+    "optimal": 215.7,
+    "left_on_bench": 4.6,
+    "timeline": [
+     0.0,
+     0.0,
+     124.9,
+     171.3,
+     191.2,
+     211.1
+    ],
+    "by_pos": {
+     "QB": 55.8,
+     "RB": 89.1,
+     "TE": 19.9,
+     "WR": 46.3
+    },
+    "top": [
+     {
+      "name": "Dak Prescott",
+      "pos": "QB",
+      "id": "3294",
+      "nfl": "DAL",
+      "pts": 35.9
+     },
+     {
+      "name": "Ashton Jeanty",
+      "pos": "RB",
+      "id": "12527",
+      "nfl": "LV",
+      "pts": 27.9
+     },
+     {
+      "name": "Jahmyr Gibbs",
+      "pos": "RB",
+      "id": "9221",
+      "nfl": "DET",
+      "pts": 27.8
+     }
+    ],
+    "best_bench": {
+     "name": "Kayshon Boutte",
+     "id": "9504",
+     "nfl": "HOU",
+     "pts": 12.0
+    },
+    "worst_start": {
+     "name": "Rico Dowdle",
+     "id": "7021",
+     "nfl": "PIT",
+     "pts": 7.4
+    }
+   },
+   "loser": {
+    "manager": "butterygoop",
+    "team": "Black guys like tonay",
+    "points": 172.32,
+    "optimal": 187.16,
+    "left_on_bench": 14.84,
+    "timeline": [
+     0.0,
+     36.26,
+     172.32,
+     172.32,
+     172.32,
+     172.32
+    ],
+    "by_pos": {
+     "QB": 35.62,
+     "RB": 42.5,
+     "TE": 30.0,
+     "WR": 64.2
+    },
+    "top": [
+     {
+      "name": "CeeDee Lamb",
+      "pos": "WR",
+      "id": "6786",
+      "nfl": "DAL",
+      "pts": 30.2
+     },
+     {
+      "name": "Javonte Williams",
+      "pos": "RB",
+      "id": "7588",
+      "nfl": "DAL",
+      "pts": 24.1
+     },
+     {
+      "name": "C.J. Stroud",
+      "pos": "QB",
+      "id": "9758",
+      "nfl": "HOU",
+      "pts": 21.46
+     }
+    ],
+    "best_bench": {
+     "name": "Khalil Shakir",
+     "id": "8134",
+     "nfl": "BUF",
+     "pts": 15.3
+    },
+    "worst_start": {
+     "name": "Jaylen Warren",
+     "id": "8228",
+     "nfl": "PIT",
+     "pts": 4.9
+    }
+   },
+   "margin": 38.78,
+   "cost": [
+    {
+     "name": "Jaylen Warren",
+     "pos": "RB",
+     "pts": 4.9,
+     "avg": 18.27,
+     "short": 13.37
+    },
+    {
+     "name": "Josh Allen",
+     "pos": "QB",
+     "pts": 14.16,
+     "avg": 25.11,
+     "short": 10.95
+    },
+    {
+     "name": "Nico Collins",
+     "pos": "WR",
+     "pts": 14.8,
+     "avg": 16.57,
+     "short": 1.77
+    }
+   ],
+   "cost_decisive": [],
+   "won_despite": [],
+   "h2h_before": [
+    3,
+    2
+   ]
+  },
+  {
+   "winner": {
+    "manager": "triccster",
+    "team": null,
+    "points": 134.34,
+    "optimal": 149.34,
+    "left_on_bench": 15.0,
+    "timeline": [
+     0.0,
+     2.6,
+     77.44,
+     126.24,
+     126.24,
+     134.34
+    ],
+    "by_pos": {
+     "QB": 35.64,
+     "RB": 76.8,
+     "TE": 2.6,
+     "WR": 19.3
+    },
+    "top": [
+     {
+      "name": "Jonah Coleman",
+      "pos": "RB",
+      "id": "13345",
+      "nfl": "DEN",
+      "pts": 34.9
+     },
+     {
+      "name": "Jared Goff",
+      "pos": "QB",
+      "id": "3163",
+      "nfl": "DET",
+      "pts": 20.36
+     },
+     {
+      "name": "Bucky Irving",
+      "pos": "RB",
+      "id": "11584",
+      "nfl": "TB",
+      "pts": 19.0
+     }
+    ],
+    "best_bench": {
+     "name": "Jakobi Meyers",
+     "id": "5947",
+     "nfl": "JAX",
+     "pts": 12.5
+    },
+    "worst_start": {
+     "name": "Ryan Flournoy",
+     "id": "11783",
+     "nfl": "DAL",
+     "pts": 2.1
+    }
+   },
+   "loser": {
+    "manager": "brettmn13",
+    "team": "Babayka",
+    "points": 89.92,
+    "optimal": 99.32,
+    "left_on_bench": 9.4,
+    "timeline": [
+     0.0,
+     0.0,
+     42.16,
+     47.86,
+     57.16,
+     89.92
+    ],
+    "by_pos": {
+     "QB": 34.02,
+     "RB": 40.0,
+     "TE": 4.4,
+     "WR": 11.5
+    },
+    "top": [
+     {
+      "name": "Jayden Daniels",
+      "pos": "QB",
+      "id": "11566",
+      "nfl": "WAS",
+      "pts": 17.06
+     },
+     {
+      "name": "Bryce Young",
+      "pos": "QB",
+      "id": "9228",
+      "nfl": "CAR",
+      "pts": 16.96
+     },
+     {
+      "name": "Jacory Croskey-Merritt",
+      "pos": "RB",
+      "id": "12533",
+      "nfl": "WAS",
+      "pts": 15.7
+     }
+    ],
+    "best_bench": {
+     "name": "Darius Cooper",
+     "id": "13150",
+     "nfl": "PHI",
+     "pts": 9.9
+    },
+    "worst_start": {
+     "name": "DK Metcalf",
+     "id": "5846",
+     "nfl": "PIT",
+     "pts": 1.2
+    }
+   },
+   "margin": 44.42,
+   "cost": [
+    {
+     "name": "DK Metcalf",
+     "pos": "WR",
+     "pts": 1.2,
+     "avg": 10.26,
+     "short": 9.06
+    },
+    {
+     "name": "D'Andre Swift",
+     "pos": "RB",
+     "pts": 10.9,
+     "avg": 16.87,
+     "short": 5.97
+    },
+    {
+     "name": "Mark Andrews",
+     "pos": "TE",
+     "pts": 4.4,
+     "avg": 9.24,
+     "short": 4.84
+    }
+   ],
+   "cost_decisive": [],
+   "won_despite": [
+    {
+     "name": "Ja'Marr Chase",
+     "pos": "WR",
+     "pts": 8.1,
+     "avg": 26.52,
+     "short": 18.42
+    },
+    {
+     "name": "Ryan Flournoy",
+     "pos": "WR",
+     "pts": 2.1,
+     "avg": 12.45,
+     "short": 10.35
+    }
+   ],
+   "h2h_before": [
+    0,
+    1
+   ]
+  },
+  {
+   "winner": {
+    "manager": "DMsourbeer",
+    "team": null,
+    "points": 144.6,
+    "optimal": 158.3,
+    "left_on_bench": 13.7,
+    "timeline": [
+     0.0,
+     15.4,
+     104.46,
+     129.4,
+     129.4,
+     144.6
+    ],
+    "by_pos": {
+     "QB": 44.4,
+     "RB": 32.6,
+     "TE": 27.4,
+     "WR": 40.2
+    },
+    "top": [
+     {
+      "name": "Patrick Mahomes",
+      "pos": "QB",
+      "id": "4046",
+      "nfl": "KC",
+      "pts": 24.96
+     },
+     {
+      "name": "Geno Smith",
+      "pos": "QB",
+      "id": "1373",
+      "nfl": "NYJ",
+      "pts": 19.44
+     },
+     {
+      "name": "James Cook III",
+      "pos": "RB",
+      "id": "8138",
+      "nfl": "BUF",
+      "pts": 17.2
+     }
+    ],
+    "best_bench": {
+     "name": "Justice Hill",
+     "id": "5995",
+     "nfl": "BAL",
+     "pts": 16.6
+    },
+    "worst_start": {
+     "name": "Mason Taylor",
+     "id": "12498",
+     "nfl": "NYJ",
+     "pts": 5.5
+    }
+   },
+   "loser": {
+    "manager": "Thnu",
+    "team": null,
+    "points": 65.42,
+    "optimal": 72.42,
+    "left_on_bench": 7.0,
+    "timeline": [
+     0.0,
+     0.0,
+     54.12,
+     54.12,
+     65.42,
+     65.42
+    ],
+    "by_pos": {
+     "QB": 21.22,
+     "RB": 22.3,
+     "TE": 4.9,
+     "WR": 17.0
+    },
+    "top": [
+     {
+      "name": "Cam Ward",
+      "pos": "QB",
+      "id": "12522",
+      "nfl": "TEN",
+      "pts": 21.22
+     },
+     {
+      "name": "Aaron Jones Sr.",
+      "pos": "RB",
+      "id": "4199",
+      "nfl": "MIN",
+      "pts": 11.3
+     },
+     {
+      "name": "Tony Pollard",
+      "pos": "RB",
+      "id": "5967",
+      "nfl": "TEN",
+      "pts": 11.0
+     }
+    ],
+    "best_bench": {
+     "name": "Tommy Tremble",
+     "id": "7694",
+     "nfl": "CAR",
+     "pts": 3.3
+    },
+    "worst_start": {
+     "name": "Woody Marks",
+     "id": "12474",
+     "nfl": "HOU",
+     "pts": 0.0
+    }
+   },
+   "margin": 79.18,
+   "cost": [
+    {
+     "name": "Brock Bowers",
+     "pos": "TE",
+     "pts": 0,
+     "avg": 20.03,
+     "short": 20.03
+    },
+    {
+     "name": "Woody Marks",
+     "pos": "RB",
+     "pts": 0,
+     "avg": 8.24,
+     "short": 8.24
+    },
+    {
+     "name": "Tony Pollard",
+     "pos": "RB",
+     "pts": 11.0,
+     "avg": 15.49,
+     "short": 4.49
+    }
+   ],
+   "cost_decisive": [],
+   "won_despite": [],
+   "h2h_before": [
+    0,
+    0
+   ]
+  }
+ ],
+ "facts": {
+  "closest": {
+   "winner": {
+    "manager": "TuanonStan",
+    "team": "Dark Brandon",
+    "points": 92.9,
+    "optimal": 136.9,
+    "left_on_bench": 44.0,
+    "timeline": [
+     0.0,
+     0.0,
+     51.2,
+     67.6,
+     67.6,
+     92.9
+    ],
+    "by_pos": {
+     "QB": 0.0,
+     "RB": 13.7,
+     "TE": 29.0,
+     "WR": 50.2
+    },
+    "top": [
+     {
+      "name": "George Pickens",
+      "pos": "WR",
+      "id": "8137",
+      "nfl": "DAL",
+      "pts": 23.8
+     },
+     {
+      "name": "DJ Moore",
+      "pos": "WR",
+      "id": "4983",
+      "nfl": "BUF",
+      "pts": 23.1
+     },
+     {
+      "name": "Evan Engram",
+      "pos": "TE",
+      "id": "4066",
+      "nfl": "DEN",
+      "pts": 16.4
+     }
+    ],
+    "best_bench": {
+     "name": "Ted Hurst III",
+     "id": "13317",
+     "nfl": "TB",
+     "pts": 22.6
+    },
+    "worst_start": {
+     "name": "Matthew Stafford",
+     "id": "421",
+     "nfl": "LAR",
+     "pts": 0.0
+    }
+   },
+   "loser": {
+    "manager": "Wallner",
+    "team": "Big Nix Energy",
+    "points": 84.34,
+    "optimal": 123.7,
+    "left_on_bench": 39.36,
+    "timeline": [
+     0.0,
+     6.7,
+     25.34,
+     68.04,
+     75.74,
+     84.34
+    ],
+    "by_pos": {
+     "QB": 17.84,
+     "RB": 15.3,
+     "TE": 5.0,
+     "WR": 46.2
+    },
+    "top": [
+     {
+      "name": "Parker Washington",
+      "pos": "WR",
+      "id": "9487",
+      "nfl": "JAX",
+      "pts": 18.3
+     },
+     {
+      "name": "Bo Nix",
+      "pos": "QB",
+      "id": "11563",
+      "nfl": "DEN",
+      "pts": 12.5
+     },
+     {
+      "name": "Rashee Rice",
+      "pos": "WR",
+      "id": "10229",
+      "nfl": "KC",
+      "pts": 11.3
+     }
+    ],
+    "best_bench": {
+     "name": "Mike Evans",
+     "id": "2216",
+     "nfl": "SF",
+     "pts": 22.9
+    },
+    "worst_start": {
+     "name": "Jordyn Tyson",
+     "id": "13281",
+     "nfl": "NO",
+     "pts": 2.0
+    }
+   },
+   "margin": 8.56,
+   "cost": [
+    {
+     "name": "Isaiah Likely",
+     "pos": "TE",
+     "pts": 5.0,
+     "avg": 21.63,
+     "short": 16.63
+    },
+    {
+     "name": "Jonathan Taylor",
+     "pos": "RB",
+     "pts": 6.7,
+     "avg": 16.09,
+     "short": 9.39
+    },
+    {
+     "name": "Garrett Wilson",
+     "pos": "WR",
+     "pts": 6.9,
+     "avg": 14.26,
+     "short": 7.36
+    }
+   ],
+   "cost_decisive": [
+    {
+     "name": "Isaiah Likely",
+     "pos": "TE",
+     "pts": 5.0,
+     "avg": 21.63,
+     "short": 16.63
+    },
+    {
+     "name": "Jonathan Taylor",
+     "pos": "RB",
+     "pts": 6.7,
+     "avg": 16.09,
+     "short": 9.39
+    }
+   ],
+   "won_despite": [
+    {
+     "name": "Matthew Stafford",
+     "pos": "QB",
+     "pts": 0,
+     "avg": 17.16,
+     "short": 17.16
+    },
+    {
+     "name": "Luther Burden III",
+     "pos": "WR",
+     "pts": 3.3,
+     "avg": 14.92,
+     "short": 11.62
+    }
+   ],
+   "h2h_before": [
+    4,
+    2
+   ]
+  },
+  "blowout": {
+   "winner": {
+    "manager": "DMsourbeer",
+    "team": null,
+    "points": 144.6,
+    "optimal": 158.3,
+    "left_on_bench": 13.7,
+    "timeline": [
+     0.0,
+     15.4,
+     104.46,
+     129.4,
+     129.4,
+     144.6
+    ],
+    "by_pos": {
+     "QB": 44.4,
+     "RB": 32.6,
+     "TE": 27.4,
+     "WR": 40.2
+    },
+    "top": [
+     {
+      "name": "Patrick Mahomes",
+      "pos": "QB",
+      "id": "4046",
+      "nfl": "KC",
+      "pts": 24.96
+     },
+     {
+      "name": "Geno Smith",
+      "pos": "QB",
+      "id": "1373",
+      "nfl": "NYJ",
+      "pts": 19.44
+     },
+     {
+      "name": "James Cook III",
+      "pos": "RB",
+      "id": "8138",
+      "nfl": "BUF",
+      "pts": 17.2
+     }
+    ],
+    "best_bench": {
+     "name": "Justice Hill",
+     "id": "5995",
+     "nfl": "BAL",
+     "pts": 16.6
+    },
+    "worst_start": {
+     "name": "Mason Taylor",
+     "id": "12498",
+     "nfl": "NYJ",
+     "pts": 5.5
+    }
+   },
+   "loser": {
+    "manager": "Thnu",
+    "team": null,
+    "points": 65.42,
+    "optimal": 72.42,
+    "left_on_bench": 7.0,
+    "timeline": [
+     0.0,
+     0.0,
+     54.12,
+     54.12,
+     65.42,
+     65.42
+    ],
+    "by_pos": {
+     "QB": 21.22,
+     "RB": 22.3,
+     "TE": 4.9,
+     "WR": 17.0
+    },
+    "top": [
+     {
+      "name": "Cam Ward",
+      "pos": "QB",
+      "id": "12522",
+      "nfl": "TEN",
+      "pts": 21.22
+     },
+     {
+      "name": "Aaron Jones Sr.",
+      "pos": "RB",
+      "id": "4199",
+      "nfl": "MIN",
+      "pts": 11.3
+     },
+     {
+      "name": "Tony Pollard",
+      "pos": "RB",
+      "id": "5967",
+      "nfl": "TEN",
+      "pts": 11.0
+     }
+    ],
+    "best_bench": {
+     "name": "Tommy Tremble",
+     "id": "7694",
+     "nfl": "CAR",
+     "pts": 3.3
+    },
+    "worst_start": {
+     "name": "Woody Marks",
+     "id": "12474",
+     "nfl": "HOU",
+     "pts": 0.0
+    }
+   },
+   "margin": 79.18,
+   "cost": [
+    {
+     "name": "Brock Bowers",
+     "pos": "TE",
+     "pts": 0,
+     "avg": 20.03,
+     "short": 20.03
+    },
+    {
+     "name": "Woody Marks",
+     "pos": "RB",
+     "pts": 0,
+     "avg": 8.24,
+     "short": 8.24
+    },
+    {
+     "name": "Tony Pollard",
+     "pos": "RB",
+     "pts": 11.0,
+     "avg": 15.49,
+     "short": 4.49
+    }
+   ],
+   "cost_decisive": [],
+   "won_despite": [],
+   "h2h_before": [
+    0,
+    0
+   ]
+  },
+  "high": {
+   "manager": "Colt45Johnson",
+   "points": 211.1
+  },
+  "low": {
+   "manager": "Thnu",
+   "points": 65.42
+  },
+  "top_player": {
+   "manager": "Colt45Johnson",
+   "name": "Dak Prescott",
+   "pos": "QB",
+   "id": "3294",
+   "nfl": "DAL",
+   "pts": 35.9
+  },
+  "bench_regret": {
+   "manager": "TuanonStan",
+   "points": 44.0,
+   "best_bench": {
+    "name": "Ted Hurst III",
+    "id": "13317",
+    "nfl": "TB",
+    "pts": 22.6
+   }
+  }
+ },
+ "standings": [
+  {
+   "manager": "Colt45Johnson",
+   "w": 10,
+   "l": 1,
+   "t": 0,
+   "pf": 1955.84
+  },
+  {
+   "manager": "butterygoop",
+   "w": 9,
+   "l": 2,
+   "t": 0,
+   "pf": 1907.66
+  },
+  {
+   "manager": "TuanonStan",
+   "w": 8,
+   "l": 3,
+   "t": 0,
+   "pf": 1524.34
+  },
+  {
+   "manager": "HillBillyWorm",
+   "w": 7,
+   "l": 4,
+   "t": 0,
+   "pf": 1508.42
+  },
+  {
+   "manager": "triccster",
+   "w": 6,
+   "l": 5,
+   "t": 0,
+   "pf": 1468.5
+  },
+  {
+   "manager": "DMsourbeer",
+   "w": 6,
+   "l": 5,
+   "t": 0,
+   "pf": 1397.3
+  },
+  {
+   "manager": "Wallner",
+   "w": 5,
+   "l": 6,
+   "t": 0,
+   "pf": 1432.88
+  },
+  {
+   "manager": "BROCKSTARxD",
+   "w": 4,
+   "l": 7,
+   "t": 0,
+   "pf": 1345.1
+  },
+  {
+   "manager": "Thnu",
+   "w": 4,
+   "l": 7,
+   "t": 0,
+   "pf": 1198.56
+  },
+  {
+   "manager": "brettmn13",
+   "w": 3,
+   "l": 8,
+   "t": 0,
+   "pf": 1229.98
+  },
+  {
+   "manager": "YoungBuck04",
+   "w": 3,
+   "l": 8,
+   "t": 0,
+   "pf": 1224.2
+  },
+  {
+   "manager": "Jbird531",
+   "w": 1,
+   "l": 10,
+   "t": 0,
+   "pf": 1144.74
+  }
+ ]
+}
