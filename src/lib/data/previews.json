@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-24T13:16:07+00:00",
+ "generated": "2026-11-25T13:15:43+00:00",
  "season": 2026,
  "week": 12,
  "playoff": false,
@@ -7,7 +7,7 @@
   {
    "a": "TuanonStan",
    "b": "butterygoop",
-   "a_win": 21.0,
+   "a_win": 20.2,
    "rec": {
     "TuanonStan": [
      8,
@@ -35,8 +35,8 @@
     ]
    },
    "proj": {
-    "TuanonStan": 129.02,
-    "butterygoop": 167.32
+    "TuanonStan": 128.21,
+    "butterygoop": 167.82
    },
    "h2h": {
     "TuanonStan": 2,
@@ -64,6 +64,52 @@
     "Upset watch: {TuanonStan} is the underdog"
    ],
    "nfl": [
+    {
+     "headline": "Steelers bench struggling QB Aaron Rodgers, to start Mason Rudolph",
+     "url": "https://www.espn.com/nfl/story/_/id/50589757/steelers-bench-struggling-qb-aaron-rodgers-start-mason-rudolph",
+     "date": "2026-11-25",
+     "both": true,
+     "score": 16.0,
+     "touches": {
+      "TuanonStan": [
+       {
+        "n": "Drew Allar",
+        "p": "QB",
+        "how": "ripple"
+       }
+      ],
+      "butterygoop": [
+       {
+        "n": "Jaylen Warren",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Steelers' Metcalf denies trying to poke DeJean in eye; WR won't be suspended",
+     "url": "https://www.espn.com/nfl/story/_/id/50573989/steelers-metcalf-denies-trying-poke-eagles-dejean-eye",
+     "date": "2026-11-24",
+     "both": true,
+     "score": 16.0,
+     "touches": {
+      "TuanonStan": [
+       {
+        "n": "Drew Allar",
+        "p": "QB",
+        "how": "ripple"
+       }
+      ],
+      "butterygoop": [
+       {
+        "n": "Jaylen Warren",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
     {
      "headline": "Rams TE Terrance Ferguson needs season-ending ankle surgery, Sean McVay says",
      "url": "https://www.espn.com/nfl/story/_/id/50575889/rams-te-terrance-ferguson-needs-season-ending-ankle-surgery",
@@ -108,29 +154,6 @@
      }
     },
     {
-     "headline": "Steelers' Metcalf denies trying to poke DeJean in eye; WR won't be suspended",
-     "url": "https://www.espn.com/nfl/story/_/id/50573989/steelers-metcalf-denies-trying-poke-eagles-dejean-eye",
-     "date": "2026-11-23",
-     "both": true,
-     "score": 16.0,
-     "touches": {
-      "TuanonStan": [
-       {
-        "n": "Drew Allar",
-        "p": "QB",
-        "how": "ripple"
-       }
-      ],
-      "butterygoop": [
-       {
-        "n": "Jaylen Warren",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
      "headline": "Steelers activate WR Roman Wilson off IR for Eagles game",
      "url": "https://www.espn.com/nfl/story/_/id/50552701/sources-steelers-activate-wr-roman-wilson-ir-eagles-game",
      "date": "2026-11-21",
@@ -152,41 +175,13 @@
        }
       ]
      }
-    },
-    {
-     "headline": "Bears rule out CB Kyler Gordon; RB Kyle Monangai cleared to return",
-     "url": "https://www.espn.com/nfl/story/_/id/50542720/bears-rule-cb-kyler-gordon-vs-saints",
-     "date": "2026-11-20",
-     "both": true,
-     "score": 15.0,
-     "touches": {
-      "TuanonStan": [
-       {
-        "n": "Luther Burden III",
-        "p": "WR",
-        "how": "named"
-       }
-      ],
-      "butterygoop": [
-       {
-        "n": "Tyson Bagent",
-        "p": "QB",
-        "how": "ripple"
-       },
-       {
-        "n": "Cole Kmet",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ]
-     }
     }
    ]
   },
   {
    "a": "BROCKSTARxD",
    "b": "DMsourbeer",
-   "a_win": 40.8,
+   "a_win": 40.2,
    "rec": {
     "BROCKSTARxD": [
      4,
@@ -214,8 +209,8 @@
     ]
    },
    "proj": {
-    "BROCKSTARxD": 119.91,
-    "DMsourbeer": 130.92
+    "BROCKSTARxD": 119.64,
+    "DMsourbeer": 131.35
    },
    "h2h": {
     "BROCKSTARxD": 5,
@@ -241,57 +236,6 @@
    ],
    "nfl": [
     {
-     "headline": "Colts cut QB Daniel Jones, turn to Anthony Richardson Sr. for next start",
-     "url": "https://www.espn.com/nfl/story/_/id/50542293/colts-release-qb-daniel-jones-blowout-loss-texans",
-     "date": "2026-11-20",
-     "both": true,
-     "score": 17.0,
-     "touches": {
-      "BROCKSTARxD": [
-       {
-        "n": "Alec Pierce",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ],
-      "DMsourbeer": [
-       {
-        "n": "Laquon Treadwell",
-        "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "DJ Giddens",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Despite loss to Broncos, Fernando Mendoza settling in as Raiders' starting QB",
-     "url": "https://www.espn.com/nfl/story/_/id/50569797/fernando-mendoza-settling-raiders-starting-quarterback",
-     "date": "2026-11-23",
-     "both": true,
-     "score": 16.0,
-     "touches": {
-      "BROCKSTARxD": [
-       {
-        "n": "Cody White",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ],
-      "DMsourbeer": [
-       {
-        "n": "Mike Washington Jr.",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
      "headline": "Rams TE Terrance Ferguson needs season-ending ankle surgery, Sean McVay says",
      "url": "https://www.espn.com/nfl/story/_/id/50575889/rams-te-terrance-ferguson-needs-season-ending-ankle-surgery",
      "date": "2026-11-23",
@@ -315,11 +259,11 @@
      }
     },
     {
-     "headline": "Sources: Ex-Colts QB Daniel Jones likely to wait before signing with new team",
-     "url": "https://www.espn.com/nfl/story/_/id/50557657/sources-daniel-jones-likely-wait-joining-new-team",
-     "date": "2026-11-22",
+     "headline": "Colts cut QB Daniel Jones, turn to Anthony Richardson Sr. for next start",
+     "url": "https://www.espn.com/nfl/story/_/id/50542293/colts-release-qb-daniel-jones-blowout-loss-texans",
+     "date": "2026-11-20",
      "both": true,
-     "score": 15.5,
+     "score": 16.0,
      "touches": {
       "BROCKSTARxD": [
        {
@@ -341,13 +285,64 @@
        }
       ]
      }
+    },
+    {
+     "headline": "Seahawks to monitor Sam Darnold status this week before final call vs. 49ers",
+     "url": "https://www.espn.com/nfl/story/_/id/50578357/seahawks-holding-final-sam-darnold-call-vs-49ers",
+     "date": "2026-11-24",
+     "both": true,
+     "score": 14.0,
+     "touches": {
+      "BROCKSTARxD": [
+       {
+        "n": "Emanuel Wilson",
+        "p": "RB",
+        "how": "ripple"
+       },
+       {
+        "n": "Drew Lock",
+        "p": "QB",
+        "how": "ripple"
+       }
+      ],
+      "DMsourbeer": [
+       {
+        "n": "Rashid Shaheed",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Despite loss to Broncos, Fernando Mendoza settling in as Raiders' starting QB",
+     "url": "https://www.espn.com/nfl/story/_/id/50569797/fernando-mendoza-settling-raiders-starting-quarterback",
+     "date": "2026-11-23",
+     "both": true,
+     "score": 14.0,
+     "touches": {
+      "BROCKSTARxD": [
+       {
+        "n": "Cody White",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ],
+      "DMsourbeer": [
+       {
+        "n": "Mike Washington Jr.",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
     }
    ]
   },
   {
    "a": "HillBillyWorm",
    "b": "Colt45Johnson",
-   "a_win": 29.0,
+   "a_win": 29.1,
    "rec": {
     "HillBillyWorm": [
      7,
@@ -375,8 +370,8 @@
     ]
    },
    "proj": {
-    "HillBillyWorm": 143.78,
-    "Colt45Johnson": 169.96
+    "HillBillyWorm": 143.75,
+    "Colt45Johnson": 169.85
    },
    "h2h": {
     "HillBillyWorm": 0,
@@ -435,42 +430,9 @@
      }
     },
     {
-     "headline": "Chargers' Justin Herbert lands in concussion protocol",
-     "url": "https://www.espn.com/nfl/story/_/id/50567478/chargers-justin-herbert-lands-concussion-protocol",
-     "date": "2026-11-23",
-     "both": true,
-     "score": 16.0,
-     "touches": {
-      "HillBillyWorm": [
-       {
-        "n": "Justin Herbert",
-        "p": "QB",
-        "how": "named"
-       },
-       {
-        "n": "Brenen Thompson",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ],
-      "Colt45Johnson": [
-       {
-        "n": "Trey Lance",
-        "p": "QB",
-        "how": "ripple"
-       },
-       {
-        "n": "Keaton Mitchell",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Steelers' Metcalf denies trying to poke DeJean in eye; WR won't be suspended",
-     "url": "https://www.espn.com/nfl/story/_/id/50573989/steelers-metcalf-denies-trying-poke-eagles-dejean-eye",
-     "date": "2026-11-23",
+     "headline": "Steelers bench struggling QB Aaron Rodgers, to start Mason Rudolph",
+     "url": "https://www.espn.com/nfl/story/_/id/50589757/steelers-bench-struggling-qb-aaron-rodgers-start-mason-rudolph",
+     "date": "2026-11-25",
      "both": true,
      "score": 16.0,
      "touches": {
@@ -496,37 +458,55 @@
      }
     },
     {
-     "headline": "Kirk Cousins on pace to make history as 1st QB to play 18 regular-season games",
-     "url": "https://www.espn.com/nfl/story/_/id/50557919/vikings-qb-kirk-cousins-pace-make-nfl-history",
-     "date": "2026-11-22",
+     "headline": "Steelers' Metcalf denies trying to poke DeJean in eye; WR won't be suspended",
+     "url": "https://www.espn.com/nfl/story/_/id/50573989/steelers-metcalf-denies-trying-poke-eagles-dejean-eye",
+     "date": "2026-11-24",
      "both": true,
      "score": 16.0,
      "touches": {
-      "Colt45Johnson": [
+      "HillBillyWorm": [
        {
-        "n": "Kirk Cousins",
-        "p": "QB",
-        "how": "named"
-       },
-       {
-        "n": "DeeJay Dallas",
-        "p": "RB",
+        "n": "Pat Freiermuth",
+        "p": "TE",
         "how": "ripple"
        },
        {
-        "n": "Jauan Jennings",
+        "n": "Roman Wilson",
         "p": "WR",
         "how": "ripple"
        }
       ],
+      "Colt45Johnson": [
+       {
+        "n": "Rico Dowdle",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Steelers activate WR Roman Wilson off IR for Eagles game",
+     "url": "https://www.espn.com/nfl/story/_/id/50552701/sources-steelers-activate-wr-roman-wilson-ir-eagles-game",
+     "date": "2026-11-21",
+     "both": true,
+     "score": 15.0,
+     "touches": {
       "HillBillyWorm": [
        {
-        "n": "Tai Felton",
+        "n": "Roman Wilson",
         "p": "WR",
-        "how": "ripple"
+        "how": "named"
        },
        {
-        "n": "Demond Claiborne",
+        "n": "Pat Freiermuth",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ],
+      "Colt45Johnson": [
+       {
+        "n": "Rico Dowdle",
         "p": "RB",
         "how": "ripple"
        }
@@ -538,7 +518,7 @@
   {
    "a": "Jbird531",
    "b": "Thnu",
-   "a_win": 50.5,
+   "a_win": 50.1,
    "rec": {
     "Jbird531": [
      1,
@@ -566,8 +546,8 @@
     ]
    },
    "proj": {
-    "Jbird531": 109.08,
-    "Thnu": 108.48
+    "Jbird531": 109.5,
+    "Thnu": 109.41
    },
    "h2h": {
     "Jbird531": 0,
@@ -634,7 +614,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50569797/fernando-mendoza-settling-raiders-starting-quarterback",
      "date": "2026-11-23",
      "both": true,
-     "score": 16.0,
+     "score": 14.0,
      "touches": {
       "Jbird531": [
        {
@@ -658,51 +638,32 @@
      }
     },
     {
-     "headline": "Kirk Cousins on pace to make history as 1st QB to play 18 regular-season games",
-     "url": "https://www.espn.com/nfl/story/_/id/50557919/vikings-qb-kirk-cousins-pace-make-nfl-history",
-     "date": "2026-11-22",
-     "both": true,
+     "headline": "Steelers bench struggling QB Aaron Rodgers, to start Mason Rudolph",
+     "url": "https://www.espn.com/nfl/story/_/id/50589757/steelers-bench-struggling-qb-aaron-rodgers-start-mason-rudolph",
+     "date": "2026-11-25",
+     "both": false,
      "score": 16.0,
      "touches": {
       "Jbird531": [
        {
-        "n": "Jordan Addison",
+        "n": "Germie Bernard",
         "p": "WR",
-        "how": "ripple"
-       }
-      ],
-      "Thnu": [
-       {
-        "n": "Aaron Jones Sr.",
-        "p": "RB",
-        "how": "ripple"
-       },
-       {
-        "n": "Kyler Murray",
-        "p": "QB",
         "how": "ripple"
        }
       ]
      }
     },
     {
-     "headline": "Patriots QB Drake Maye has fractured fibula, sources say",
-     "url": "https://www.espn.com/nfl/story/_/id/50542578/patriots-qb-drake-maye-fractured-fibula-sources-say",
-     "date": "2026-11-20",
-     "both": true,
-     "score": 15.0,
+     "headline": "Commanders coach Dan Quinn fine with Stefon Diggs' sideline rant",
+     "url": "https://www.espn.com/nfl/story/_/id/50585285/commanders-quinn-fine-diggs-sideline-rant",
+     "date": "2026-11-25",
+     "both": false,
+     "score": 16.0,
      "touches": {
       "Jbird531": [
        {
-        "n": "Drake Maye",
-        "p": "QB",
-        "how": "named"
-       }
-      ],
-      "Thnu": [
-       {
-        "n": "Efton Chism III",
-        "p": "WR",
+        "n": "Devin Neal",
+        "p": "RB",
         "how": "ripple"
        }
       ]
@@ -713,7 +674,7 @@
   {
    "a": "brettmn13",
    "b": "YoungBuck04",
-   "a_win": 44.3,
+   "a_win": 43.0,
    "rec": {
     "brettmn13": [
      3,
@@ -741,8 +702,8 @@
     ]
    },
    "proj": {
-    "brettmn13": 108.95,
-    "YoungBuck04": 115.76
+    "brettmn13": 108.05,
+    "YoungBuck04": 116.4
    },
    "h2h": {
     "brettmn13": 0,
@@ -820,28 +781,66 @@
      }
     },
     {
-     "headline": "Chargers' Justin Herbert lands in concussion protocol",
-     "url": "https://www.espn.com/nfl/story/_/id/50567478/chargers-justin-herbert-lands-concussion-protocol",
-     "date": "2026-11-23",
+     "headline": "Steelers bench struggling QB Aaron Rodgers, to start Mason Rudolph",
+     "url": "https://www.espn.com/nfl/story/_/id/50589757/steelers-bench-struggling-qb-aaron-rodgers-start-mason-rudolph",
+     "date": "2026-11-25",
      "both": true,
      "score": 16.0,
      "touches": {
-      "brettmn13": [
-       {
-        "n": "David Njoku",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ],
       "YoungBuck04": [
        {
-        "n": "Ladd McConkey",
-        "p": "WR",
+        "n": "Aaron Rodgers",
+        "p": "QB",
+        "how": "named"
+       }
+      ],
+      "brettmn13": [
+       {
+        "n": "Will Howard",
+        "p": "QB",
         "how": "ripple"
        },
        {
-        "n": "Oronde Gadsden",
-        "p": "TE",
+        "n": "DK Metcalf",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Commanders coach Dan Quinn fine with Stefon Diggs' sideline rant",
+     "url": "https://www.espn.com/nfl/story/_/id/50585285/commanders-quinn-fine-diggs-sideline-rant",
+     "date": "2026-11-25",
+     "both": true,
+     "score": 16.0,
+     "touches": {
+      "YoungBuck04": [
+       {
+        "n": "Stefon Diggs",
+        "p": "WR",
+        "how": "named"
+       },
+       {
+        "n": "Marcus Mariota",
+        "p": "QB",
+        "how": "ripple"
+       },
+       {
+        "n": "Antonio Williams",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ],
+      "brettmn13": [
+       {
+        "n": "Jayden Daniels",
+        "p": "QB",
+        "how": "ripple"
+       },
+       {
+        "n": "Jacory Croskey-Merritt",
+        "p": "RB",
         "how": "ripple"
        }
       ]
@@ -850,7 +849,7 @@
     {
      "headline": "Steelers' Metcalf denies trying to poke DeJean in eye; WR won't be suspended",
      "url": "https://www.espn.com/nfl/story/_/id/50573989/steelers-metcalf-denies-trying-poke-eagles-dejean-eye",
-     "date": "2026-11-23",
+     "date": "2026-11-24",
      "both": true,
      "score": 16.0,
      "touches": {
@@ -874,41 +873,13 @@
        }
       ]
      }
-    },
-    {
-     "headline": "49ers release WR Brandon Aiyuk with roster exemption ending",
-     "url": "https://www.espn.com/nfl/story/_/id/50575346/sources-49ers-releasing-wr-brandon-aiyuk",
-     "date": "2026-11-23",
-     "both": true,
-     "score": 16.0,
-     "touches": {
-      "brettmn13": [
-       {
-        "n": "Kaelon Black",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ],
-      "YoungBuck04": [
-       {
-        "n": "Mac Jones",
-        "p": "QB",
-        "how": "ripple"
-       },
-       {
-        "n": "Keenan Allen",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
     }
    ]
   },
   {
    "a": "Wallner",
    "b": "triccster",
-   "a_win": 45.9,
+   "a_win": 43.3,
    "rec": {
     "Wallner": [
      5,
@@ -936,8 +907,8 @@
     ]
    },
    "proj": {
-    "Wallner": 135.98,
-    "triccster": 140.88
+    "Wallner": 134.05,
+    "triccster": 142.04
    },
    "h2h": {
     "Wallner": 2,
@@ -1005,27 +976,42 @@
      }
     },
     {
-     "headline": "Rams TE Terrance Ferguson needs season-ending ankle surgery, Sean McVay says",
-     "url": "https://www.espn.com/nfl/story/_/id/50575889/rams-te-terrance-ferguson-needs-season-ending-ankle-surgery",
-     "date": "2026-11-23",
+     "headline": "Broncos' Sean Payton: J.K. Dobbins suspended one game for detrimental conduct",
+     "url": "https://www.espn.com/nfl/story/_/id/50586087/broncos-payton-says-rb-dobbins-suspended-one-game",
+     "date": "2026-11-25",
      "both": true,
      "score": 16.0,
      "touches": {
       "Wallner": [
        {
-        "n": "Colby Parkinson",
-        "p": "TE",
+        "n": "Jarrett Stidham",
+        "p": "QB",
         "how": "ripple"
        },
        {
-        "n": "Stetson Bennett IV",
+        "n": "Bo Nix",
         "p": "QB",
+        "how": "ripple"
+       },
+       {
+        "n": "Pat Bryant",
+        "p": "WR",
         "how": "ripple"
        }
       ],
       "triccster": [
        {
-        "n": "Tutu Atwell",
+        "n": "Troy Franklin",
+        "p": "WR",
+        "how": "ripple"
+       },
+       {
+        "n": "Jonah Coleman",
+        "p": "RB",
+        "how": "ripple"
+       },
+       {
+        "n": "Jaylen Waddle",
         "p": "WR",
         "how": "ripple"
        }
@@ -1035,7 +1021,7 @@
     {
      "headline": "49ers release WR Brandon Aiyuk with roster exemption ending",
      "url": "https://www.espn.com/nfl/story/_/id/50575346/sources-49ers-releasing-wr-brandon-aiyuk",
-     "date": "2026-11-23",
+     "date": "2026-11-24",
      "both": true,
      "score": 16.0,
      "touches": {
@@ -1066,21 +1052,28 @@
      }
     },
     {
-     "headline": "Colts cut QB Daniel Jones, turn to Anthony Richardson Sr. for next start",
-     "url": "https://www.espn.com/nfl/story/_/id/50542293/colts-release-qb-daniel-jones-blowout-loss-texans",
-     "date": "2026-11-20",
-     "both": false,
-     "score": 17.0,
+     "headline": "Rams TE Terrance Ferguson needs season-ending ankle surgery, Sean McVay says",
+     "url": "https://www.espn.com/nfl/story/_/id/50575889/rams-te-terrance-ferguson-needs-season-ending-ankle-surgery",
+     "date": "2026-11-23",
+     "both": true,
+     "score": 16.0,
      "touches": {
       "Wallner": [
        {
-        "n": "Anthony Richardson Sr.",
-        "p": "QB",
-        "how": "named"
+        "n": "Colby Parkinson",
+        "p": "TE",
+        "how": "ripple"
        },
        {
-        "n": "Jonathan Taylor",
-        "p": "RB",
+        "n": "Stetson Bennett IV",
+        "p": "QB",
+        "how": "ripple"
+       }
+      ],
+      "triccster": [
+       {
+        "n": "Tutu Atwell",
+        "p": "WR",
         "how": "ripple"
        }
       ]
@@ -1092,6 +1085,6 @@
  "league_note": "",
  "byline": "",
  "note": "Win chances use each team's scoring this season, pulled toward last season while the sample is small.",
- "nfl_read_at": "2026-11-24T13:16+00:00",
+ "nfl_read_at": "2026-11-25T13:15+00:00",
  "nfl_note": "NFL headlines from ESPN that touch a player on either roster. A 'ripple' player was not in the headline; he plays on that NFL offence, so the story moves his value too."
 }
