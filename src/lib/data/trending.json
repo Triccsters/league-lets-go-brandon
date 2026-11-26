@@ -6,105 +6,105 @@
    "n": "Chris Rodriguez Jr.",
    "p": "RB",
    "t": "JAX",
-   "c": 2452752,
+   "c": 2859282,
    "h": "BROCKSTARxD"
+  },
+  {
+   "n": "Washington Commanders",
+   "p": "DEF",
+   "t": "WAS",
+   "c": 2307480,
+   "h": null
   },
   {
    "n": "Chimere Dike",
    "p": "WR",
    "t": "TEN",
-   "c": 2257173,
+   "c": 2028339,
    "h": "Jbird531"
   },
   {
    "n": "Justice Hill",
    "p": "RB",
    "t": "BAL",
-   "c": 1795815,
+   "c": 1905372,
    "h": "DMsourbeer"
   },
   {
    "n": "Michael Mayer",
    "p": "TE",
    "t": "LV",
-   "c": 1742787,
+   "c": 1251891,
    "h": "Jbird531"
   },
   {
-   "n": "Detroit Lions",
-   "p": "DEF",
-   "t": "DET",
-   "c": 1720809,
-   "h": null
-  },
-  {
-   "n": "Washington Commanders",
-   "p": "DEF",
-   "t": "WAS",
-   "c": 1555435,
-   "h": null
-  },
-  {
-   "n": "Xavier Hutchinson",
+   "n": "Konata Mumpfield",
    "p": "WR",
-   "t": "HOU",
-   "c": 1268316,
-   "h": "BROCKSTARxD"
+   "t": "LAR",
+   "c": 1096776,
+   "h": "DMsourbeer"
   },
   {
-   "n": "Cairo Santos",
-   "p": "K",
-   "t": "CHI",
-   "c": 1147321,
+   "n": "New York Giants",
+   "p": "DEF",
+   "t": "NYG",
+   "c": 1033528,
    "h": null
   },
   {
    "n": "Jacory Croskey-Merritt",
    "p": "RB",
    "t": "WAS",
-   "c": 1071846,
+   "c": 1017063,
    "h": "brettmn13"
-  },
-  {
-   "n": "Pat Bryant",
-   "p": "WR",
-   "t": "DEN",
-   "c": 955200,
-   "h": "Wallner"
   },
   {
    "n": "Samaje Perine",
    "p": "RB",
    "t": "CIN",
-   "c": 834052,
+   "c": 903336,
    "h": "TuanonStan"
   },
   {
-   "n": "Mark Andrews",
-   "p": "TE",
-   "t": "BAL",
-   "c": 817038,
-   "h": "brettmn13"
+   "n": "Detroit Lions",
+   "p": "DEF",
+   "t": "DET",
+   "c": 901656,
+   "h": null
   },
   {
-   "n": "New York Giants",
+   "n": "Cleveland Browns",
    "p": "DEF",
-   "t": "NYG",
-   "c": 777472,
+   "t": "CLE",
+   "c": 893781,
    "h": null
+  },
+  {
+   "n": "Deshaun Watson",
+   "p": "QB",
+   "t": "CLE",
+   "c": 892992,
+   "h": "Jbird531"
   },
   {
    "n": "Fernando Mendoza",
    "p": "QB",
    "t": "LV",
-   "c": 776352,
+   "c": 851960,
    "h": "Jbird531"
   },
   {
-   "n": "Elic Ayomanor",
+   "n": "Cairo Santos",
+   "p": "K",
+   "t": "CHI",
+   "c": 749847,
+   "h": null
+  },
+  {
+   "n": "Adonai Mitchell",
    "p": "WR",
-   "t": "TEN",
-   "c": 773096,
+   "t": "NYJ",
+   "c": 667616,
    "h": "butterygoop"
   }
  ],
@@ -113,106 +113,106 @@
    "n": "Michael Mayer",
    "p": "TE",
    "t": "LV",
-   "c": 1319184,
-   "h": "Jbird531"
-  },
-  {
-   "n": "Devin Singletary",
-   "p": "RB",
-   "t": "NYG",
-   "c": 1095912,
-   "h": "triccster"
-  },
-  {
-   "n": "Seth McGowan",
-   "p": "RB",
-   "t": "IND",
-   "c": 1091136,
+   "c": 1636740,
    "h": "Jbird531"
   },
   {
    "n": "Detroit Lions",
    "p": "DEF",
    "t": "DET",
-   "c": 1057977,
+   "c": 1502298,
    "h": null
   },
   {
-   "n": "Corey Kiner",
+   "n": "Seth McGowan",
    "p": "RB",
-   "t": "NE",
-   "c": 1026942,
-   "h": "HillBillyWorm"
+   "t": "IND",
+   "c": 1256840,
+   "h": "Jbird531"
   },
   {
    "n": "Puka Nacua",
    "p": "WR",
    "t": "LAR",
-   "c": 856065,
+   "c": 957397,
    "h": "TuanonStan"
-  },
-  {
-   "n": "Jason Myers",
-   "p": "K",
-   "t": "SEA",
-   "c": 802155,
-   "h": null
   },
   {
    "n": "Mark Andrews",
    "p": "TE",
    "t": "BAL",
-   "c": 790416,
+   "c": 906642,
    "h": "brettmn13"
   },
   {
-   "n": "Darren Waller",
-   "p": "TE",
-   "t": "CAR",
-   "c": 754524,
-   "h": "butterygoop"
+   "n": "Devin Singletary",
+   "p": "RB",
+   "t": "NYG",
+   "c": 834606,
+   "h": "triccster"
   },
   {
-   "n": "New England Patriots",
-   "p": "DEF",
+   "n": "Aaron Rodgers",
+   "p": "QB",
+   "t": "PIT",
+   "c": 782172,
+   "h": "YoungBuck04"
+  },
+  {
+   "n": "Corey Kiner",
+   "p": "RB",
    "t": "NE",
-   "c": 686805,
-   "h": null
-  },
-  {
-   "n": "Konata Mumpfield",
-   "p": "WR",
-   "t": "LAR",
-   "c": 636894,
-   "h": "DMsourbeer"
-  },
-  {
-   "n": "Matt Gay",
-   "p": "K",
-   "t": "LV",
-   "c": 611635,
-   "h": null
+   "c": 740412,
+   "h": "HillBillyWorm"
   },
   {
    "n": "Xavier Hutchinson",
    "p": "WR",
    "t": "HOU",
-   "c": 607754,
+   "c": 661318,
    "h": "BROCKSTARxD"
   },
   {
-   "n": "Omar Cooper Jr.",
+   "n": "Pat Bryant",
    "p": "WR",
-   "t": "NYJ",
-   "c": 591920,
+   "t": "DEN",
+   "c": 646840,
+   "h": "Wallner"
+  },
+  {
+   "n": "Darren Waller",
+   "p": "TE",
+   "t": "CAR",
+   "c": 589824,
+   "h": "butterygoop"
+  },
+  {
+   "n": "Tank Dell",
+   "p": "WR",
+   "t": "HOU",
+   "c": 582000,
    "h": "Jbird531"
   },
   {
-   "n": "Tyler Higbee",
-   "p": "TE",
-   "t": "LAR",
-   "c": 580446,
-   "h": "YoungBuck04"
+   "n": "Adonai Mitchell",
+   "p": "WR",
+   "t": "NYJ",
+   "c": 564824,
+   "h": "butterygoop"
+  },
+  {
+   "n": "Elic Ayomanor",
+   "p": "WR",
+   "t": "TEN",
+   "c": 564484,
+   "h": "butterygoop"
+  },
+  {
+   "n": "Jason Myers",
+   "p": "K",
+   "t": "SEA",
+   "c": 536990,
+   "h": null
   }
  ]
 }
