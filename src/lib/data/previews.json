@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-26T13:15:56+00:00",
+ "generated": "2026-11-27T13:15:44+00:00",
  "season": 2026,
  "week": 12,
  "playoff": false,
@@ -7,7 +7,7 @@
   {
    "a": "TuanonStan",
    "b": "butterygoop",
-   "a_win": 17.1,
+   "a_win": 16.9,
    "rec": {
     "TuanonStan": [
      8,
@@ -35,8 +35,8 @@
     ]
    },
    "proj": {
-    "TuanonStan": 122.9,
-    "butterygoop": 167.93
+    "TuanonStan": 122.95,
+    "butterygoop": 168.27
    },
    "h2h": {
     "TuanonStan": 2,
@@ -65,101 +65,121 @@
    ],
    "nfl": [
     {
-     "headline": "Steelers cut Rodgers after QB rips McCarthy in scorched-earth interview",
-     "url": "https://www.espn.com/nfl/story/_/id/50595660/rodgers-heard-mccarthy-benching",
-     "date": "2026-11-26",
+     "headline": "Caleb Williams' late TD to Rome Odunze gives Bears dramatic win over Lions",
+     "url": "https://www.espn.com/nfl/story/_/id/50605750/jahmyr-gibbs-lions-caleb-williams-bears-thanksgiving-game",
+     "date": "2026-11-27",
      "both": true,
-     "score": 16.0,
+     "score": 24.0,
      "touches": {
       "TuanonStan": [
        {
-        "n": "Drew Allar",
-        "p": "QB",
-        "how": "ripple"
-       }
-      ],
-      "butterygoop": [
-       {
-        "n": "Jaylen Warren",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Steelers' Metcalf denies trying to poke DeJean in eye; WR won't be suspended",
-     "url": "https://www.espn.com/nfl/story/_/id/50573989/steelers-metcalf-denies-trying-poke-eagles-dejean-eye",
-     "date": "2026-11-24",
-     "both": true,
-     "score": 16.0,
-     "touches": {
-      "TuanonStan": [
-       {
-        "n": "Drew Allar",
-        "p": "QB",
-        "how": "ripple"
-       }
-      ],
-      "butterygoop": [
-       {
-        "n": "Jaylen Warren",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Why the Chiefs and Bills can give thanks to 2017 trade that landed Mahomes in KC",
-     "url": "https://www.espn.com/nfl/story/_/id/50511931/bills-chiefs-2017-trade-no-10-pat-mahomes",
-     "date": "2026-11-26",
-     "both": true,
-     "score": 14.0,
-     "touches": {
-      "butterygoop": [
-       {
-        "n": "Josh Allen",
-        "p": "QB",
-        "how": "named"
-       }
-      ],
-      "TuanonStan": [
-       {
-        "n": "Brashard Smith",
-        "p": "RB",
+        "n": "Luther Burden III",
+        "p": "WR",
         "how": "ripple"
        },
        {
-        "n": "Kenneth Walker III",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Bills TE Kincaid, CB Benford among 5 starters who are questionable vs. Chiefs",
-     "url": "https://www.espn.com/nfl/story/_/id/50596159/bills-kincaid-benford-5-starters-listed-questionable",
-     "date": "2026-11-25",
-     "both": true,
-     "score": 14.0,
-     "touches": {
-      "TuanonStan": [
-       {
-        "n": "DJ Moore",
+        "n": "Isaac TeSlaa",
         "p": "WR",
         "how": "ripple"
        }
       ],
       "butterygoop": [
        {
-        "n": "Josh Allen",
+        "n": "Tyson Bagent",
         "p": "QB",
         "how": "ripple"
        },
        {
+        "n": "Cole Kmet",
+        "p": "TE",
+        "how": "ripple"
+       },
+       {
+        "n": "Sam LaPorta",
+        "p": "TE",
+        "how": "ripple"
+       },
+       {
+        "n": "Sione Vaki",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "QB Caleb Williams, WR Rome Odunze's chemistry helps Bears stun Lions",
+     "url": "https://www.espn.com/nfl/story/_/id/50608495/qb-caleb-williams-wr-rome-odunze-chemistry-helps-bears-stun-lions",
+     "date": "2026-11-27",
+     "both": true,
+     "score": 17.0,
+     "touches": {
+      "TuanonStan": [
+       {
+        "n": "Luther Burden III",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ],
+      "butterygoop": [
+       {
+        "n": "Tyson Bagent",
+        "p": "QB",
+        "how": "ripple"
+       },
+       {
+        "n": "Cole Kmet",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Sources: Aaron Rodgers excused from Steelers facility to process benching",
+     "url": "https://www.espn.com/nfl/story/_/id/50589757/steelers-bench-struggling-qb-aaron-rodgers-start-mason-rudolph",
+     "date": "2026-11-25",
+     "both": true,
+     "score": 17.0,
+     "touches": {
+      "TuanonStan": [
+       {
+        "n": "Drew Allar",
+        "p": "QB",
+        "how": "ripple"
+       }
+      ],
+      "butterygoop": [
+       {
+        "n": "Jaylen Warren",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Bills QB Josh Allen struggles vs. Chiefs in 'grossest' conditions",
+     "url": "https://www.espn.com/nfl/story/_/id/50609813/bills-qb-josh-allen-struggles-vs-chiefs-grossest-conditions",
+     "date": "2026-11-27",
+     "both": true,
+     "score": 16.0,
+     "touches": {
+      "butterygoop": [
+       {
+        "n": "Josh Allen",
+        "p": "QB",
+        "how": "named"
+       },
+       {
         "n": "Khalil Shakir",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ],
+      "TuanonStan": [
+       {
+        "n": "DJ Moore",
         "p": "WR",
         "how": "ripple"
        }
@@ -171,7 +191,7 @@
   {
    "a": "BROCKSTARxD",
    "b": "DMsourbeer",
-   "a_win": 39.6,
+   "a_win": 39.5,
    "rec": {
     "BROCKSTARxD": [
      4,
@@ -199,8 +219,8 @@
     ]
    },
    "proj": {
-    "BROCKSTARxD": 119.63,
-    "DMsourbeer": 132.14
+    "BROCKSTARxD": 119.35,
+    "DMsourbeer": 132.01
    },
    "h2h": {
     "BROCKSTARxD": 5,
@@ -225,6 +245,29 @@
     "{BROCKSTARxD} owns this series 5-2"
    ],
    "nfl": [
+    {
+     "headline": "Bills QB Josh Allen struggles vs. Chiefs in 'grossest' conditions",
+     "url": "https://www.espn.com/nfl/story/_/id/50609813/bills-qb-josh-allen-struggles-vs-chiefs-grossest-conditions",
+     "date": "2026-11-27",
+     "both": true,
+     "score": 16.0,
+     "touches": {
+      "BROCKSTARxD": [
+       {
+        "n": "Tyrell Shavers",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ],
+      "DMsourbeer": [
+       {
+        "n": "James Cook III",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
     {
      "headline": "Chiefs rule RB Kenneth Walker III (groin) out for showdown vs. Bills",
      "url": "https://www.espn.com/nfl/story/_/id/50594656/chiefs-rb-kenneth-walker-iii-groin-thursday-vs-bills",
@@ -323,49 +366,6 @@
        }
       ]
      }
-    },
-    {
-     "headline": "Why the Chiefs and Bills can give thanks to 2017 trade that landed Mahomes in KC",
-     "url": "https://www.espn.com/nfl/story/_/id/50511931/bills-chiefs-2017-trade-no-10-pat-mahomes",
-     "date": "2026-11-26",
-     "both": true,
-     "score": 14.0,
-     "touches": {
-      "DMsourbeer": [
-       {
-        "n": "Patrick Mahomes",
-        "p": "QB",
-        "how": "named"
-       },
-       {
-        "n": "Tyquan Thornton",
-        "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "Noah Gray",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ],
-      "BROCKSTARxD": [
-       {
-        "n": "Travis Kelce",
-        "p": "TE",
-        "how": "ripple"
-       },
-       {
-        "n": "Josh Downs",
-        "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "Xavier Worthy",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
     }
    ]
   },
@@ -400,8 +400,8 @@
     ]
    },
    "proj": {
-    "HillBillyWorm": 142.41,
-    "Colt45Johnson": 169.97
+    "HillBillyWorm": 142.22,
+    "Colt45Johnson": 169.82
    },
    "h2h": {
     "HillBillyWorm": 0,
@@ -427,67 +427,110 @@
    ],
    "nfl": [
     {
-     "headline": "Steelers cut Rodgers after QB rips McCarthy in scorched-earth interview",
-     "url": "https://www.espn.com/nfl/story/_/id/50595660/rodgers-heard-mccarthy-benching",
-     "date": "2026-11-26",
+     "headline": "Caleb Williams' late TD to Rome Odunze gives Bears dramatic win over Lions",
+     "url": "https://www.espn.com/nfl/story/_/id/50605750/jahmyr-gibbs-lions-caleb-williams-bears-thanksgiving-game",
+     "date": "2026-11-27",
      "both": true,
-     "score": 16.0,
+     "score": 24.0,
      "touches": {
-      "HillBillyWorm": [
+      "Colt45Johnson": [
        {
-        "n": "Pat Freiermuth",
-        "p": "TE",
-        "how": "ripple"
+        "n": "Jameson Williams",
+        "p": "WR",
+        "how": "named"
        },
        {
-        "n": "Roman Wilson",
+        "n": "Rome Odunze",
         "p": "WR",
+        "how": "named"
+       },
+       {
+        "n": "Jahmyr Gibbs",
+        "p": "RB",
+        "how": "named"
+       },
+       {
+        "n": "Jacob Saylors",
+        "p": "RB",
         "how": "ripple"
        }
       ],
-      "Colt45Johnson": [
+      "HillBillyWorm": [
        {
-        "n": "Rico Dowdle",
-        "p": "RB",
+        "n": "Caleb Williams",
+        "p": "QB",
+        "how": "named"
+       },
+       {
+        "n": "Kalif Raymond",
+        "p": "WR",
         "how": "ripple"
        }
       ]
      }
     },
     {
-     "headline": "Steelers' Metcalf denies trying to poke DeJean in eye; WR won't be suspended",
-     "url": "https://www.espn.com/nfl/story/_/id/50573989/steelers-metcalf-denies-trying-poke-eagles-dejean-eye",
-     "date": "2026-11-24",
+     "headline": "QB Caleb Williams, WR Rome Odunze's chemistry helps Bears stun Lions",
+     "url": "https://www.espn.com/nfl/story/_/id/50608495/qb-caleb-williams-wr-rome-odunze-chemistry-helps-bears-stun-lions",
+     "date": "2026-11-27",
      "both": true,
-     "score": 16.0,
+     "score": 17.0,
      "touches": {
       "HillBillyWorm": [
        {
-        "n": "Pat Freiermuth",
-        "p": "TE",
-        "how": "ripple"
+        "n": "Caleb Williams",
+        "p": "QB",
+        "how": "named"
        },
        {
-        "n": "Roman Wilson",
+        "n": "Kalif Raymond",
         "p": "WR",
         "how": "ripple"
        }
       ],
       "Colt45Johnson": [
        {
-        "n": "Rico Dowdle",
-        "p": "RB",
-        "how": "ripple"
+        "n": "Rome Odunze",
+        "p": "WR",
+        "how": "named"
        }
       ]
      }
     },
     {
-     "headline": "Bears' Johnson has no plan to stop using Swift in run game despite costly fumbles",
-     "url": "https://www.espn.com/nfl/story/_/id/50587324/bears-johnson-stick-swift-role-bears-run-game",
+     "headline": "Sources: Aaron Rodgers excused from Steelers facility to process benching",
+     "url": "https://www.espn.com/nfl/story/_/id/50589757/steelers-bench-struggling-qb-aaron-rodgers-start-mason-rudolph",
      "date": "2026-11-25",
      "both": true,
-     "score": 14.0,
+     "score": 17.0,
+     "touches": {
+      "HillBillyWorm": [
+       {
+        "n": "Pat Freiermuth",
+        "p": "TE",
+        "how": "ripple"
+       },
+       {
+        "n": "Roman Wilson",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ],
+      "Colt45Johnson": [
+       {
+        "n": "Rico Dowdle",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Bears TE Colston Loveland exits win over Lions with knee injury",
+     "url": "https://www.espn.com/nfl/story/_/id/50605365/bears-colston-loveland-ruled-vs-lions-knee-injury",
+     "date": "2026-11-27",
+     "both": true,
+     "score": 16.0,
      "touches": {
       "HillBillyWorm": [
        {
@@ -509,39 +552,13 @@
        }
       ]
      }
-    },
-    {
-     "headline": "49ers QB Brock Purdy has ankle injury, sits out practice Wednesday",
-     "url": "https://www.espn.com/nfl/story/_/id/50596930/49ers-brock-purdy-ankle-injury-practice-wednesday",
-     "date": "2026-11-26",
-     "both": false,
-     "score": 16.0,
-     "touches": {
-      "Colt45Johnson": [
-       {
-        "n": "Jordan James",
-        "p": "RB",
-        "how": "ripple"
-       },
-       {
-        "n": "George Kittle",
-        "p": "TE",
-        "how": "ripple"
-       },
-       {
-        "n": "Jake Tonges",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ]
-     }
     }
    ]
   },
   {
    "a": "Jbird531",
    "b": "Thnu",
-   "a_win": 48.4,
+   "a_win": 47.9,
    "rec": {
     "Jbird531": [
      1,
@@ -569,8 +586,8 @@
     ]
    },
    "proj": {
-    "Jbird531": 109.3,
-    "Thnu": 111.25
+    "Jbird531": 108.89,
+    "Thnu": 111.37
    },
    "h2h": {
     "Jbird531": 0,
@@ -595,6 +612,29 @@
    ],
    "nfl": [
     {
+     "headline": "Bills QB Josh Allen struggles vs. Chiefs in 'grossest' conditions",
+     "url": "https://www.espn.com/nfl/story/_/id/50609813/bills-qb-josh-allen-struggles-vs-chiefs-grossest-conditions",
+     "date": "2026-11-27",
+     "both": true,
+     "score": 16.0,
+     "touches": {
+      "Jbird531": [
+       {
+        "n": "Keon Coleman",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ],
+      "Thnu": [
+       {
+        "n": "Skyler Bell",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
      "headline": "Brandon Aiyuk joining Commanders, reunites with college QB Jayden Daniels",
      "url": "https://www.espn.com/nfl/story/_/id/50595281/brandon-aiyuk-finishes-visit-commanders",
      "date": "2026-11-26",
@@ -618,84 +658,42 @@
      }
     },
     {
-     "headline": "Commanders coach Dan Quinn fine with Stefon Diggs' sideline rant",
-     "url": "https://www.espn.com/nfl/story/_/id/50585285/commanders-quinn-fine-diggs-sideline-rant",
-     "date": "2026-11-25",
-     "both": true,
-     "score": 16.0,
+     "headline": "Caleb Williams' late TD to Rome Odunze gives Bears dramatic win over Lions",
+     "url": "https://www.espn.com/nfl/story/_/id/50605750/jahmyr-gibbs-lions-caleb-williams-bears-thanksgiving-game",
+     "date": "2026-11-27",
+     "both": false,
+     "score": 24.0,
      "touches": {
       "Jbird531": [
        {
-        "n": "Devin Neal",
+        "n": "Kyle Monangai",
         "p": "RB",
-        "how": "ripple"
-       }
-      ],
-      "Thnu": [
-       {
-        "n": "Brandon Aiyuk",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Rams' Kam Kinchens ejected as hit leaves Packers' Christian Watson concussed",
-     "url": "https://www.espn.com/nfl/story/_/id/50600753/rams-kam-kinchens-ejected-hit-christian-watson",
-     "date": "2026-11-26",
-     "both": true,
-     "score": 14.0,
-     "touches": {
-      "Thnu": [
-       {
-        "n": "Christian Watson",
-        "p": "WR",
         "how": "named"
        },
        {
-        "n": "Jayden Reed",
-        "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "Skyy Moore",
-        "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "Tucker Kraft",
+        "n": "Colston Loveland",
         "p": "TE",
-        "how": "ripple"
-       }
-      ],
-      "Jbird531": [
-       {
-        "n": "Savion Williams",
-        "p": "WR",
         "how": "ripple"
        }
       ]
      }
     },
     {
-     "headline": "Bills TE Kincaid, CB Benford among 5 starters who are questionable vs. Chiefs",
-     "url": "https://www.espn.com/nfl/story/_/id/50596159/bills-kincaid-benford-5-starters-listed-questionable",
-     "date": "2026-11-25",
-     "both": true,
-     "score": 14.0,
+     "headline": "QB Caleb Williams, WR Rome Odunze's chemistry helps Bears stun Lions",
+     "url": "https://www.espn.com/nfl/story/_/id/50608495/qb-caleb-williams-wr-rome-odunze-chemistry-helps-bears-stun-lions",
+     "date": "2026-11-27",
+     "both": false,
+     "score": 17.0,
      "touches": {
       "Jbird531": [
        {
-        "n": "Keon Coleman",
-        "p": "WR",
+        "n": "Kyle Monangai",
+        "p": "RB",
         "how": "ripple"
-       }
-      ],
-      "Thnu": [
+       },
        {
-        "n": "Skyler Bell",
-        "p": "WR",
+        "n": "Colston Loveland",
+        "p": "TE",
         "how": "ripple"
        }
       ]
@@ -706,7 +704,7 @@
   {
    "a": "brettmn13",
    "b": "YoungBuck04",
-   "a_win": 40.5,
+   "a_win": 39.6,
    "rec": {
     "brettmn13": [
      3,
@@ -734,8 +732,8 @@
     ]
    },
    "proj": {
-    "brettmn13": 108.48,
-    "YoungBuck04": 119.85
+    "brettmn13": 108.22,
+    "YoungBuck04": 120.69
    },
    "h2h": {
     "brettmn13": 0,
@@ -760,15 +758,76 @@
    ],
    "nfl": [
     {
-     "headline": "Steelers cut Rodgers after QB rips McCarthy in scorched-earth interview",
-     "url": "https://www.espn.com/nfl/story/_/id/50595660/rodgers-heard-mccarthy-benching",
-     "date": "2026-11-26",
+     "headline": "Caleb Williams' late TD to Rome Odunze gives Bears dramatic win over Lions",
+     "url": "https://www.espn.com/nfl/story/_/id/50605750/jahmyr-gibbs-lions-caleb-williams-bears-thanksgiving-game",
+     "date": "2026-11-27",
      "both": true,
-     "score": 16.0,
+     "score": 24.0,
+     "touches": {
+      "brettmn13": [
+       {
+        "n": "D'Andre Swift",
+        "p": "RB",
+        "how": "named"
+       }
+      ],
+      "YoungBuck04": [
+       {
+        "n": "Roschon Johnson",
+        "p": "RB",
+        "how": "ripple"
+       },
+       {
+        "n": "Zavion Thomas",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "QB Caleb Williams, WR Rome Odunze's chemistry helps Bears stun Lions",
+     "url": "https://www.espn.com/nfl/story/_/id/50608495/qb-caleb-williams-wr-rome-odunze-chemistry-helps-bears-stun-lions",
+     "date": "2026-11-27",
+     "both": true,
+     "score": 17.0,
+     "touches": {
+      "brettmn13": [
+       {
+        "n": "D'Andre Swift",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ],
+      "YoungBuck04": [
+       {
+        "n": "Roschon Johnson",
+        "p": "RB",
+        "how": "ripple"
+       },
+       {
+        "n": "Zavion Thomas",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Sources: Aaron Rodgers excused from Steelers facility to process benching",
+     "url": "https://www.espn.com/nfl/story/_/id/50589757/steelers-bench-struggling-qb-aaron-rodgers-start-mason-rudolph",
+     "date": "2026-11-25",
+     "both": true,
+     "score": 17.0,
      "touches": {
       "YoungBuck04": [
        {
         "n": "Aaron Rodgers",
+        "p": "QB",
+        "how": "named"
+       },
+       {
+        "n": "Mason Rudolph",
         "p": "QB",
         "how": "named"
        }
@@ -788,89 +847,23 @@
      }
     },
     {
-     "headline": "49ers QB Brock Purdy has ankle injury, sits out practice Wednesday",
-     "url": "https://www.espn.com/nfl/story/_/id/50596930/49ers-brock-purdy-ankle-injury-practice-wednesday",
-     "date": "2026-11-26",
+     "headline": "Bills QB Josh Allen struggles vs. Chiefs in 'grossest' conditions",
+     "url": "https://www.espn.com/nfl/story/_/id/50609813/bills-qb-josh-allen-struggles-vs-chiefs-grossest-conditions",
+     "date": "2026-11-27",
      "both": true,
      "score": 16.0,
      "touches": {
       "brettmn13": [
        {
-        "n": "Kaelon Black",
+        "n": "Ray Davis",
         "p": "RB",
         "how": "ripple"
        }
       ],
       "YoungBuck04": [
        {
-        "n": "Mac Jones",
-        "p": "QB",
-        "how": "ripple"
-       },
-       {
-        "n": "Keenan Allen",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Brandon Aiyuk joining Commanders, reunites with college QB Jayden Daniels",
-     "url": "https://www.espn.com/nfl/story/_/id/50595281/brandon-aiyuk-finishes-visit-commanders",
-     "date": "2026-11-26",
-     "both": true,
-     "score": 16.0,
-     "touches": {
-      "brettmn13": [
-       {
-        "n": "Jayden Daniels",
-        "p": "QB",
-        "how": "ripple"
-       },
-       {
-        "n": "Jacory Croskey-Merritt",
+        "n": "Ty Johnson",
         "p": "RB",
-        "how": "ripple"
-       }
-      ],
-      "YoungBuck04": [
-       {
-        "n": "Marcus Mariota",
-        "p": "QB",
-        "how": "ripple"
-       },
-       {
-        "n": "Stefon Diggs",
-        "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "Antonio Williams",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "RB Derrick Henry in concussion protocol but Ravens expect him to play Sunday",
-     "url": "https://www.espn.com/nfl/story/_/id/50597502/henry-concussion-protocol-ravens-expect-play",
-     "date": "2026-11-25",
-     "both": true,
-     "score": 16.0,
-     "touches": {
-      "brettmn13": [
-       {
-        "n": "Mark Andrews",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ],
-      "YoungBuck04": [
-       {
-        "n": "Jacoby Brissett",
-        "p": "QB",
         "how": "ripple"
        }
       ]
@@ -881,7 +874,7 @@
   {
    "a": "Wallner",
    "b": "triccster",
-   "a_win": 43.7,
+   "a_win": 43.5,
    "rec": {
     "Wallner": [
      5,
@@ -909,8 +902,8 @@
     ]
    },
    "proj": {
-    "Wallner": 134.33,
-    "triccster": 141.89
+    "Wallner": 134.22,
+    "triccster": 142.01
    },
    "h2h": {
     "Wallner": 2,
@@ -934,6 +927,72 @@
     "Revenge game: {triccster} lost in week 1"
    ],
    "nfl": [
+    {
+     "headline": "Eagles QB Joe Milton wows teammates with breakout game in Dallas",
+     "url": "https://www.espn.com/nfl/story/_/id/50609081/eagles-qb-joe-milton-wows-teammates-breakout-game-dallas",
+     "date": "2026-11-27",
+     "both": true,
+     "score": 16.0,
+     "touches": {
+      "Wallner": [
+       {
+        "n": "Joe Milton",
+        "p": "QB",
+        "how": "named"
+       },
+       {
+        "n": "Tank Bigsby",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ],
+      "triccster": [
+       {
+        "n": "Will Shipley",
+        "p": "RB",
+        "how": "ripple"
+       },
+       {
+        "n": "Makai Lemon",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Will Shipley brushes off argument with coach Nick Sirianni: 'Emotions were running high'",
+     "url": "https://www.espn.com/nfl/story/_/id/50608884/will-shipley-brushes-argument-coach-nick-sirianni",
+     "date": "2026-11-27",
+     "both": true,
+     "score": 16.0,
+     "touches": {
+      "triccster": [
+       {
+        "n": "Will Shipley",
+        "p": "RB",
+        "how": "named"
+       },
+       {
+        "n": "Makai Lemon",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ],
+      "Wallner": [
+       {
+        "n": "Tank Bigsby",
+        "p": "RB",
+        "how": "ripple"
+       },
+       {
+        "n": "Joe Milton",
+        "p": "QB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
     {
      "headline": "49ers QB Brock Purdy has ankle injury, sits out practice Wednesday",
      "url": "https://www.espn.com/nfl/story/_/id/50596930/49ers-brock-purdy-ankle-injury-practice-wednesday",
@@ -1009,72 +1068,6 @@
        }
       ]
      }
-    },
-    {
-     "headline": "Broncos' Sean Payton: J.K. Dobbins suspended one game for detrimental conduct",
-     "url": "https://www.espn.com/nfl/story/_/id/50586087/broncos-payton-says-rb-dobbins-suspended-one-game",
-     "date": "2026-11-25",
-     "both": true,
-     "score": 16.0,
-     "touches": {
-      "Wallner": [
-       {
-        "n": "Jarrett Stidham",
-        "p": "QB",
-        "how": "ripple"
-       },
-       {
-        "n": "Bo Nix",
-        "p": "QB",
-        "how": "ripple"
-       },
-       {
-        "n": "Pat Bryant",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ],
-      "triccster": [
-       {
-        "n": "Troy Franklin",
-        "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "Jonah Coleman",
-        "p": "RB",
-        "how": "ripple"
-       },
-       {
-        "n": "Jaylen Waddle",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Chiefs rule RB Kenneth Walker III (groin) out for showdown vs. Bills",
-     "url": "https://www.espn.com/nfl/story/_/id/50594656/chiefs-rb-kenneth-walker-iii-groin-thursday-vs-bills",
-     "date": "2026-11-25",
-     "both": true,
-     "score": 16.0,
-     "touches": {
-      "Wallner": [
-       {
-        "n": "Rashee Rice",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ],
-      "triccster": [
-       {
-        "n": "Garrett Nussmeier",
-        "p": "QB",
-        "how": "ripple"
-       }
-      ]
-     }
     }
    ]
   }
@@ -1082,6 +1075,6 @@
  "league_note": "",
  "byline": "",
  "note": "Win chances use each team's scoring this season, pulled toward last season while the sample is small.",
- "nfl_read_at": "2026-11-26T13:16+00:00",
+ "nfl_read_at": "2026-11-27T13:15+00:00",
  "nfl_note": "NFL headlines from ESPN that touch a player on either roster. A 'ripple' player was not in the headline; he plays on that NFL offence, so the story moves his value too."
 }
