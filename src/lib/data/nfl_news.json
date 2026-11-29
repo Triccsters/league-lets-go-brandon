@@ -1,8 +1,120 @@
 {
- "read_at": "2026-11-28T13:16+00:00",
+ "read_at": "2026-11-29T13:15+00:00",
  "days": 7,
  "count": 102,
  "items": [
+  {
+   "headline": "DJ Uiagalelei to start for Chargers with Justin Herbert in concussion protocol",
+   "url": "https://www.espn.com/nfl/story/_/id/50615818/qb-dj-uiagalelei-start-chargers-justin-herbert-concussion-protocol",
+   "date": "2026-11-28",
+   "kind": "news",
+   "teams": [
+    "LAC",
+    "NE"
+   ],
+   "named": [
+    {
+     "n": "Justin Herbert",
+     "p": "QB",
+     "t": "LAC",
+     "h": "HillBillyWorm"
+    },
+    {
+     "n": "DJ Uiagalelei",
+     "p": "QB",
+     "t": "LAC",
+     "h": "butterygoop"
+    },
+    {
+     "n": "Tommy DeVito",
+     "p": "QB",
+     "t": "NE",
+     "h": "Thnu"
+    },
+    {
+     "n": "Drake Maye",
+     "p": "QB",
+     "t": "NE",
+     "h": "Jbird531"
+    }
+   ],
+   "lead": [
+    "Justin Herbert",
+    "DJ Uiagalelei"
+   ],
+   "ripple": [
+    {
+     "n": "Quentin Johnston",
+     "p": "WR",
+     "t": "LAC",
+     "h": "Jbird531"
+    },
+    {
+     "n": "Tre' Harris",
+     "p": "WR",
+     "t": "LAC",
+     "h": "Jbird531"
+    },
+    {
+     "n": "Kimani Vidal",
+     "p": "RB",
+     "t": "LAC",
+     "h": "Jbird531"
+    },
+    {
+     "n": "Omarion Hampton",
+     "p": "RB",
+     "t": "LAC",
+     "h": "Jbird531"
+    },
+    {
+     "n": "David Njoku",
+     "p": "TE",
+     "t": "LAC",
+     "h": "brettmn13"
+    },
+    {
+     "n": "Brenen Thompson",
+     "p": "WR",
+     "t": "LAC",
+     "h": "HillBillyWorm"
+    },
+    {
+     "n": "Trey Lance",
+     "p": "QB",
+     "t": "LAC",
+     "h": "Colt45Johnson"
+    },
+    {
+     "n": "Keaton Mitchell",
+     "p": "RB",
+     "t": "LAC",
+     "h": "Colt45Johnson"
+    },
+    {
+     "n": "Ladd McConkey",
+     "p": "WR",
+     "t": "LAC",
+     "h": "YoungBuck04"
+    },
+    {
+     "n": "Oronde Gadsden",
+     "p": "TE",
+     "t": "LAC",
+     "h": "YoungBuck04"
+    }
+   ],
+   "managers": [
+    "Colt45Johnson",
+    "HillBillyWorm",
+    "Jbird531",
+    "Thnu",
+    "YoungBuck04",
+    "brettmn13",
+    "butterygoop"
+   ],
+   "score": 22.0
+  },
   {
    "headline": "Caleb Williams' late TD to Rome Odunze gives Bears dramatic win over Lions",
    "url": "https://www.espn.com/nfl/story/_/id/50605750/jahmyr-gibbs-lions-caleb-williams-bears-thanksgiving-game",
@@ -81,12 +193,6 @@
      "h": "TuanonStan"
     },
     {
-     "n": "Tyson Bagent",
-     "p": "QB",
-     "t": "CHI",
-     "h": "butterygoop"
-    },
-    {
      "n": "Cole Kmet",
      "p": "TE",
      "t": "CHI",
@@ -117,14 +223,14 @@
      "h": "TuanonStan"
     },
     {
-     "n": "Sam LaPorta",
-     "p": "TE",
+     "n": "Sione Vaki",
+     "p": "RB",
      "t": "DET",
      "h": "butterygoop"
     },
     {
-     "n": "Sione Vaki",
-     "p": "RB",
+     "n": "Sam LaPorta",
+     "p": "TE",
      "t": "DET",
      "h": "butterygoop"
     },
@@ -152,7 +258,7 @@
     "butterygoop",
     "triccster"
    ],
-   "score": 24.0
+   "score": 22.0
   },
   {
    "headline": "49ers rule QB Brock Purdy (ankle) out; Mac Jones to start vs. Seahawks",
@@ -285,6 +391,99 @@
    "score": 20.0
   },
   {
+   "headline": "Cardinals to start QB Josh Johnson again with Carson Beck (back spasms) out",
+   "url": "https://www.espn.com/nfl/story/_/id/50612845/cardinals-start-qb-johnson-again-beck-back-spasms-out",
+   "date": "2026-11-27",
+   "kind": "news",
+   "teams": [
+    "ARI"
+   ],
+   "named": [
+    {
+     "n": "Josh Johnson",
+     "p": "QB",
+     "t": "ARI",
+     "h": "butterygoop"
+    },
+    {
+     "n": "Carson Beck",
+     "p": "QB",
+     "t": "ARI",
+     "h": "DMsourbeer"
+    }
+   ],
+   "lead": [
+    "Josh Johnson",
+    "Carson Beck"
+   ],
+   "ripple": [
+    {
+     "n": "Trey Benson",
+     "p": "RB",
+     "t": "ARI",
+     "h": "Jbird531"
+    },
+    {
+     "n": "Michael Wilson",
+     "p": "WR",
+     "t": "ARI",
+     "h": "TuanonStan"
+    },
+    {
+     "n": "Gardner Minshew II",
+     "p": "QB",
+     "t": "ARI",
+     "h": "butterygoop"
+    },
+    {
+     "n": "Trey McBride",
+     "p": "TE",
+     "t": "ARI",
+     "h": "butterygoop"
+    },
+    {
+     "n": "Zonovan Knight",
+     "p": "RB",
+     "t": "ARI",
+     "h": "Wallner"
+    },
+    {
+     "n": "Tyler Allgeier",
+     "p": "RB",
+     "t": "ARI",
+     "h": "Wallner"
+    },
+    {
+     "n": "Jeremiyah Love",
+     "p": "RB",
+     "t": "ARI",
+     "h": "Thnu"
+    },
+    {
+     "n": "Kendrick Bourne",
+     "p": "WR",
+     "t": "ARI",
+     "h": "YoungBuck04"
+    },
+    {
+     "n": "James Conner",
+     "p": "RB",
+     "t": "ARI",
+     "h": "YoungBuck04"
+    }
+   ],
+   "managers": [
+    "DMsourbeer",
+    "Jbird531",
+    "Thnu",
+    "TuanonStan",
+    "Wallner",
+    "YoungBuck04",
+    "butterygoop"
+   ],
+   "score": 20.0
+  },
+  {
    "headline": "Jaguars' Parker Washington, Bhayshul Tuten both out Sunday",
    "url": "https://www.espn.com/nfl/story/_/id/50612050/jaguars-wr-parker-washington-shoulder-week-week",
    "date": "2026-11-27",
@@ -410,14 +609,14 @@
      "h": "BROCKSTARxD"
     },
     {
-     "n": "Devaughn Vele",
-     "p": "WR",
+     "n": "Oscar Delp",
+     "p": "TE",
      "t": "NO",
      "h": "butterygoop"
     },
     {
-     "n": "Oscar Delp",
-     "p": "TE",
+     "n": "Devaughn Vele",
+     "p": "WR",
      "t": "NO",
      "h": "butterygoop"
     },
@@ -484,205 +683,9 @@
    "score": 20.0
   },
   {
-   "headline": "DJ Uiagalelei to start for Chargers with Justin Herbert in concussion protocol",
-   "url": "https://www.espn.com/nfl/story/_/id/50615818/qb-dj-uiagalelei-start-chargers-justin-herbert-concussion-protocol",
-   "date": "2026-11-28",
-   "kind": "news",
-   "teams": [
-    "LAC",
-    "NE"
-   ],
-   "named": [
-    {
-     "n": "Justin Herbert",
-     "p": "QB",
-     "t": "LAC",
-     "h": "HillBillyWorm"
-    },
-    {
-     "n": "Tommy DeVito",
-     "p": "QB",
-     "t": "NE",
-     "h": "Thnu"
-    },
-    {
-     "n": "Drake Maye",
-     "p": "QB",
-     "t": "NE",
-     "h": "Jbird531"
-    }
-   ],
-   "lead": [
-    "Justin Herbert"
-   ],
-   "ripple": [
-    {
-     "n": "Quentin Johnston",
-     "p": "WR",
-     "t": "LAC",
-     "h": "Jbird531"
-    },
-    {
-     "n": "Tre' Harris",
-     "p": "WR",
-     "t": "LAC",
-     "h": "Jbird531"
-    },
-    {
-     "n": "Kimani Vidal",
-     "p": "RB",
-     "t": "LAC",
-     "h": "Jbird531"
-    },
-    {
-     "n": "Omarion Hampton",
-     "p": "RB",
-     "t": "LAC",
-     "h": "Jbird531"
-    },
-    {
-     "n": "David Njoku",
-     "p": "TE",
-     "t": "LAC",
-     "h": "brettmn13"
-    },
-    {
-     "n": "Brenen Thompson",
-     "p": "WR",
-     "t": "LAC",
-     "h": "HillBillyWorm"
-    },
-    {
-     "n": "Trey Lance",
-     "p": "QB",
-     "t": "LAC",
-     "h": "Colt45Johnson"
-    },
-    {
-     "n": "Keaton Mitchell",
-     "p": "RB",
-     "t": "LAC",
-     "h": "Colt45Johnson"
-    },
-    {
-     "n": "Ladd McConkey",
-     "p": "WR",
-     "t": "LAC",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "Oronde Gadsden",
-     "p": "TE",
-     "t": "LAC",
-     "h": "YoungBuck04"
-    }
-   ],
-   "managers": [
-    "Colt45Johnson",
-    "HillBillyWorm",
-    "Jbird531",
-    "Thnu",
-    "YoungBuck04",
-    "brettmn13"
-   ],
-   "score": 18.0
-  },
-  {
-   "headline": "QB Caleb Williams, WR Rome Odunze's chemistry helps Bears stun Lions",
-   "url": "https://www.espn.com/nfl/story/_/id/50608495/qb-caleb-williams-wr-rome-odunze-chemistry-helps-bears-stun-lions",
-   "date": "2026-11-27",
-   "kind": "news",
-   "teams": [
-    "CHI"
-   ],
-   "named": [
-    {
-     "n": "Caleb Williams",
-     "p": "QB",
-     "t": "CHI",
-     "h": "HillBillyWorm"
-    },
-    {
-     "n": "Rome Odunze",
-     "p": "WR",
-     "t": "CHI",
-     "h": "Colt45Johnson"
-    }
-   ],
-   "lead": [
-    "Caleb Williams"
-   ],
-   "ripple": [
-    {
-     "n": "Kyle Monangai",
-     "p": "RB",
-     "t": "CHI",
-     "h": "Jbird531"
-    },
-    {
-     "n": "Colston Loveland",
-     "p": "TE",
-     "t": "CHI",
-     "h": "Jbird531"
-    },
-    {
-     "n": "Luther Burden III",
-     "p": "WR",
-     "t": "CHI",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "D'Andre Swift",
-     "p": "RB",
-     "t": "CHI",
-     "h": "brettmn13"
-    },
-    {
-     "n": "Tyson Bagent",
-     "p": "QB",
-     "t": "CHI",
-     "h": "butterygoop"
-    },
-    {
-     "n": "Cole Kmet",
-     "p": "TE",
-     "t": "CHI",
-     "h": "butterygoop"
-    },
-    {
-     "n": "Kalif Raymond",
-     "p": "WR",
-     "t": "CHI",
-     "h": "HillBillyWorm"
-    },
-    {
-     "n": "Roschon Johnson",
-     "p": "RB",
-     "t": "CHI",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "Zavion Thomas",
-     "p": "WR",
-     "t": "CHI",
-     "h": "YoungBuck04"
-    }
-   ],
-   "managers": [
-    "Colt45Johnson",
-    "HillBillyWorm",
-    "Jbird531",
-    "TuanonStan",
-    "YoungBuck04",
-    "brettmn13",
-    "butterygoop"
-   ],
-   "score": 17.0
-  },
-  {
    "headline": "Bengals WR Tee Higgins dealing with 'sore' hamstring, says coach Zac Taylor",
    "url": "https://www.espn.com/nfl/story/_/id/50614804/bengals-wr-higgins-dealing-sore-hamstring-says-taylor",
-   "date": "2026-11-27",
+   "date": "2026-11-28",
    "kind": "news",
    "teams": [
     "CIN"
@@ -780,381 +783,284 @@
    "score": 17.0
   },
   {
-   "headline": "Cardinals to start QB Josh Johnson again with Carson Beck (back spasms) out",
-   "url": "https://www.espn.com/nfl/story/_/id/50612845/cardinals-start-qb-johnson-again-beck-back-spasms-out",
-   "date": "2026-11-27",
+   "headline": "Falcons release Tua Tagovailoa, ending veteran QB's brief Atlanta stint",
+   "url": "https://www.espn.com/nfl/story/_/id/50623183/sources-falcons-agree-part-ways-qb-tua-tagovailoa",
+   "date": "2026-11-28",
    "kind": "news",
    "teams": [
-    "ARI"
+    "ATL"
    ],
    "named": [
     {
-     "n": "Carson Beck",
+     "n": "Tua Tagovailoa",
      "p": "QB",
-     "t": "ARI",
-     "h": "DMsourbeer"
-    }
-   ],
-   "lead": [
-    "Carson Beck"
-   ],
-   "ripple": [
-    {
-     "n": "Trey Benson",
-     "p": "RB",
-     "t": "ARI",
-     "h": "Jbird531"
-    },
-    {
-     "n": "Michael Wilson",
-     "p": "WR",
-     "t": "ARI",
+     "t": "ATL",
      "h": "TuanonStan"
     },
     {
-     "n": "Gardner Minshew II",
+     "n": "Michael Penix Jr.",
      "p": "QB",
-     "t": "ARI",
-     "h": "butterygoop"
-    },
+     "t": "ATL",
+     "h": "triccster"
+    }
+   ],
+   "lead": [
+    "Tua Tagovailoa"
+   ],
+   "ripple": [
     {
-     "n": "Trey McBride",
+     "n": "Kyle Pitts Sr.",
      "p": "TE",
-     "t": "ARI",
+     "t": "ATL",
+     "h": "TuanonStan"
+    },
+    {
+     "n": "Drake London",
+     "p": "WR",
+     "t": "ATL",
      "h": "butterygoop"
     },
     {
-     "n": "Zonovan Knight",
-     "p": "RB",
-     "t": "ARI",
-     "h": "Wallner"
-    },
-    {
-     "n": "Tyler Allgeier",
-     "p": "RB",
-     "t": "ARI",
-     "h": "Wallner"
-    },
-    {
-     "n": "Jeremiyah Love",
-     "p": "RB",
-     "t": "ARI",
-     "h": "Thnu"
-    },
-    {
-     "n": "Kendrick Bourne",
+     "n": "Zachariah Branch",
      "p": "WR",
-     "t": "ARI",
-     "h": "YoungBuck04"
+     "t": "ATL",
+     "h": "DMsourbeer"
     },
     {
-     "n": "James Conner",
+     "n": "Bijan Robinson",
      "p": "RB",
-     "t": "ARI",
-     "h": "YoungBuck04"
+     "t": "ATL",
+     "h": "HillBillyWorm"
+    },
+    {
+     "n": "Brian Robinson Jr.",
+     "p": "RB",
+     "t": "ATL",
+     "h": "HillBillyWorm"
+    },
+    {
+     "n": "Jahan Dotson",
+     "p": "WR",
+     "t": "ATL",
+     "h": "HillBillyWorm"
+    },
+    {
+     "n": "Jam Miller",
+     "p": "RB",
+     "t": "ATL",
+     "h": "Colt45Johnson"
     }
    ],
    "managers": [
+    "Colt45Johnson",
     "DMsourbeer",
-    "Jbird531",
-    "Thnu",
+    "HillBillyWorm",
     "TuanonStan",
-    "Wallner",
-    "YoungBuck04",
-    "butterygoop"
+    "butterygoop",
+    "triccster"
    ],
-   "score": 16.0
+   "score": 16.5
   },
   {
-   "headline": "Bills QB Josh Allen struggles vs. Chiefs in 'grossest' conditions",
-   "url": "https://www.espn.com/nfl/story/_/id/50609813/bills-qb-josh-allen-struggles-vs-chiefs-grossest-conditions",
-   "date": "2026-11-27",
+   "headline": "Bengals activate WR Andrei Iosivas from IR after missing 8 games",
+   "url": "https://www.espn.com/nfl/story/_/id/50626626/bengals-activate-wr-andrei-iosivas-ir-missing-8-games",
+   "date": "2026-11-29",
    "kind": "news",
    "teams": [
-    "BUF"
+    "CIN"
    ],
    "named": [
     {
-     "n": "Josh Allen",
-     "p": "QB",
-     "t": "BUF",
-     "h": "butterygoop"
+     "n": "Andrei Iosivas",
+     "p": "WR",
+     "t": "CIN",
+     "h": "BROCKSTARxD"
     }
    ],
    "lead": [
-    "Josh Allen"
+    "Andrei Iosivas"
    ],
    "ripple": [
     {
-     "n": "Keon Coleman",
-     "p": "WR",
-     "t": "BUF",
-     "h": "Jbird531"
-    },
-    {
-     "n": "DJ Moore",
-     "p": "WR",
-     "t": "BUF",
+     "n": "Samaje Perine",
+     "p": "RB",
+     "t": "CIN",
      "h": "TuanonStan"
     },
     {
-     "n": "Ray Davis",
-     "p": "RB",
-     "t": "BUF",
+     "n": "Joe Flacco",
+     "p": "QB",
+     "t": "CIN",
      "h": "brettmn13"
     },
     {
-     "n": "Tyrell Shavers",
-     "p": "WR",
-     "t": "BUF",
-     "h": "BROCKSTARxD"
-    },
-    {
-     "n": "Khalil Shakir",
-     "p": "WR",
-     "t": "BUF",
-     "h": "butterygoop"
-    },
-    {
-     "n": "Dalton Kincaid",
-     "p": "TE",
-     "t": "BUF",
+     "n": "Chase Brown",
+     "p": "RB",
+     "t": "CIN",
      "h": "Wallner"
     },
     {
-     "n": "James Cook III",
-     "p": "RB",
-     "t": "BUF",
+     "n": "Mike Gesicki",
+     "p": "TE",
+     "t": "CIN",
      "h": "DMsourbeer"
     },
     {
-     "n": "Skyler Bell",
-     "p": "WR",
-     "t": "BUF",
-     "h": "Thnu"
+     "n": "Jack Endries",
+     "p": "TE",
+     "t": "CIN",
+     "h": "DMsourbeer"
     },
     {
-     "n": "Ty Johnson",
-     "p": "RB",
-     "t": "BUF",
+     "n": "Colbie Young",
+     "p": "WR",
+     "t": "CIN",
+     "h": "HillBillyWorm"
+    },
+    {
+     "n": "Tee Higgins",
+     "p": "WR",
+     "t": "CIN",
+     "h": "HillBillyWorm"
+    },
+    {
+     "n": "Joe Burrow",
+     "p": "QB",
+     "t": "CIN",
+     "h": "Colt45Johnson"
+    },
+    {
+     "n": "Dohnte Meyers",
+     "p": "WR",
+     "t": "CIN",
      "h": "YoungBuck04"
+    },
+    {
+     "n": "Erick All Jr.",
+     "p": "TE",
+     "t": "CIN",
+     "h": "triccster"
+    },
+    {
+     "n": "Ja'Marr Chase",
+     "p": "WR",
+     "t": "CIN",
+     "h": "triccster"
     }
    ],
    "managers": [
     "BROCKSTARxD",
+    "Colt45Johnson",
     "DMsourbeer",
+    "HillBillyWorm",
+    "TuanonStan",
+    "Wallner",
+    "YoungBuck04",
+    "brettmn13",
+    "triccster"
+   ],
+   "score": 16.0
+  },
+  {
+   "headline": "Patriots star WR A.J. Brown placed on IR in latest setback",
+   "url": "https://www.espn.com/nfl/story/_/id/50625118/patriots-star-wr-aj-brown-placed-ir-latest-setback",
+   "date": "2026-11-29",
+   "kind": "news",
+   "teams": [
+    "NE"
+   ],
+   "named": [
+    {
+     "n": "A.J. Brown",
+     "p": "WR",
+     "t": "NE",
+     "h": "butterygoop"
+    }
+   ],
+   "lead": [
+    "A.J. Brown"
+   ],
+   "ripple": [
+    {
+     "n": "Drake Maye",
+     "p": "QB",
+     "t": "NE",
+     "h": "Jbird531"
+    },
+    {
+     "n": "Kyle Williams",
+     "p": "WR",
+     "t": "NE",
+     "h": "TuanonStan"
+    },
+    {
+     "n": "Romeo Doubs",
+     "p": "WR",
+     "t": "NE",
+     "h": "brettmn13"
+    },
+    {
+     "n": "Mack Hollins",
+     "p": "WR",
+     "t": "NE",
+     "h": "BROCKSTARxD"
+    },
+    {
+     "n": "Rhamondre Stevenson",
+     "p": "RB",
+     "t": "NE",
+     "h": "butterygoop"
+    },
+    {
+     "n": "Corey Kiner",
+     "p": "RB",
+     "t": "NE",
+     "h": "HillBillyWorm"
+    },
+    {
+     "n": "DeMario Douglas",
+     "p": "WR",
+     "t": "NE",
+     "h": "Colt45Johnson"
+    },
+    {
+     "n": "TreVeyon Henderson",
+     "p": "RB",
+     "t": "NE",
+     "h": "Colt45Johnson"
+    },
+    {
+     "n": "Tommy DeVito",
+     "p": "QB",
+     "t": "NE",
+     "h": "Thnu"
+    },
+    {
+     "n": "Efton Chism III",
+     "p": "WR",
+     "t": "NE",
+     "h": "Thnu"
+    },
+    {
+     "n": "Eli Raridon",
+     "p": "TE",
+     "t": "NE",
+     "h": "YoungBuck04"
+    },
+    {
+     "n": "Hunter Henry",
+     "p": "TE",
+     "t": "NE",
+     "h": "triccster"
+    }
+   ],
+   "managers": [
+    "BROCKSTARxD",
+    "Colt45Johnson",
+    "HillBillyWorm",
     "Jbird531",
     "Thnu",
     "TuanonStan",
-    "Wallner",
-    "YoungBuck04",
-    "brettmn13",
-    "butterygoop"
-   ],
-   "score": 16.0
-  },
-  {
-   "headline": "Bears TE Colston Loveland exits win over Lions with knee injury",
-   "url": "https://www.espn.com/nfl/story/_/id/50605365/bears-colston-loveland-ruled-vs-lions-knee-injury",
-   "date": "2026-11-27",
-   "kind": "news",
-   "teams": [
-    "CHI"
-   ],
-   "named": [
-    {
-     "n": "Colston Loveland",
-     "p": "TE",
-     "t": "CHI",
-     "h": "Jbird531"
-    }
-   ],
-   "lead": [
-    "Colston Loveland"
-   ],
-   "ripple": [
-    {
-     "n": "Kyle Monangai",
-     "p": "RB",
-     "t": "CHI",
-     "h": "Jbird531"
-    },
-    {
-     "n": "Luther Burden III",
-     "p": "WR",
-     "t": "CHI",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "D'Andre Swift",
-     "p": "RB",
-     "t": "CHI",
-     "h": "brettmn13"
-    },
-    {
-     "n": "Tyson Bagent",
-     "p": "QB",
-     "t": "CHI",
-     "h": "butterygoop"
-    },
-    {
-     "n": "Cole Kmet",
-     "p": "TE",
-     "t": "CHI",
-     "h": "butterygoop"
-    },
-    {
-     "n": "Caleb Williams",
-     "p": "QB",
-     "t": "CHI",
-     "h": "HillBillyWorm"
-    },
-    {
-     "n": "Kalif Raymond",
-     "p": "WR",
-     "t": "CHI",
-     "h": "HillBillyWorm"
-    },
-    {
-     "n": "Rome Odunze",
-     "p": "WR",
-     "t": "CHI",
-     "h": "Colt45Johnson"
-    },
-    {
-     "n": "Roschon Johnson",
-     "p": "RB",
-     "t": "CHI",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "Zavion Thomas",
-     "p": "WR",
-     "t": "CHI",
-     "h": "YoungBuck04"
-    }
-   ],
-   "managers": [
-    "Colt45Johnson",
-    "HillBillyWorm",
-    "Jbird531",
-    "TuanonStan",
-    "YoungBuck04",
-    "brettmn13",
-    "butterygoop"
-   ],
-   "score": 16.0
-  },
-  {
-   "headline": "Eagles QB Joe Milton wows teammates with breakout game in Dallas",
-   "url": "https://www.espn.com/nfl/story/_/id/50609081/eagles-qb-joe-milton-wows-teammates-breakout-game-dallas",
-   "date": "2026-11-27",
-   "kind": "news",
-   "teams": [
-    "PHI"
-   ],
-   "named": [
-    {
-     "n": "Joe Milton",
-     "p": "QB",
-     "t": "PHI",
-     "h": "Wallner"
-    }
-   ],
-   "lead": [
-    "Joe Milton"
-   ],
-   "ripple": [
-    {
-     "n": "Jalen Hurts",
-     "p": "QB",
-     "t": "PHI",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "Tanner McKee",
-     "p": "QB",
-     "t": "PHI",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "Darius Cooper",
-     "p": "WR",
-     "t": "PHI",
-     "h": "brettmn13"
-    },
-    {
-     "n": "Eli Stowers",
-     "p": "TE",
-     "t": "PHI",
-     "h": "brettmn13"
-    },
-    {
-     "n": "Elijah Mitchell",
-     "p": "RB",
-     "t": "PHI",
-     "h": "brettmn13"
-    },
-    {
-     "n": "Zach Ertz",
-     "p": "TE",
-     "t": "PHI",
-     "h": "butterygoop"
-    },
-    {
-     "n": "Saquon Barkley",
-     "p": "RB",
-     "t": "PHI",
-     "h": "butterygoop"
-    },
-    {
-     "n": "Tank Bigsby",
-     "p": "RB",
-     "t": "PHI",
-     "h": "Wallner"
-    },
-    {
-     "n": "Jaydon Blue",
-     "p": "RB",
-     "t": "PHI",
-     "h": "DMsourbeer"
-    },
-    {
-     "n": "DeVonta Smith",
-     "p": "WR",
-     "t": "PHI",
-     "h": "DMsourbeer"
-    },
-    {
-     "n": "Dontayvion Wicks",
-     "p": "WR",
-     "t": "PHI",
-     "h": "Colt45Johnson"
-    },
-    {
-     "n": "Dallas Goedert",
-     "p": "TE",
-     "t": "PHI",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "Will Shipley",
-     "p": "RB",
-     "t": "PHI",
-     "h": "triccster"
-    },
-    {
-     "n": "Makai Lemon",
-     "p": "WR",
-     "t": "PHI",
-     "h": "triccster"
-    }
-   ],
-   "managers": [
-    "Colt45Johnson",
-    "DMsourbeer",
-    "TuanonStan",
-    "Wallner",
     "YoungBuck04",
     "brettmn13",
     "butterygoop",
@@ -1163,225 +1069,9 @@
    "score": 16.0
   },
   {
-   "headline": "Will Shipley brushes off argument with coach Nick Sirianni: 'Emotions were running high'",
-   "url": "https://www.espn.com/nfl/story/_/id/50608884/will-shipley-brushes-argument-coach-nick-sirianni",
-   "date": "2026-11-27",
-   "kind": "news",
-   "teams": [
-    "PHI"
-   ],
-   "named": [
-    {
-     "n": "Will Shipley",
-     "p": "RB",
-     "t": "PHI",
-     "h": "triccster"
-    }
-   ],
-   "lead": [
-    "Will Shipley"
-   ],
-   "ripple": [
-    {
-     "n": "Jalen Hurts",
-     "p": "QB",
-     "t": "PHI",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "Tanner McKee",
-     "p": "QB",
-     "t": "PHI",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "Darius Cooper",
-     "p": "WR",
-     "t": "PHI",
-     "h": "brettmn13"
-    },
-    {
-     "n": "Eli Stowers",
-     "p": "TE",
-     "t": "PHI",
-     "h": "brettmn13"
-    },
-    {
-     "n": "Elijah Mitchell",
-     "p": "RB",
-     "t": "PHI",
-     "h": "brettmn13"
-    },
-    {
-     "n": "Zach Ertz",
-     "p": "TE",
-     "t": "PHI",
-     "h": "butterygoop"
-    },
-    {
-     "n": "Saquon Barkley",
-     "p": "RB",
-     "t": "PHI",
-     "h": "butterygoop"
-    },
-    {
-     "n": "Tank Bigsby",
-     "p": "RB",
-     "t": "PHI",
-     "h": "Wallner"
-    },
-    {
-     "n": "Joe Milton",
-     "p": "QB",
-     "t": "PHI",
-     "h": "Wallner"
-    },
-    {
-     "n": "Jaydon Blue",
-     "p": "RB",
-     "t": "PHI",
-     "h": "DMsourbeer"
-    },
-    {
-     "n": "DeVonta Smith",
-     "p": "WR",
-     "t": "PHI",
-     "h": "DMsourbeer"
-    },
-    {
-     "n": "Dontayvion Wicks",
-     "p": "WR",
-     "t": "PHI",
-     "h": "Colt45Johnson"
-    },
-    {
-     "n": "Dallas Goedert",
-     "p": "TE",
-     "t": "PHI",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "Makai Lemon",
-     "p": "WR",
-     "t": "PHI",
-     "h": "triccster"
-    }
-   ],
-   "managers": [
-    "Colt45Johnson",
-    "DMsourbeer",
-    "TuanonStan",
-    "Wallner",
-    "YoungBuck04",
-    "brettmn13",
-    "butterygoop",
-    "triccster"
-   ],
-   "score": 16.0
-  },
-  {
-   "headline": "Steelers activate Michael Pittman Jr. off IR, sign Max Hurleman to active roster",
-   "url": "https://www.espn.com/nfl/story/_/id/50606063/steelers-activate-michael-pittman-jr-ir-sign-max-hurleman-active-roster-practice-squad",
-   "date": "2026-11-26",
-   "kind": "news",
-   "teams": [
-    "PIT"
-   ],
-   "named": [
-    {
-     "n": "Michael Pittman Jr.",
-     "p": "WR",
-     "t": "PIT",
-     "h": "DMsourbeer"
-    }
-   ],
-   "lead": [
-    "Michael Pittman Jr."
-   ],
-   "ripple": [
-    {
-     "n": "Germie Bernard",
-     "p": "WR",
-     "t": "PIT",
-     "h": "Jbird531"
-    },
-    {
-     "n": "Drew Allar",
-     "p": "QB",
-     "t": "PIT",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "Will Howard",
-     "p": "QB",
-     "t": "PIT",
-     "h": "brettmn13"
-    },
-    {
-     "n": "DK Metcalf",
-     "p": "WR",
-     "t": "PIT",
-     "h": "brettmn13"
-    },
-    {
-     "n": "Jaylen Warren",
-     "p": "RB",
-     "t": "PIT",
-     "h": "butterygoop"
-    },
-    {
-     "n": "Darnell Washington",
-     "p": "TE",
-     "t": "PIT",
-     "h": "DMsourbeer"
-    },
-    {
-     "n": "Pat Freiermuth",
-     "p": "TE",
-     "t": "PIT",
-     "h": "HillBillyWorm"
-    },
-    {
-     "n": "Roman Wilson",
-     "p": "WR",
-     "t": "PIT",
-     "h": "HillBillyWorm"
-    },
-    {
-     "n": "Rico Dowdle",
-     "p": "RB",
-     "t": "PIT",
-     "h": "Colt45Johnson"
-    },
-    {
-     "n": "Mason Rudolph",
-     "p": "QB",
-     "t": "PIT",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "Aaron Rodgers",
-     "p": "QB",
-     "t": "PIT",
-     "h": "YoungBuck04"
-    }
-   ],
-   "managers": [
-    "Colt45Johnson",
-    "DMsourbeer",
-    "HillBillyWorm",
-    "Jbird531",
-    "TuanonStan",
-    "YoungBuck04",
-    "brettmn13",
-    "butterygoop"
-   ],
-   "score": 16.0
-  },
-  {
-   "headline": "Sources corroborate Aaron Rodgers' allegations on Steelers coach Mike McCarthy",
-   "url": "https://www.espn.com/nfl/story/_/id/50597187/sources-confirm-aaron-rodgers-allegations-mike-mccarthy",
-   "date": "2026-11-26",
+   "headline": "Aaron Rodgers has no suitors as sources detail QB's messy split with Steelers",
+   "url": "https://www.espn.com/nfl/story/_/id/50624736/sources-aaron-rodgers-no-suitors-steelers-split",
+   "date": "2026-11-29",
    "kind": "news",
    "teams": [
     "PIT"
@@ -1476,6 +1166,304 @@
     "butterygoop"
    ],
    "score": 16.0
+  },
+  {
+   "headline": "Rams TE Davis Allen to IR; Tyler Higbee has chest injury",
+   "url": "https://www.espn.com/nfl/story/_/id/50622799/rams-te-davis-allen-ir-tyler-higbee-chest-injury",
+   "date": "2026-11-28",
+   "kind": "news",
+   "teams": [
+    "LAR"
+   ],
+   "named": [
+    {
+     "n": "Tyler Higbee",
+     "p": "TE",
+     "t": "LAR",
+     "h": "YoungBuck04"
+    }
+   ],
+   "lead": [
+    "Tyler Higbee"
+   ],
+   "ripple": [
+    {
+     "n": "Ty Simpson",
+     "p": "QB",
+     "t": "LAR",
+     "h": "TuanonStan"
+    },
+    {
+     "n": "Max Klare",
+     "p": "TE",
+     "t": "LAR",
+     "h": "TuanonStan"
+    },
+    {
+     "n": "Matthew Stafford",
+     "p": "QB",
+     "t": "LAR",
+     "h": "TuanonStan"
+    },
+    {
+     "n": "Puka Nacua",
+     "p": "WR",
+     "t": "LAR",
+     "h": "TuanonStan"
+    },
+    {
+     "n": "Terrance Ferguson",
+     "p": "TE",
+     "t": "LAR",
+     "h": "BROCKSTARxD"
+    },
+    {
+     "n": "Kyren Williams",
+     "p": "RB",
+     "t": "LAR",
+     "h": "butterygoop"
+    },
+    {
+     "n": "Blake Corum",
+     "p": "RB",
+     "t": "LAR",
+     "h": "butterygoop"
+    },
+    {
+     "n": "Colby Parkinson",
+     "p": "TE",
+     "t": "LAR",
+     "h": "Wallner"
+    },
+    {
+     "n": "Stetson Bennett IV",
+     "p": "QB",
+     "t": "LAR",
+     "h": "Wallner"
+    },
+    {
+     "n": "Konata Mumpfield",
+     "p": "WR",
+     "t": "LAR",
+     "h": "DMsourbeer"
+    },
+    {
+     "n": "Davante Adams",
+     "p": "WR",
+     "t": "LAR",
+     "h": "Thnu"
+    },
+    {
+     "n": "Tutu Atwell",
+     "p": "WR",
+     "t": "LAR",
+     "h": "triccster"
+    }
+   ],
+   "managers": [
+    "BROCKSTARxD",
+    "DMsourbeer",
+    "Thnu",
+    "TuanonStan",
+    "Wallner",
+    "YoungBuck04",
+    "butterygoop",
+    "triccster"
+   ],
+   "score": 16.0
+  },
+  {
+   "headline": "Patriots OC Josh McDaniels has done it before: Can he guide QB Tommy DeVito now?",
+   "url": "https://www.espn.com/nfl/story/_/id/50616453/patriots-josh-mcdaniels-tommy-devito-starting-chargers",
+   "date": "2026-11-29",
+   "kind": "story",
+   "teams": [
+    "NE"
+   ],
+   "named": [
+    {
+     "n": "Tommy DeVito",
+     "p": "QB",
+     "t": "NE",
+     "h": "Thnu"
+    },
+    {
+     "n": "Drake Maye",
+     "p": "QB",
+     "t": "NE",
+     "h": "Jbird531"
+    },
+    {
+     "n": "A.J. Brown",
+     "p": "WR",
+     "t": "NE",
+     "h": "butterygoop"
+    }
+   ],
+   "lead": [
+    "Tommy DeVito"
+   ],
+   "ripple": [
+    {
+     "n": "Kyle Williams",
+     "p": "WR",
+     "t": "NE",
+     "h": "TuanonStan"
+    },
+    {
+     "n": "Romeo Doubs",
+     "p": "WR",
+     "t": "NE",
+     "h": "brettmn13"
+    },
+    {
+     "n": "Mack Hollins",
+     "p": "WR",
+     "t": "NE",
+     "h": "BROCKSTARxD"
+    },
+    {
+     "n": "Rhamondre Stevenson",
+     "p": "RB",
+     "t": "NE",
+     "h": "butterygoop"
+    },
+    {
+     "n": "Corey Kiner",
+     "p": "RB",
+     "t": "NE",
+     "h": "HillBillyWorm"
+    },
+    {
+     "n": "DeMario Douglas",
+     "p": "WR",
+     "t": "NE",
+     "h": "Colt45Johnson"
+    },
+    {
+     "n": "TreVeyon Henderson",
+     "p": "RB",
+     "t": "NE",
+     "h": "Colt45Johnson"
+    },
+    {
+     "n": "Efton Chism III",
+     "p": "WR",
+     "t": "NE",
+     "h": "Thnu"
+    },
+    {
+     "n": "Eli Raridon",
+     "p": "TE",
+     "t": "NE",
+     "h": "YoungBuck04"
+    },
+    {
+     "n": "Hunter Henry",
+     "p": "TE",
+     "t": "NE",
+     "h": "triccster"
+    }
+   ],
+   "managers": [
+    "BROCKSTARxD",
+    "Colt45Johnson",
+    "HillBillyWorm",
+    "Jbird531",
+    "Thnu",
+    "TuanonStan",
+    "YoungBuck04",
+    "brettmn13",
+    "butterygoop",
+    "triccster"
+   ],
+   "score": 15.0
+  },
+  {
+   "headline": "QB Caleb Williams, WR Rome Odunze's chemistry helps Bears stun Lions",
+   "url": "https://www.espn.com/nfl/story/_/id/50608495/qb-caleb-williams-wr-rome-odunze-chemistry-helps-bears-stun-lions",
+   "date": "2026-11-27",
+   "kind": "news",
+   "teams": [
+    "CHI"
+   ],
+   "named": [
+    {
+     "n": "Caleb Williams",
+     "p": "QB",
+     "t": "CHI",
+     "h": "HillBillyWorm"
+    },
+    {
+     "n": "Rome Odunze",
+     "p": "WR",
+     "t": "CHI",
+     "h": "Colt45Johnson"
+    }
+   ],
+   "lead": [
+    "Caleb Williams"
+   ],
+   "ripple": [
+    {
+     "n": "Kyle Monangai",
+     "p": "RB",
+     "t": "CHI",
+     "h": "Jbird531"
+    },
+    {
+     "n": "Colston Loveland",
+     "p": "TE",
+     "t": "CHI",
+     "h": "Jbird531"
+    },
+    {
+     "n": "Luther Burden III",
+     "p": "WR",
+     "t": "CHI",
+     "h": "TuanonStan"
+    },
+    {
+     "n": "D'Andre Swift",
+     "p": "RB",
+     "t": "CHI",
+     "h": "brettmn13"
+    },
+    {
+     "n": "Cole Kmet",
+     "p": "TE",
+     "t": "CHI",
+     "h": "butterygoop"
+    },
+    {
+     "n": "Kalif Raymond",
+     "p": "WR",
+     "t": "CHI",
+     "h": "HillBillyWorm"
+    },
+    {
+     "n": "Roschon Johnson",
+     "p": "RB",
+     "t": "CHI",
+     "h": "YoungBuck04"
+    },
+    {
+     "n": "Zavion Thomas",
+     "p": "WR",
+     "t": "CHI",
+     "h": "YoungBuck04"
+    }
+   ],
+   "managers": [
+    "Colt45Johnson",
+    "HillBillyWorm",
+    "Jbird531",
+    "TuanonStan",
+    "YoungBuck04",
+    "brettmn13",
+    "butterygoop"
+   ],
+   "score": 15.0
   }
  ],
  "source": "ESPN NFL news, headlines and links only",

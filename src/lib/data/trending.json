@@ -6,106 +6,106 @@
    "n": "Chris Rodriguez Jr.",
    "p": "RB",
    "t": "JAX",
-   "c": 3124269,
+   "c": 3310470,
    "h": "BROCKSTARxD"
   },
   {
    "n": "Washington Commanders",
    "p": "DEF",
    "t": "WAS",
-   "c": 2521197,
+   "c": 2525789,
    "h": null
   },
   {
    "n": "Justice Hill",
    "p": "RB",
    "t": "BAL",
-   "c": 1689102,
+   "c": 1565199,
    "h": "DMsourbeer"
-  },
-  {
-   "n": "Chimere Dike",
-   "p": "WR",
-   "t": "TEN",
-   "c": 1467126,
-   "h": "Jbird531"
   },
   {
    "n": "Deshaun Watson",
    "p": "QB",
    "t": "CLE",
-   "c": 1323360,
+   "c": 1401080,
    "h": "Jbird531"
   },
   {
-   "n": "Konata Mumpfield",
+   "n": "Chimere Dike",
    "p": "WR",
-   "t": "LAR",
-   "c": 1104282,
-   "h": "DMsourbeer"
+   "t": "TEN",
+   "c": 1276659,
+   "h": "Jbird531"
   },
   {
    "n": "New York Giants",
    "p": "DEF",
    "t": "NYG",
-   "c": 1088616,
+   "c": 1089352,
    "h": null
+  },
+  {
+   "n": "Konata Mumpfield",
+   "p": "WR",
+   "t": "LAR",
+   "c": 1041957,
+   "h": "DMsourbeer"
   },
   {
    "n": "Cleveland Browns",
    "p": "DEF",
    "t": "CLE",
-   "c": 1020950,
+   "c": 1025311,
    "h": null
   },
   {
    "n": "Jacory Croskey-Merritt",
    "p": "RB",
    "t": "WAS",
-   "c": 925236,
+   "c": 892746,
    "h": "brettmn13"
   },
   {
-   "n": "Michael Mayer",
-   "p": "TE",
+   "n": "Fernando Mendoza",
+   "p": "QB",
    "t": "LV",
-   "c": 895176,
+   "c": 835760,
    "h": "Jbird531"
   },
   {
    "n": "Samaje Perine",
    "p": "RB",
    "t": "CIN",
-   "c": 857796,
+   "c": 833588,
    "h": "TuanonStan"
   },
   {
-   "n": "Fernando Mendoza",
-   "p": "QB",
+   "n": "Michael Mayer",
+   "p": "TE",
    "t": "LV",
-   "c": 846264,
+   "c": 828000,
    "h": "Jbird531"
   },
   {
    "n": "Ted Hurst III",
    "p": "WR",
    "t": "TB",
-   "c": 672372,
+   "c": 680166,
    "h": "TuanonStan"
-  },
-  {
-   "n": "Tyler Higbee",
-   "p": "TE",
-   "t": "LAR",
-   "c": 609354,
-   "h": "YoungBuck04"
   },
   {
    "n": "Geno Smith",
    "p": "QB",
    "t": "NYJ",
-   "c": 588188,
+   "c": 625000,
    "h": "DMsourbeer"
+  },
+  {
+   "n": "Tyler Higbee",
+   "p": "TE",
+   "t": "LAR",
+   "c": 606447,
+   "h": "YoungBuck04"
   }
  ],
  "drop": [
@@ -113,105 +113,105 @@
    "n": "Michael Mayer",
    "p": "TE",
    "t": "LV",
-   "c": 1758915,
+   "c": 1765710,
    "h": "Jbird531"
   },
   {
    "n": "Detroit Lions",
    "p": "DEF",
    "t": "DET",
-   "c": 1543293,
+   "c": 1526688,
    "h": null
   },
   {
    "n": "Seth McGowan",
    "p": "RB",
    "t": "IND",
-   "c": 1218272,
+   "c": 1198976,
    "h": "Jbird531"
   },
   {
    "n": "Aaron Rodgers",
    "p": "QB",
    "t": "PIT",
-   "c": 980684,
+   "c": 1007904,
    "h": "YoungBuck04"
   },
   {
    "n": "Mark Andrews",
    "p": "TE",
    "t": "BAL",
-   "c": 944190,
+   "c": 949941,
    "h": "brettmn13"
-  },
-  {
-   "n": "Puka Nacua",
-   "p": "WR",
-   "t": "LAR",
-   "c": 895846,
-   "h": "TuanonStan"
-  },
-  {
-   "n": "Pat Bryant",
-   "p": "WR",
-   "t": "DEN",
-   "c": 695600,
-   "h": "Wallner"
   },
   {
    "n": "Ryan Flournoy",
    "p": "WR",
    "t": "DAL",
-   "c": 664760,
+   "c": 692904,
    "h": "triccster"
+  },
+  {
+   "n": "Pat Bryant",
+   "p": "WR",
+   "t": "DEN",
+   "c": 686376,
+   "h": "Wallner"
+  },
+  {
+   "n": "Puka Nacua",
+   "p": "WR",
+   "t": "LAR",
+   "c": 686147,
+   "h": "TuanonStan"
   },
   {
    "n": "Elic Ayomanor",
    "p": "WR",
    "t": "TEN",
-   "c": 638608,
+   "c": 649968,
    "h": "butterygoop"
   },
   {
    "n": "Xavier Hutchinson",
    "p": "WR",
    "t": "HOU",
-   "c": 638512,
+   "c": 628649,
    "h": "BROCKSTARxD"
-  },
-  {
-   "n": "Devin Singletary",
-   "p": "RB",
-   "t": "NYG",
-   "c": 593262,
-   "h": "triccster"
   },
   {
    "n": "Adonai Mitchell",
    "p": "WR",
    "t": "NYJ",
-   "c": 591752,
+   "c": 597616,
    "h": "butterygoop"
   },
   {
    "n": "Tank Dell",
    "p": "WR",
    "t": "HOU",
-   "c": 578664,
+   "c": 576360,
    "h": "Jbird531"
+  },
+  {
+   "n": "Devin Singletary",
+   "p": "RB",
+   "t": "NYG",
+   "c": 537858,
+   "h": "triccster"
   },
   {
    "n": "Terrance Ferguson",
    "p": "TE",
    "t": "LAR",
-   "c": 525520,
+   "c": 527344,
    "h": "BROCKSTARxD"
   },
   {
    "n": "Courtland Sutton",
    "p": "WR",
    "t": "DEN",
-   "c": 524259,
+   "c": 521442,
    "h": "BROCKSTARxD"
   }
  ]
