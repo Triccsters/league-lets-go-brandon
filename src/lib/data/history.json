@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T13:15:18+00:00",
+ "generated": "2026-12-01T13:15:19+00:00",
  "site": {
   "league_name": "Lets go Brandon",
   "season": 2026,
@@ -5230,6 +5230,72 @@
    144.6,
    "Thnu",
    65.42,
+   false,
+   null
+  ],
+  [
+   2026,
+   12,
+   "sleeper",
+   "Jbird531",
+   115.08,
+   "Thnu",
+   79.62,
+   false,
+   null
+  ],
+  [
+   2026,
+   12,
+   "sleeper",
+   "TuanonStan",
+   56.5,
+   "butterygoop",
+   163.38,
+   false,
+   null
+  ],
+  [
+   2026,
+   12,
+   "sleeper",
+   "brettmn13",
+   128.36,
+   "YoungBuck04",
+   112.52,
+   false,
+   null
+  ],
+  [
+   2026,
+   12,
+   "sleeper",
+   "BROCKSTARxD",
+   131.04,
+   "DMsourbeer",
+   143.78,
+   false,
+   null
+  ],
+  [
+   2026,
+   12,
+   "sleeper",
+   "Wallner",
+   119.5,
+   "triccster",
+   129.54,
+   false,
+   null
+  ],
+  [
+   2026,
+   12,
+   "sleeper",
+   "HillBillyWorm",
+   108.02,
+   "Colt45Johnson",
+   244.38,
    false,
    null
   ]

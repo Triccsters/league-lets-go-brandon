@@ -3086,11 +3086,11 @@
    "current": true,
    "format": {
     "teams": 12,
-    "reg_weeks": 11,
+    "reg_weeks": 12,
     "playoff_weeks": [],
     "scoring": "full PPR, 0.5 TE premium",
     "era": "sleeper",
-    "games": 66
+    "games": 72
    },
    "champion": null,
    "runner_up": null,
@@ -3100,22 +3100,22 @@
    "standings": [
     {
      "h": "Colt45Johnson",
-     "w": 10,
+     "w": 11,
      "l": 1,
      "t": 0,
-     "pf": 1955.84,
-     "pa": 1441.76,
-     "g": 11,
-     "pct": 0.9091,
-     "ppg": 177.8,
+     "pf": 2200.22,
+     "pa": 1549.78,
+     "g": 12,
+     "pct": 0.9167,
+     "ppg": 183.35,
      "allplay": [
-      108,
+      119,
       13
      ],
-     "allplay_pct": 0.8926,
-     "luck": 0.0165,
-     "tops": 5,
-     "streak": 9,
+     "allplay_pct": 0.9015,
+     "luck": 0.0152,
+     "tops": 6,
+     "streak": 10,
      "name": "Gibble on my Njigba’s",
      "seed": 1,
      "pf_rank": 1,
@@ -3123,20 +3123,20 @@
     },
     {
      "h": "butterygoop",
-     "w": 9,
+     "w": 10,
      "l": 2,
      "t": 0,
-     "pf": 1907.66,
-     "pa": 1387.72,
-     "g": 11,
-     "pct": 0.8182,
-     "ppg": 173.42,
+     "pf": 2071.04,
+     "pa": 1444.22,
+     "g": 12,
+     "pct": 0.8333,
+     "ppg": 172.59,
      "allplay": [
-      108,
-      13
+      118,
+      14
      ],
-     "allplay_pct": 0.8926,
-     "luck": -0.0744,
+     "allplay_pct": 0.8939,
+     "luck": -0.0606,
      "tops": 5,
      "streak": 9,
      "name": "Black guys like tonay",
@@ -3147,90 +3147,90 @@
     {
      "h": "TuanonStan",
      "w": 8,
-     "l": 3,
+     "l": 4,
      "t": 0,
-     "pf": 1524.34,
-     "pa": 1452.72,
-     "g": 11,
-     "pct": 0.7273,
-     "ppg": 138.58,
+     "pf": 1580.84,
+     "pa": 1616.1,
+     "g": 12,
+     "pct": 0.6667,
+     "ppg": 131.74,
      "allplay": [
       72,
-      49
+      60
      ],
-     "allplay_pct": 0.595,
-     "luck": 0.1323,
+     "allplay_pct": 0.5455,
+     "luck": 0.1212,
      "tops": 1,
      "streak": 4,
      "name": "Dark Brandon",
      "seed": 3,
-     "pf_rank": 3,
+     "pf_rank": 5,
      "playoff": []
     },
     {
      "h": "HillBillyWorm",
      "w": 7,
-     "l": 4,
+     "l": 5,
      "t": 0,
-     "pf": 1508.42,
-     "pa": 1358.44,
-     "g": 11,
-     "pct": 0.6364,
-     "ppg": 137.13,
+     "pf": 1616.44,
+     "pa": 1602.82,
+     "g": 12,
+     "pct": 0.5833,
+     "ppg": 134.7,
      "allplay": [
-      70,
-      51
+      72,
+      60
      ],
-     "allplay_pct": 0.5785,
-     "luck": 0.0579,
+     "allplay_pct": 0.5455,
+     "luck": 0.0378,
      "tops": 0,
      "streak": 4,
      "name": "Let’s go Trump Ocean",
      "seed": 4,
-     "pf_rank": 4,
+     "pf_rank": 3,
      "playoff": []
     },
     {
      "h": "triccster",
-     "w": 6,
+     "w": 7,
      "l": 5,
      "t": 0,
-     "pf": 1468.5,
-     "pa": 1517.8,
-     "g": 11,
-     "pct": 0.5455,
-     "ppg": 133.5,
+     "pf": 1598.04,
+     "pa": 1637.3,
+     "g": 12,
+     "pct": 0.5833,
+     "ppg": 133.17,
      "allplay": [
-      68,
-      53
+      75,
+      57
      ],
-     "allplay_pct": 0.562,
-     "luck": -0.0165,
+     "allplay_pct": 0.5682,
+     "luck": 0.0151,
      "tops": 0,
      "streak": 4,
      "name": "triccster",
      "seed": 5,
-     "pf_rank": 5,
+     "pf_rank": 4,
      "playoff": []
     },
     {
      "h": "DMsourbeer",
-     "w": 6,
+     "w": 7,
      "l": 5,
      "t": 0,
-     "pf": 1397.3,
-     "pa": 1331.26,
-     "g": 11,
-     "pct": 0.5455,
-     "ppg": 127.03,
+     "pf": 1541.08,
+     "pa": 1462.3,
+     "g": 12,
+     "pct": 0.5833,
+     "ppg": 128.42,
      "allplay": [
-      51,
-      70
+      60,
+      72
      ],
-     "allplay_pct": 0.4215,
-     "luck": 0.124,
+     "allplay_pct": 0.4545,
+     "luck": 0.1288,
      "tops": 0,
-     "streak": 3,
+     "streak": 4,
      "name": "DMsourbeer",
      "seed": 6,
      "pf_rank": 7,
@@ -3239,19 +3239,19 @@
     {
      "h": "Wallner",
      "w": 5,
-     "l": 6,
+     "l": 7,
      "t": 0,
-     "pf": 1432.88,
-     "pa": 1482.08,
-     "g": 11,
-     "pct": 0.4545,
-     "ppg": 130.26,
+     "pf": 1552.38,
+     "pa": 1611.62,
+     "g": 12,
+     "pct": 0.4167,
+     "ppg": 129.37,
      "allplay": [
-      57,
-      64
+      62,
+      70
      ],
-     "allplay_pct": 0.4711,
-     "luck": -0.0166,
+     "allplay_pct": 0.4697,
+     "luck": -0.053,
      "tops": 0,
      "streak": 3,
      "name": "Big Nix Energy",
@@ -3262,19 +3262,19 @@
     {
      "h": "BROCKSTARxD",
      "w": 4,
-     "l": 7,
+     "l": 8,
      "t": 0,
-     "pf": 1345.1,
-     "pa": 1472.36,
-     "g": 11,
-     "pct": 0.3636,
-     "ppg": 122.28,
+     "pf": 1476.14,
+     "pa": 1616.14,
+     "g": 12,
+     "pct": 0.3333,
+     "ppg": 123.01,
      "allplay": [
-      51,
-      70
+      59,
+      73
      ],
-     "allplay_pct": 0.4215,
-     "luck": -0.0579,
+     "allplay_pct": 0.447,
+     "luck": -0.1137,
      "tops": 0,
      "streak": 3,
      "name": "BrockSTARS",
@@ -3283,67 +3283,67 @@
      "playoff": []
     },
     {
-     "h": "Thnu",
-     "w": 4,
-     "l": 7,
-     "t": 0,
-     "pf": 1198.56,
-     "pa": 1423.96,
-     "g": 11,
-     "pct": 0.3636,
-     "ppg": 108.96,
-     "allplay": [
-      39,
-      82
-     ],
-     "allplay_pct": 0.3223,
-     "luck": 0.0413,
-     "tops": 0,
-     "streak": 3,
-     "name": "Thnu",
-     "seed": 9,
-     "pf_rank": 11,
-     "playoff": []
-    },
-    {
      "h": "brettmn13",
-     "w": 3,
+     "w": 4,
      "l": 8,
      "t": 0,
-     "pf": 1229.98,
-     "pa": 1490.04,
-     "g": 11,
-     "pct": 0.2727,
-     "ppg": 111.82,
+     "pf": 1358.34,
+     "pa": 1602.56,
+     "g": 12,
+     "pct": 0.3333,
+     "ppg": 113.19,
      "allplay": [
-      40,
-      81
+      46,
+      86
      ],
-     "allplay_pct": 0.3306,
-     "luck": -0.0579,
+     "allplay_pct": 0.3485,
+     "luck": -0.0152,
      "tops": 0,
      "streak": 2,
      "name": "Babayka",
-     "seed": 10,
+     "seed": 9,
      "pf_rank": 9,
+     "playoff": []
+    },
+    {
+     "h": "Thnu",
+     "w": 4,
+     "l": 8,
+     "t": 0,
+     "pf": 1278.18,
+     "pa": 1539.04,
+     "g": 12,
+     "pct": 0.3333,
+     "ppg": 106.52,
+     "allplay": [
+      40,
+      92
+     ],
+     "allplay_pct": 0.303,
+     "luck": 0.0303,
+     "tops": 0,
+     "streak": 3,
+     "name": "Thnu",
+     "seed": 10,
+     "pf_rank": 11,
      "playoff": []
     },
     {
      "h": "YoungBuck04",
      "w": 3,
-     "l": 8,
+     "l": 9,
      "t": 0,
-     "pf": 1224.2,
-     "pa": 1467.1,
-     "g": 11,
-     "pct": 0.2727,
-     "ppg": 111.29,
+     "pf": 1336.72,
+     "pa": 1595.46,
+     "g": 12,
+     "pct": 0.25,
+     "ppg": 111.39,
      "allplay": [
-      32,
-      89
+      35,
+      97
      ],
-     "allplay_pct": 0.2645,
-     "luck": 0.0082,
+     "allplay_pct": 0.2652,
+     "luck": -0.0152,
      "tops": 0,
      "streak": 1,
      "name": "YoungBuck04",
@@ -3353,20 +3353,20 @@
     },
     {
      "h": "Jbird531",
-     "w": 1,
+     "w": 2,
      "l": 10,
      "t": 0,
-     "pf": 1144.74,
-     "pa": 1512.28,
-     "g": 11,
-     "pct": 0.0909,
-     "ppg": 104.07,
+     "pf": 1259.82,
+     "pa": 1591.9,
+     "g": 12,
+     "pct": 0.1667,
+     "ppg": 104.98,
      "allplay": [
-      30,
-      91
+      34,
+      98
      ],
-     "allplay_pct": 0.2479,
-     "luck": -0.157,
+     "allplay_pct": 0.2576,
+     "luck": -0.0909,
      "tops": 0,
      "streak": 1,
      "name": "The dirty somalian",
@@ -3384,8 +3384,8 @@
      "name": "Gibble on my Njigba’s",
      "player": "Jahmyr Gibbs",
      "pos": "RB",
-     "detail": "Jahmyr Gibbs (RB) scored 279.2 in 10 starts for Gibble on my Njigba’s",
-     "value": 279.2
+     "detail": "Jahmyr Gibbs (RB) scored 327.4 in 11 starts for Gibble on my Njigba’s",
+     "value": 327.4
     },
     {
      "key": "most_valuable",
@@ -3394,88 +3394,88 @@
      "name": "BrockSTARS",
      "player": "Christian McCaffrey",
      "pos": "RB",
-     "detail": "Christian McCaffrey (RB) was 16.8% of BrockSTARS's starting points, 226.2 in 10 starts",
-     "value": 0.1682
+     "detail": "Christian McCaffrey (RB) was 16.6% of BrockSTARS's starting points, 245.3 in 11 starts",
+     "value": 0.1662
     },
     {
      "key": "record",
      "title": "Best record",
      "h": "Colt45Johnson",
      "name": "Gibble on my Njigba’s",
-     "detail": "10-1",
-     "value": 0.9091
+     "detail": "11-1",
+     "value": 0.9167
     },
     {
      "key": "points",
      "title": "Most points",
      "h": "Colt45Johnson",
      "name": "Gibble on my Njigba’s",
-     "detail": "1955.84 points, 177.8 a game",
-     "value": 1955.84
+     "detail": "2200.22 points, 183.35 a game",
+     "value": 2200.22
     },
     {
      "key": "fewest_points",
      "title": "Fewest points",
      "h": "Jbird531",
      "name": "The dirty somalian",
-     "detail": "1144.74 points, 104.07 a game",
-     "value": 1144.74
+     "detail": "1259.82 points, 104.98 a game",
+     "value": 1259.82
     },
     {
      "key": "toughest",
      "title": "Toughest schedule",
      "h": "triccster",
      "name": "triccster",
-     "detail": "1517.8 points against",
-     "value": 1517.8
+     "detail": "1637.3 points against",
+     "value": 1637.3
     },
     {
      "key": "easiest",
      "title": "Easiest schedule",
-     "h": "DMsourbeer",
-     "name": "DMsourbeer",
-     "detail": "1331.26 points against",
-     "value": 1331.26
+     "h": "butterygoop",
+     "name": "Black guys like tonay",
+     "detail": "1444.22 points against",
+     "value": 1444.22
     },
     {
      "key": "lucky",
      "title": "Luckiest schedule",
-     "h": "TuanonStan",
-     "name": "Dark Brandon",
-     "detail": "8-3 with an all-play record of 72-49",
-     "value": 0.1323
+     "h": "DMsourbeer",
+     "name": "DMsourbeer",
+     "detail": "7-5 with an all-play record of 60-72",
+     "value": 0.1288
     },
     {
      "key": "unlucky",
      "title": "Unluckiest schedule",
-     "h": "Jbird531",
-     "name": "The dirty somalian",
-     "detail": "1-10 with an all-play record of 30-91",
-     "value": -0.157
+     "h": "BROCKSTARxD",
+     "name": "BrockSTARS",
+     "detail": "4-8 with an all-play record of 59-73",
+     "value": -0.1137
     },
     {
      "key": "tops",
      "title": "Most weeks as top scorer",
      "h": "Colt45Johnson",
      "name": "Gibble on my Njigba’s",
-     "detail": "5 weeks on top",
-     "value": 5
+     "detail": "6 weeks on top",
+     "value": 6
     },
     {
      "key": "streak",
      "title": "Longest winning streak",
      "h": "Colt45Johnson",
      "name": "Gibble on my Njigba’s",
-     "detail": "9 straight",
-     "value": 9
+     "detail": "10 straight",
+     "value": 10
     },
     {
      "key": "high",
      "title": "Highest single week",
      "h": "Colt45Johnson",
      "name": "Gibble on my Njigba’s",
-     "detail": "225.68 in week 10 against Big Nix Energy",
-     "value": 225.68
+     "detail": "244.38 in week 12 against Let’s go Trump Ocean",
+     "value": 244.38
     },
     {
      "key": "low",
@@ -3488,10 +3488,10 @@
     {
      "key": "blowout",
      "title": "Biggest blowout",
-     "h": "butterygoop",
-     "name": "Black guys like tonay",
-     "detail": "beat Big Nix Energy by 95.66 in week 4",
-     "value": 95.66
+     "h": "Colt45Johnson",
+     "name": "Gibble on my Njigba’s",
+     "detail": "beat Let’s go Trump Ocean by 136.36 in week 12",
+     "value": 136.36
     },
     {
      "key": "closest",
