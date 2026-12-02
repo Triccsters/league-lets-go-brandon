@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T13:15:34+00:00",
+ "generated": "2026-12-02T13:15:29+00:00",
  "season": 2026,
  "week": 13,
  "playoff": false,
@@ -7,7 +7,7 @@
   {
    "a": "butterygoop",
    "b": "triccster",
-   "a_win": 73.2,
+   "a_win": 71.0,
    "rec": {
     "butterygoop": [
      10,
@@ -35,8 +35,8 @@
     ]
    },
    "proj": {
-    "butterygoop": 166.12,
-    "triccster": 135.81
+    "butterygoop": 165.37,
+    "triccster": 138.31
    },
    "h2h": {
     "butterygoop": 3,
@@ -119,6 +119,44 @@
      }
     },
     {
+     "headline": "Sources: Saints QB Tyler Shough out indefinitely due to separated shoulder",
+     "url": "https://www.espn.com/nfl/story/_/id/50656167/saints-shough-expected-miss-weeks-least",
+     "date": "2026-12-01",
+     "both": true,
+     "score": 17.0,
+     "touches": {
+      "triccster": [
+       {
+        "n": "Tyler Shough",
+        "p": "QB",
+        "how": "named"
+       },
+       {
+        "n": "Audric Estime",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ],
+      "butterygoop": [
+       {
+        "n": "Oscar Delp",
+        "p": "TE",
+        "how": "ripple"
+       },
+       {
+        "n": "Devaughn Vele",
+        "p": "WR",
+        "how": "ripple"
+       },
+       {
+        "n": "Chris Olave",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
      "headline": "Former Colts QB Daniel Jones signing with Falcons, sources say",
      "url": "https://www.espn.com/nfl/story/_/id/50646527/former-colts-qb-daniel-jones-signing-falcons-sources-say",
      "date": "2026-11-30",
@@ -140,36 +178,13 @@
        }
       ]
      }
-    },
-    {
-     "headline": "Browns QB Deshaun Watson has tibial fracture, ligament damage, team says",
-     "url": "https://www.espn.com/nfl/story/_/id/50646751/browns-qb-deshaun-watson-tibial-fracture-ligament-damage",
-     "date": "2026-11-30",
-     "both": true,
-     "score": 16.0,
-     "touches": {
-      "butterygoop": [
-       {
-        "n": "Dillon Gabriel",
-        "p": "QB",
-        "how": "ripple"
-       }
-      ],
-      "triccster": [
-       {
-        "n": "Harold Fannin Jr.",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ]
-     }
     }
    ]
   },
   {
    "a": "DMsourbeer",
    "b": "Colt45Johnson",
-   "a_win": 19.6,
+   "a_win": 20.9,
    "rec": {
     "DMsourbeer": [
      7,
@@ -197,8 +212,8 @@
     ]
    },
    "proj": {
-    "DMsourbeer": 132.23,
-    "Colt45Johnson": 174.12
+    "DMsourbeer": 133.57,
+    "Colt45Johnson": 173.19
    },
    "h2h": {
     "DMsourbeer": 6,
@@ -306,27 +321,32 @@
      }
     },
     {
-     "headline": "Former Colts QB Daniel Jones signing with Falcons, sources say",
-     "url": "https://www.espn.com/nfl/story/_/id/50646527/former-colts-qb-daniel-jones-signing-falcons-sources-say",
-     "date": "2026-11-30",
+     "headline": "Seahawks decide to stick with QB Darnold next week vs. Cowboys",
+     "url": "https://www.espn.com/nfl/story/_/id/50648210/seahawks-decide-stick-qb-darnold-mnf-vs-cowboys",
+     "date": "2026-12-01",
      "both": true,
      "score": 17.0,
      "touches": {
-      "Colt45Johnson": [
+      "DMsourbeer": [
        {
-        "n": "Daniel Jones",
-        "p": "QB",
-        "how": "named"
-       },
-       {
-        "n": "Jam Miller",
-        "p": "RB",
+        "n": "Rashid Shaheed",
+        "p": "WR",
         "how": "ripple"
        }
       ],
-      "DMsourbeer": [
+      "Colt45Johnson": [
        {
-        "n": "Zachariah Branch",
+        "n": "AJ Barner",
+        "p": "TE",
+        "how": "ripple"
+       },
+       {
+        "n": "Tory Horton",
+        "p": "WR",
+        "how": "ripple"
+       },
+       {
+        "n": "Jaxon Smith-Njigba",
         "p": "WR",
         "how": "ripple"
        }
@@ -334,28 +354,28 @@
      }
     },
     {
-     "headline": "Bengals' Joe Burrow (ankle) in line to face Browns, coach Zac Taylor says",
-     "url": "https://www.espn.com/nfl/story/_/id/50647418/bengals-joe-burrow-ankle-line-face-browns",
-     "date": "2026-11-30",
+     "headline": "Todd Bowles backs Baker Mayfield as QB1, Zac Robinson as playcaller",
+     "url": "https://www.espn.com/nfl/story/_/id/50655351/buccaneers-bowles-not-mulling-qb-playcaller-changes",
+     "date": "2026-12-01",
      "both": true,
      "score": 17.0,
      "touches": {
       "Colt45Johnson": [
        {
-        "n": "Joe Burrow",
+        "n": "Jalon Daniels",
         "p": "QB",
         "how": "named"
+       },
+       {
+        "n": "Cade Otton",
+        "p": "TE",
+        "how": "ripple"
        }
       ],
       "DMsourbeer": [
        {
-        "n": "Mike Gesicki",
-        "p": "TE",
-        "how": "ripple"
-       },
-       {
-        "n": "Jack Endries",
-        "p": "TE",
+        "n": "Chris Godwin Jr.",
+        "p": "WR",
         "how": "ripple"
        }
       ]
@@ -366,7 +386,7 @@
   {
    "a": "Jbird531",
    "b": "BROCKSTARxD",
-   "a_win": 31.4,
+   "a_win": 33.4,
    "rec": {
     "Jbird531": [
      2,
@@ -394,8 +414,8 @@
     ]
    },
    "proj": {
-    "Jbird531": 97.67,
-    "BROCKSTARxD": 121.46
+    "Jbird531": 101.19,
+    "BROCKSTARxD": 122.23
    },
    "h2h": {
     "Jbird531": 4,
@@ -458,23 +478,51 @@
      }
     },
     {
-     "headline": "Jaguars' Parker Washington, Bhayshul Tuten both out Sunday",
-     "url": "https://www.espn.com/nfl/story/_/id/50612050/jaguars-wr-parker-washington-shoulder-week-week",
-     "date": "2026-11-27",
+     "headline": "Sources: Saints QB Tyler Shough out indefinitely due to separated shoulder",
+     "url": "https://www.espn.com/nfl/story/_/id/50656167/saints-shough-expected-miss-weeks-least",
+     "date": "2026-12-01",
      "both": true,
-     "score": 18.0,
+     "score": 17.0,
      "touches": {
       "Jbird531": [
        {
-        "n": "Josh Cameron",
+        "n": "Barion Brown",
         "p": "WR",
         "how": "ripple"
        }
       ],
       "BROCKSTARxD": [
        {
-        "n": "Chris Rodriguez Jr.",
+        "n": "CJ Donaldson",
         "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Todd Bowles backs Baker Mayfield as QB1, Zac Robinson as playcaller",
+     "url": "https://www.espn.com/nfl/story/_/id/50655351/buccaneers-bowles-not-mulling-qb-playcaller-changes",
+     "date": "2026-12-01",
+     "both": true,
+     "score": 17.0,
+     "touches": {
+      "BROCKSTARxD": [
+       {
+        "n": "Baker Mayfield",
+        "p": "QB",
+        "how": "named"
+       },
+       {
+        "n": "Emeka Egbuka",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ],
+      "Jbird531": [
+       {
+        "n": "Jalen McMillan",
+        "p": "WR",
         "how": "ripple"
        }
       ]
@@ -502,41 +550,13 @@
        }
       ]
      }
-    },
-    {
-     "headline": "Browns QB Deshaun Watson has tibial fracture, ligament damage, team says",
-     "url": "https://www.espn.com/nfl/story/_/id/50646751/browns-qb-deshaun-watson-tibial-fracture-ligament-damage",
-     "date": "2026-11-30",
-     "both": true,
-     "score": 16.0,
-     "touches": {
-      "Jbird531": [
-       {
-        "n": "Deshaun Watson",
-        "p": "QB",
-        "how": "named"
-       },
-       {
-        "n": "Taylen Green",
-        "p": "QB",
-        "how": "ripple"
-       }
-      ],
-      "BROCKSTARxD": [
-       {
-        "n": "KC Concepcion Jr.",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
     }
    ]
   },
   {
    "a": "TuanonStan",
    "b": "HillBillyWorm",
-   "a_win": 38.1,
+   "a_win": 38.0,
    "rec": {
     "TuanonStan": [
      8,
@@ -564,8 +584,8 @@
     ]
    },
    "proj": {
-    "TuanonStan": 129.78,
-    "HillBillyWorm": 144.59
+    "TuanonStan": 128.43,
+    "HillBillyWorm": 143.4
    },
    "h2h": {
     "TuanonStan": 0,
@@ -617,6 +637,29 @@
        {
         "n": "Isaac TeSlaa",
         "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Todd Bowles backs Baker Mayfield as QB1, Zac Robinson as playcaller",
+     "url": "https://www.espn.com/nfl/story/_/id/50655351/buccaneers-bowles-not-mulling-qb-playcaller-changes",
+     "date": "2026-12-01",
+     "both": true,
+     "score": 17.0,
+     "touches": {
+      "TuanonStan": [
+       {
+        "n": "Ted Hurst III",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ],
+      "HillBillyWorm": [
+       {
+        "n": "Kenny Gainwell",
+        "p": "RB",
         "how": "ripple"
        }
       ]
@@ -687,46 +730,13 @@
        }
       ]
      }
-    },
-    {
-     "headline": "Commanders rookie WR Antonio Williams to have surgery on meniscus",
-     "url": "https://www.espn.com/nfl/story/_/id/50646261/sources-commanders-wr-williams-surgery-meniscus",
-     "date": "2026-11-30",
-     "both": true,
-     "score": 17.0,
-     "touches": {
-      "TuanonStan": [
-       {
-        "n": "Luke McCaffrey",
-        "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "Rachaad White",
-        "p": "RB",
-        "how": "ripple"
-       },
-       {
-        "n": "Chig Okonkwo",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ],
-      "HillBillyWorm": [
-       {
-        "n": "Austin Ekeler",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ]
-     }
     }
    ]
   },
   {
    "a": "brettmn13",
    "b": "Wallner",
-   "a_win": 34.3,
+   "a_win": 36.9,
    "rec": {
     "brettmn13": [
      4,
@@ -754,8 +764,8 @@
     ]
    },
    "proj": {
-    "brettmn13": 113.79,
-    "Wallner": 133.58
+    "brettmn13": 113.98,
+    "Wallner": 130.38
    },
    "h2h": {
     "brettmn13": 3,
@@ -874,34 +884,17 @@
      }
     },
     {
-     "headline": "49ers optimistic QB Purdy will return to practice this week",
-     "url": "https://www.espn.com/nfl/story/_/id/50647675/49ers-optimistic-qb-purdy-return-practice-week",
-     "date": "2026-11-30",
-     "both": true,
-     "score": 16.0,
+     "headline": "Caleb Williams' late TD to Rome Odunze gives Bears dramatic win over Lions",
+     "url": "https://www.espn.com/nfl/story/_/id/50605750/jahmyr-gibbs-lions-caleb-williams-bears-thanksgiving-game",
+     "date": "2026-11-27",
+     "both": false,
+     "score": 21.0,
      "touches": {
       "brettmn13": [
        {
-        "n": "Kaelon Black",
+        "n": "D'Andre Swift",
         "p": "RB",
-        "how": "ripple"
-       }
-      ],
-      "Wallner": [
-       {
-        "n": "Jordan Watkins",
-        "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "Mike Evans",
-        "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "Deebo Samuel Sr.",
-        "p": "WR",
-        "how": "ripple"
+        "how": "named"
        }
       ]
      }
@@ -911,7 +904,7 @@
   {
    "a": "Thnu",
    "b": "YoungBuck04",
-   "a_win": 41.8,
+   "a_win": 43.4,
    "rec": {
     "Thnu": [
      4,
@@ -939,8 +932,8 @@
     ]
    },
    "proj": {
-    "Thnu": 108.43,
-    "YoungBuck04": 118.52
+    "Thnu": 108.97,
+    "YoungBuck04": 117.05
    },
    "h2h": {
     "Thnu": 1,
@@ -990,11 +983,6 @@
       ],
       "YoungBuck04": [
        {
-        "n": "Malik Benson",
-        "p": "WR",
-        "how": "ripple"
-       },
-       {
         "n": "Jalen Nailor",
         "p": "WR",
         "how": "ripple"
@@ -1017,7 +1005,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50615818/qb-dj-uiagalelei-start-chargers-justin-herbert-concussion-protocol",
      "date": "2026-11-28",
      "both": true,
-     "score": 20.0,
+     "score": 19.0,
      "touches": {
       "Thnu": [
        {
@@ -1041,27 +1029,22 @@
      }
     },
     {
-     "headline": "Cardinals to start QB Josh Johnson again with Carson Beck (back spasms) out",
-     "url": "https://www.espn.com/nfl/story/_/id/50612845/cardinals-start-qb-johnson-again-beck-back-spasms-out",
-     "date": "2026-11-27",
+     "headline": "Sources: Saints QB Tyler Shough out indefinitely due to separated shoulder",
+     "url": "https://www.espn.com/nfl/story/_/id/50656167/saints-shough-expected-miss-weeks-least",
+     "date": "2026-12-01",
      "both": true,
-     "score": 18.0,
+     "score": 17.0,
      "touches": {
       "Thnu": [
        {
-        "n": "Jeremiyah Love",
-        "p": "RB",
+        "n": "Noah Fant",
+        "p": "TE",
         "how": "ripple"
        }
       ],
       "YoungBuck04": [
        {
-        "n": "Kendrick Bourne",
-        "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "James Conner",
+        "n": "Alvin Kamara",
         "p": "RB",
         "how": "ripple"
        }
@@ -1107,6 +1090,6 @@
  "league_note": "",
  "byline": "",
  "note": "Win chances use each team's scoring this season, pulled toward last season while the sample is small.",
- "nfl_read_at": "2026-12-01T13:15+00:00",
+ "nfl_read_at": "2026-12-02T13:15+00:00",
  "nfl_note": "NFL headlines from ESPN that touch a player on either roster. A 'ripple' player was not in the headline; he plays on that NFL offence, so the story moves his value too."
 }
