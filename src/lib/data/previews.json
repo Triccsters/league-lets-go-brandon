@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T13:15:35+00:00",
+ "generated": "2026-12-05T13:15:23+00:00",
  "season": 2026,
  "week": 13,
  "playoff": false,
@@ -7,7 +7,7 @@
   {
    "a": "butterygoop",
    "b": "triccster",
-   "a_win": 71.1,
+   "a_win": 71.0,
    "rec": {
     "butterygoop": [
      10,
@@ -35,8 +35,8 @@
     ]
    },
    "proj": {
-    "butterygoop": 165.52,
-    "triccster": 138.33
+    "butterygoop": 165.27,
+    "triccster": 138.25
    },
    "h2h": {
     "butterygoop": 3,
@@ -67,7 +67,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50667708/falcons-map-michael-penix-jr-daniel-jones-qb-plan",
      "date": "2026-12-02",
      "both": true,
-     "score": 19.5,
+     "score": 17.5,
      "touches": {
       "triccster": [
        {
@@ -114,33 +114,43 @@
      }
     },
     {
-     "headline": "Panthers place WR Xavier Legette (knee) on IR, activate RB Jonathon Brooks",
-     "url": "https://www.espn.com/nfl/story/_/id/50666108/panthers-place-wr-legette-ir-activate-rb-brooks",
-     "date": "2026-12-02",
+     "headline": "Jaguars' Parker Washington, Bhayshul Tuten out vs. Bears",
+     "url": "https://www.espn.com/nfl/story/_/id/50686678/jaguars-parker-washington-bhayshul-tuten-vs-bears",
+     "date": "2026-12-04",
      "both": false,
-     "score": 20.0,
+     "score": 20.5,
      "touches": {
-      "butterygoop": [
+      "triccster": [
        {
-        "n": "Darren Waller",
-        "p": "TE",
+        "n": "Quinn Ewers",
+        "p": "QB",
+        "how": "ripple"
+       },
+       {
+        "n": "Jakobi Meyers",
+        "p": "WR",
         "how": "ripple"
        }
       ]
      }
     },
     {
-     "headline": "DJ Uiagalelei to start for Chargers with Justin Herbert in concussion protocol",
-     "url": "https://www.espn.com/nfl/story/_/id/50615818/qb-dj-uiagalelei-start-chargers-justin-herbert-concussion-protocol",
-     "date": "2026-11-28",
+     "headline": "Bengals' Taylor 'feels good' about QB Burrow, WR Higgins playing vs. Browns",
+     "url": "https://www.espn.com/nfl/story/_/id/50686423/bengals-taylor-feels-good-burrow-higgins-playing",
+     "date": "2026-12-04",
      "both": false,
-     "score": 19.0,
+     "score": 20.0,
      "touches": {
-      "butterygoop": [
+      "triccster": [
        {
-        "n": "DJ Uiagalelei",
-        "p": "QB",
-        "how": "named"
+        "n": "Erick All Jr.",
+        "p": "TE",
+        "how": "ripple"
+       },
+       {
+        "n": "Ja'Marr Chase",
+        "p": "WR",
+        "how": "ripple"
        }
       ]
      }
@@ -150,7 +160,7 @@
   {
    "a": "DMsourbeer",
    "b": "Colt45Johnson",
-   "a_win": 21.0,
+   "a_win": 20.7,
    "rec": {
     "DMsourbeer": [
      7,
@@ -178,8 +188,8 @@
     ]
    },
    "proj": {
-    "DMsourbeer": 133.41,
-    "Colt45Johnson": 172.95
+    "DMsourbeer": 133.52,
+    "Colt45Johnson": 173.48
    },
    "h2h": {
     "DMsourbeer": 6,
@@ -206,11 +216,39 @@
    ],
    "nfl": [
     {
+     "headline": "Bengals' Taylor 'feels good' about QB Burrow, WR Higgins playing vs. Browns",
+     "url": "https://www.espn.com/nfl/story/_/id/50686423/bengals-taylor-feels-good-burrow-higgins-playing",
+     "date": "2026-12-04",
+     "both": true,
+     "score": 20.0,
+     "touches": {
+      "Colt45Johnson": [
+       {
+        "n": "Joe Burrow",
+        "p": "QB",
+        "how": "named"
+       }
+      ],
+      "DMsourbeer": [
+       {
+        "n": "Mike Gesicki",
+        "p": "TE",
+        "how": "ripple"
+       },
+       {
+        "n": "Jack Endries",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
      "headline": "Panthers place WR Xavier Legette (knee) on IR, activate RB Jonathon Brooks",
      "url": "https://www.espn.com/nfl/story/_/id/50666108/panthers-place-wr-legette-ir-activate-rb-brooks",
      "date": "2026-12-02",
      "both": true,
-     "score": 20.0,
+     "score": 18.0,
      "touches": {
       "Colt45Johnson": [
        {
@@ -238,7 +276,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50667708/falcons-map-michael-penix-jr-daniel-jones-qb-plan",
      "date": "2026-12-02",
      "both": true,
-     "score": 19.5,
+     "score": 17.5,
      "touches": {
       "Colt45Johnson": [
        {
@@ -293,34 +331,13 @@
        }
       ]
      }
-    },
-    {
-     "headline": "DJ Uiagalelei to start for Chargers with Justin Herbert in concussion protocol",
-     "url": "https://www.espn.com/nfl/story/_/id/50615818/qb-dj-uiagalelei-start-chargers-justin-herbert-concussion-protocol",
-     "date": "2026-11-28",
-     "both": false,
-     "score": 19.0,
-     "touches": {
-      "Colt45Johnson": [
-       {
-        "n": "Trey Lance",
-        "p": "QB",
-        "how": "ripple"
-       },
-       {
-        "n": "Keaton Mitchell",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ]
-     }
     }
    ]
   },
   {
    "a": "Jbird531",
    "b": "BROCKSTARxD",
-   "a_win": 33.6,
+   "a_win": 30.3,
    "rec": {
     "Jbird531": [
      2,
@@ -348,8 +365,8 @@
     ]
    },
    "proj": {
-    "Jbird531": 101.3,
-    "BROCKSTARxD": 122.0
+    "Jbird531": 100.07,
+    "BROCKSTARxD": 125.32
    },
    "h2h": {
     "Jbird531": 4,
@@ -374,11 +391,62 @@
    ],
    "nfl": [
     {
+     "headline": "Jaguars' Parker Washington, Bhayshul Tuten out vs. Bears",
+     "url": "https://www.espn.com/nfl/story/_/id/50686678/jaguars-parker-washington-bhayshul-tuten-vs-bears",
+     "date": "2026-12-04",
+     "both": true,
+     "score": 20.5,
+     "touches": {
+      "Jbird531": [
+       {
+        "n": "Josh Cameron",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ],
+      "BROCKSTARxD": [
+       {
+        "n": "Chris Rodriguez Jr.",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Giants rule out Cam Skattebo vs. 49ers; Malik Nabers, Abdul Carter questionable",
+     "url": "https://www.espn.com/nfl/story/_/id/50686885/giants-rule-cam-skattebo-49ers-game-malik-nabers-abdul-carter-questionable",
+     "date": "2026-12-04",
+     "both": true,
+     "score": 20.0,
+     "touches": {
+      "Jbird531": [
+       {
+        "n": "J.J. McCarthy",
+        "p": "QB",
+        "how": "ripple"
+       }
+      ],
+      "BROCKSTARxD": [
+       {
+        "n": "Malachi Fields",
+        "p": "WR",
+        "how": "ripple"
+       },
+       {
+        "n": "Jaxson Dart",
+        "p": "QB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
      "headline": "Vikings waive WR Jauan Jennings, claim WR Cody White",
      "url": "https://www.espn.com/nfl/story/_/id/50647954/vikings-waive-wr-jennings-weeks-trade-talks-49ers",
      "date": "2026-11-30",
      "both": true,
-     "score": 18.0,
+     "score": 17.0,
      "touches": {
       "BROCKSTARxD": [
        {
@@ -396,29 +464,6 @@
        {
         "n": "Jordan Addison",
         "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Jaguars' Parker Washington, Bhayshul Tuten both out Sunday",
-     "url": "https://www.espn.com/nfl/story/_/id/50612050/jaguars-wr-parker-washington-shoulder-week-week",
-     "date": "2026-11-27",
-     "both": true,
-     "score": 17.0,
-     "touches": {
-      "Jbird531": [
-       {
-        "n": "Josh Cameron",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ],
-      "BROCKSTARxD": [
-       {
-        "n": "Chris Rodriguez Jr.",
-        "p": "RB",
         "how": "ripple"
        }
       ]
@@ -461,36 +506,13 @@
        }
       ]
      }
-    },
-    {
-     "headline": "Packers' Josh Jacobs hoping to return vs. Saints, may need to alter how he plays",
-     "url": "https://www.espn.com/nfl/story/_/id/50678577/packers-josh-jacobs-hoping-return-vs-saints",
-     "date": "2026-12-03",
-     "both": true,
-     "score": 16.0,
-     "touches": {
-      "Jbird531": [
-       {
-        "n": "Savion Williams",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ],
-      "BROCKSTARxD": [
-       {
-        "n": "Jonnu Smith",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ]
-     }
     }
    ]
   },
   {
    "a": "TuanonStan",
    "b": "HillBillyWorm",
-   "a_win": 37.8,
+   "a_win": 39.6,
    "rec": {
     "TuanonStan": [
      8,
@@ -518,8 +540,8 @@
     ]
    },
    "proj": {
-    "TuanonStan": 128.14,
-    "HillBillyWorm": 143.3
+    "TuanonStan": 127.7,
+    "HillBillyWorm": 140.57
    },
    "h2h": {
     "TuanonStan": 0,
@@ -544,11 +566,39 @@
    ],
    "nfl": [
     {
+     "headline": "Bengals' Taylor 'feels good' about QB Burrow, WR Higgins playing vs. Browns",
+     "url": "https://www.espn.com/nfl/story/_/id/50686423/bengals-taylor-feels-good-burrow-higgins-playing",
+     "date": "2026-12-04",
+     "both": true,
+     "score": 20.0,
+     "touches": {
+      "HillBillyWorm": [
+       {
+        "n": "Tee Higgins",
+        "p": "WR",
+        "how": "named"
+       },
+       {
+        "n": "Colbie Young",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ],
+      "TuanonStan": [
+       {
+        "n": "Samaje Perine",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
      "headline": "Panthers place WR Xavier Legette (knee) on IR, activate RB Jonathon Brooks",
      "url": "https://www.espn.com/nfl/story/_/id/50666108/panthers-place-wr-legette-ir-activate-rb-brooks",
      "date": "2026-12-02",
      "both": true,
-     "score": 20.0,
+     "score": 18.0,
      "touches": {
       "TuanonStan": [
        {
@@ -581,7 +631,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50667708/falcons-map-michael-penix-jr-daniel-jones-qb-plan",
      "date": "2026-12-02",
      "both": true,
-     "score": 19.5,
+     "score": 17.5,
      "touches": {
       "TuanonStan": [
        {
@@ -610,55 +660,27 @@
      }
     },
     {
-     "headline": "Broncos waive RB J.K. Dobbins a week after suspending him",
-     "url": "https://www.espn.com/nfl/story/_/id/50666481/broncos-rb-jk-dobbins-process-parting-ways",
-     "date": "2026-12-03",
-     "both": true,
-     "score": 18.0,
-     "touches": {
-      "HillBillyWorm": [
-       {
-        "n": "RJ Harvey",
-        "p": "RB",
-        "how": "named"
-       }
-      ],
-      "TuanonStan": [
-       {
-        "n": "Evan Engram",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Patrick Mahomes, Kenneth Walker lead Chiefs to 17-10 win over Rams",
-     "url": "https://www.espn.com/nfl/story/_/id/50679770/2026-nfl-week-13-rams-chiefs-mahomes-stafford",
+     "headline": "Bears rule out TE Colston Loveland; RT Wright questionable after practice injury",
+     "url": "https://www.espn.com/nfl/story/_/id/50686323/bears-te-loveland-rt-wright-cb-gordon-questionable",
      "date": "2026-12-04",
      "both": true,
      "score": 16.0,
      "touches": {
       "TuanonStan": [
        {
-        "n": "Kenneth Walker III",
-        "p": "RB",
-        "how": "named"
-       },
-       {
-        "n": "Matthew Stafford",
-        "p": "QB",
-        "how": "named"
-       },
-       {
-        "n": "Brashard Smith",
-        "p": "RB",
+        "n": "Luther Burden III",
+        "p": "WR",
         "how": "ripple"
        }
       ],
       "HillBillyWorm": [
        {
-        "n": "Jalen Royals",
+        "n": "Caleb Williams",
+        "p": "QB",
+        "how": "ripple"
+       },
+       {
+        "n": "Kalif Raymond",
         "p": "WR",
         "how": "ripple"
        }
@@ -670,7 +692,7 @@
   {
    "a": "brettmn13",
    "b": "Wallner",
-   "a_win": 35.8,
+   "a_win": 34.7,
    "rec": {
     "brettmn13": [
      4,
@@ -698,8 +720,8 @@
     ]
    },
    "proj": {
-    "brettmn13": 113.67,
-    "Wallner": 131.54
+    "brettmn13": 113.69,
+    "Wallner": 132.9
    },
    "h2h": {
     "brettmn13": 3,
@@ -724,11 +746,62 @@
    ],
    "nfl": [
     {
+     "headline": "Bengals' Taylor 'feels good' about QB Burrow, WR Higgins playing vs. Browns",
+     "url": "https://www.espn.com/nfl/story/_/id/50686423/bengals-taylor-feels-good-burrow-higgins-playing",
+     "date": "2026-12-04",
+     "both": true,
+     "score": 20.0,
+     "touches": {
+      "brettmn13": [
+       {
+        "n": "Joe Flacco",
+        "p": "QB",
+        "how": "ripple"
+       }
+      ],
+      "Wallner": [
+       {
+        "n": "Chase Brown",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Giants rule out Cam Skattebo vs. 49ers; Malik Nabers, Abdul Carter questionable",
+     "url": "https://www.espn.com/nfl/story/_/id/50686885/giants-rule-cam-skattebo-49ers-game-malik-nabers-abdul-carter-questionable",
+     "date": "2026-12-04",
+     "both": true,
+     "score": 20.0,
+     "touches": {
+      "brettmn13": [
+       {
+        "n": "Theo Johnson",
+        "p": "TE",
+        "how": "ripple"
+       },
+       {
+        "n": "Jameis Winston",
+        "p": "QB",
+        "how": "ripple"
+       }
+      ],
+      "Wallner": [
+       {
+        "n": "Isaiah Likely",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
      "headline": "Broncos waive RB J.K. Dobbins a week after suspending him",
      "url": "https://www.espn.com/nfl/story/_/id/50666481/broncos-rb-jk-dobbins-process-parting-ways",
      "date": "2026-12-03",
      "both": true,
-     "score": 18.0,
+     "score": 16.0,
      "touches": {
       "brettmn13": [
        {
@@ -757,64 +830,17 @@
      }
     },
     {
-     "headline": "Panthers place WR Xavier Legette (knee) on IR, activate RB Jonathon Brooks",
-     "url": "https://www.espn.com/nfl/story/_/id/50666108/panthers-place-wr-legette-ir-activate-rb-brooks",
-     "date": "2026-12-02",
+     "headline": "Jaguars' Parker Washington, Bhayshul Tuten out vs. Bears",
+     "url": "https://www.espn.com/nfl/story/_/id/50686678/jaguars-parker-washington-bhayshul-tuten-vs-bears",
+     "date": "2026-12-04",
      "both": false,
-     "score": 20.0,
+     "score": 20.5,
      "touches": {
-      "brettmn13": [
+      "Wallner": [
        {
-        "n": "Xavier Legette",
+        "n": "Parker Washington",
         "p": "WR",
         "how": "named"
-       },
-       {
-        "n": "Bryce Young",
-        "p": "QB",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "DJ Uiagalelei to start for Chargers with Justin Herbert in concussion protocol",
-     "url": "https://www.espn.com/nfl/story/_/id/50615818/qb-dj-uiagalelei-start-chargers-justin-herbert-concussion-protocol",
-     "date": "2026-11-28",
-     "both": false,
-     "score": 19.0,
-     "touches": {
-      "brettmn13": [
-       {
-        "n": "David Njoku",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Vikings waive WR Jauan Jennings, claim WR Cody White",
-     "url": "https://www.espn.com/nfl/story/_/id/50647954/vikings-waive-wr-jennings-weeks-trade-talks-49ers",
-     "date": "2026-11-30",
-     "both": false,
-     "score": 18.0,
-     "touches": {
-      "brettmn13": [
-       {
-        "n": "Myles Price",
-        "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "Carson Wentz",
-        "p": "QB",
-        "how": "ripple"
-       },
-       {
-        "n": "Jordan Mason",
-        "p": "RB",
-        "how": "ripple"
        }
       ]
      }
@@ -824,7 +850,7 @@
   {
    "a": "Thnu",
    "b": "YoungBuck04",
-   "a_win": 43.5,
+   "a_win": 44.4,
    "rec": {
     "Thnu": [
      4,
@@ -852,8 +878,8 @@
     ]
    },
    "proj": {
-    "Thnu": 108.94,
-    "YoungBuck04": 116.99
+    "Thnu": 109.22,
+    "YoungBuck04": 116.09
    },
    "h2h": {
     "Thnu": 1,
@@ -878,39 +904,11 @@
    ],
    "nfl": [
     {
-     "headline": "DJ Uiagalelei to start for Chargers with Justin Herbert in concussion protocol",
-     "url": "https://www.espn.com/nfl/story/_/id/50615818/qb-dj-uiagalelei-start-chargers-justin-herbert-concussion-protocol",
-     "date": "2026-11-28",
-     "both": true,
-     "score": 19.0,
-     "touches": {
-      "Thnu": [
-       {
-        "n": "Tommy DeVito",
-        "p": "QB",
-        "how": "named"
-       }
-      ],
-      "YoungBuck04": [
-       {
-        "n": "Ladd McConkey",
-        "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "Oronde Gadsden",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
      "headline": "Vikings waive WR Jauan Jennings, claim WR Cody White",
      "url": "https://www.espn.com/nfl/story/_/id/50647954/vikings-waive-wr-jennings-weeks-trade-talks-49ers",
      "date": "2026-11-30",
      "both": true,
-     "score": 18.0,
+     "score": 17.0,
      "touches": {
       "Thnu": [
        {
@@ -939,11 +937,11 @@
      }
     },
     {
-     "headline": "Cardinals to start QB Josh Johnson again with Carson Beck (back spasms) out",
-     "url": "https://www.espn.com/nfl/story/_/id/50612845/cardinals-start-qb-johnson-again-beck-back-spasms-out",
-     "date": "2026-11-27",
+     "headline": "Cardinals QB Kedon Slovis to make 1st career start with Carson Beck ruled out",
+     "url": "https://www.espn.com/nfl/story/_/id/50685826/cardinals-slovis-make-1st-career-start-beck-ruled-out",
+     "date": "2026-12-04",
      "both": true,
-     "score": 17.0,
+     "score": 16.0,
      "touches": {
       "Thnu": [
        {
@@ -988,6 +986,49 @@
        }
       ]
      }
+    },
+    {
+     "headline": "Titans shut down Chimere Dike, say WR to have shoulder surgery",
+     "url": "https://www.espn.com/nfl/story/_/id/50685450/titans-wr-chimere-dike-season-shoulder-injury",
+     "date": "2026-12-04",
+     "both": true,
+     "score": 16.0,
+     "touches": {
+      "Thnu": [
+       {
+        "n": "Cam Ward",
+        "p": "QB",
+        "how": "ripple"
+       },
+       {
+        "n": "Nicholas Singleton",
+        "p": "RB",
+        "how": "ripple"
+       },
+       {
+        "n": "Jaren Kanak",
+        "p": "TE",
+        "how": "ripple"
+       },
+       {
+        "n": "Tony Pollard",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ],
+      "YoungBuck04": [
+       {
+        "n": "Carnell Tate",
+        "p": "WR",
+        "how": "ripple"
+       },
+       {
+        "n": "Daniel Bellinger",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ]
+     }
     }
    ]
   }
@@ -995,6 +1036,6 @@
  "league_note": "",
  "byline": "",
  "note": "Win chances use each team's scoring this season, pulled toward last season while the sample is small.",
- "nfl_read_at": "2026-12-04T13:15+00:00",
+ "nfl_read_at": "2026-12-05T13:15+00:00",
  "nfl_note": "NFL headlines from ESPN that touch a player on either roster. A 'ripple' player was not in the headline; he plays on that NFL offence, so the story moves his value too."
 }
