@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T13:15:29+00:00",
+ "generated": "2026-12-07T13:15:29+00:00",
  "season": 2026,
  "week": 13,
  "playoff": false,
@@ -7,7 +7,7 @@
   {
    "a": "butterygoop",
    "b": "triccster",
-   "a_win": 70.8,
+   "a_win": 70.9,
    "rec": {
     "butterygoop": [
      10,
@@ -35,8 +35,8 @@
     ]
    },
    "proj": {
-    "butterygoop": 165.41,
-    "triccster": 138.59
+    "butterygoop": 165.86,
+    "triccster": 138.87
    },
    "h2h": {
     "butterygoop": 3,
@@ -67,7 +67,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50667708/falcons-map-michael-penix-jr-daniel-jones-qb-plan",
      "date": "2026-12-02",
      "both": true,
-     "score": 17.5,
+     "score": 16.5,
      "touches": {
       "triccster": [
        {
@@ -86,8 +86,8 @@
      }
     },
     {
-     "headline": "Falcons QB Michael Penix Jr. expected to start vs. Lions, sources say",
-     "url": "https://www.espn.com/nfl/story/_/id/50701416/sources-falcons-qb-michael-penix-jr-set-start-vs-lions",
+     "headline": "MRI up next for Michael Penix Jr. after exiting Falcons' loss with shoulder injury",
+     "url": "https://www.espn.com/nfl/story/_/id/50704717/falcons-quarterback-michael-penix-suffers-shoulder-injury",
      "date": "2026-12-06",
      "both": true,
      "score": 16.0,
@@ -132,38 +132,28 @@
      }
     },
     {
-     "headline": "Sources: QB Shough fined $50K for taking knee, not leaving field after injury",
-     "url": "https://www.espn.com/nfl/story/_/id/50693489/sources-saints-shough-fined-50k-attempt-delay-game",
+     "headline": "Lions All-Pro OT Sewell suffers MCL sprain, but RB Gibbs (ankle) might be OK",
+     "url": "https://www.espn.com/nfl/story/_/id/50704855/lions-all-pro-ot-penei-sewell-carted-knee-injury",
      "date": "2026-12-06",
      "both": true,
      "score": 16.0,
      "touches": {
-      "triccster": [
+      "butterygoop": [
        {
-        "n": "Tyler Shough",
-        "p": "QB",
-        "how": "named"
+        "n": "Sione Vaki",
+        "p": "RB",
+        "how": "ripple"
        },
        {
-        "n": "Audric Estime",
-        "p": "RB",
+        "n": "Sam LaPorta",
+        "p": "TE",
         "how": "ripple"
        }
       ],
-      "butterygoop": [
+      "triccster": [
        {
-        "n": "Oscar Delp",
-        "p": "TE",
-        "how": "ripple"
-       },
-       {
-        "n": "Devaughn Vele",
-        "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "Chris Olave",
-        "p": "WR",
+        "n": "Jared Goff",
+        "p": "QB",
         "how": "ripple"
        }
       ]
@@ -174,7 +164,7 @@
   {
    "a": "DMsourbeer",
    "b": "Colt45Johnson",
-   "a_win": 20.7,
+   "a_win": 20.9,
    "rec": {
     "DMsourbeer": [
      7,
@@ -202,8 +192,8 @@
     ]
    },
    "proj": {
-    "DMsourbeer": 133.37,
-    "Colt45Johnson": 173.44
+    "DMsourbeer": 133.66,
+    "Colt45Johnson": 173.39
    },
    "h2h": {
     "DMsourbeer": 6,
@@ -234,7 +224,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50686423/bengals-taylor-feels-good-burrow-higgins-playing",
      "date": "2026-12-04",
      "both": true,
-     "score": 20.0,
+     "score": 18.0,
      "touches": {
       "Colt45Johnson": [
        {
@@ -262,7 +252,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50666108/panthers-place-wr-legette-ir-activate-rb-brooks",
      "date": "2026-12-02",
      "both": true,
-     "score": 18.0,
+     "score": 17.0,
      "touches": {
       "Colt45Johnson": [
        {
@@ -290,7 +280,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50667708/falcons-map-michael-penix-jr-daniel-jones-qb-plan",
      "date": "2026-12-02",
      "both": true,
-     "score": 17.5,
+     "score": 16.5,
      "touches": {
       "Colt45Johnson": [
        {
@@ -314,28 +304,28 @@
      }
     },
     {
-     "headline": "Falcons QB Michael Penix Jr. expected to start vs. Lions, sources say",
-     "url": "https://www.espn.com/nfl/story/_/id/50701416/sources-falcons-qb-michael-penix-jr-set-start-vs-lions",
-     "date": "2026-12-06",
+     "headline": "Steelers RB Rico Dowdle exits with concussion vs. Texans",
+     "url": "https://www.espn.com/nfl/story/_/id/50710493/steelers-rb-rico-dowdle-ruled-concussion-vs-texans",
+     "date": "2026-12-07",
      "both": true,
      "score": 16.0,
      "touches": {
-      "DMsourbeer": [
-       {
-        "n": "Zachariah Branch",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ],
       "Colt45Johnson": [
        {
-        "n": "Jam Miller",
+        "n": "Rico Dowdle",
         "p": "RB",
+        "how": "named"
+       }
+      ],
+      "DMsourbeer": [
+       {
+        "n": "Michael Pittman Jr.",
+        "p": "WR",
         "how": "ripple"
        },
        {
-        "n": "Daniel Jones",
-        "p": "QB",
+        "n": "Darnell Washington",
+        "p": "TE",
         "how": "ripple"
        }
       ]
@@ -346,7 +336,7 @@
   {
    "a": "Jbird531",
    "b": "BROCKSTARxD",
-   "a_win": 29.9,
+   "a_win": 29.7,
    "rec": {
     "Jbird531": [
      2,
@@ -374,8 +364,8 @@
     ]
    },
    "proj": {
-    "Jbird531": 99.9,
-    "BROCKSTARxD": 125.66
+    "Jbird531": 99.63,
+    "BROCKSTARxD": 125.7
    },
    "h2h": {
     "Jbird531": 4,
@@ -405,7 +395,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50686678/jaguars-parker-washington-bhayshul-tuten-vs-bears",
      "date": "2026-12-04",
      "both": true,
-     "score": 20.5,
+     "score": 18.5,
      "touches": {
       "Jbird531": [
        {
@@ -428,7 +418,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50686885/giants-rule-cam-skattebo-49ers-game-malik-nabers-abdul-carter-questionable",
      "date": "2026-12-04",
      "both": true,
-     "score": 20.0,
+     "score": 18.0,
      "touches": {
       "Jbird531": [
        {
@@ -480,23 +470,23 @@
      }
     },
     {
-     "headline": "Sources: QB Shough fined $50K for taking knee, not leaving field after injury",
-     "url": "https://www.espn.com/nfl/story/_/id/50693489/sources-saints-shough-fined-50k-attempt-delay-game",
-     "date": "2026-12-06",
+     "headline": "Packers' Watson, Golden hit 1,000 yards on Love's big passes",
+     "url": "https://www.espn.com/nfl/story/_/id/50709059/packers-love-watson-golden-explosives-1000-yards",
+     "date": "2026-12-07",
      "both": true,
      "score": 16.0,
      "touches": {
       "Jbird531": [
        {
-        "n": "Barion Brown",
+        "n": "Savion Williams",
         "p": "WR",
         "how": "ripple"
        }
       ],
       "BROCKSTARxD": [
        {
-        "n": "CJ Donaldson",
-        "p": "RB",
+        "n": "Jonnu Smith",
+        "p": "TE",
         "how": "ripple"
        }
       ]
@@ -507,7 +497,7 @@
   {
    "a": "TuanonStan",
    "b": "HillBillyWorm",
-   "a_win": 39.3,
+   "a_win": 41.5,
    "rec": {
     "TuanonStan": [
      8,
@@ -535,8 +525,8 @@
     ]
    },
    "proj": {
-    "TuanonStan": 127.5,
-    "HillBillyWorm": 140.74
+    "TuanonStan": 127.71,
+    "HillBillyWorm": 138.21
    },
    "h2h": {
     "TuanonStan": 0,
@@ -565,7 +555,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50686423/bengals-taylor-feels-good-burrow-higgins-playing",
      "date": "2026-12-04",
      "both": true,
-     "score": 20.0,
+     "score": 18.0,
      "touches": {
       "HillBillyWorm": [
        {
@@ -589,11 +579,34 @@
      }
     },
     {
+     "headline": "Titans' Saleh enthused by QB Ward's play, connection with WR Tate",
+     "url": "https://www.espn.com/nfl/story/_/id/50708457/saleh-enthused-qb-ward-play-connection-wr-tate",
+     "date": "2026-12-06",
+     "both": true,
+     "score": 17.0,
+     "touches": {
+      "TuanonStan": [
+       {
+        "n": "Calvin Ridley",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ],
+      "HillBillyWorm": [
+       {
+        "n": "Wan'Dale Robinson",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
      "headline": "Panthers place WR Xavier Legette (knee) on IR, activate RB Jonathon Brooks",
      "url": "https://www.espn.com/nfl/story/_/id/50666108/panthers-place-wr-legette-ir-activate-rb-brooks",
      "date": "2026-12-02",
      "both": true,
-     "score": 18.0,
+     "score": 17.0,
      "touches": {
       "TuanonStan": [
        {
@@ -626,40 +639,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50667708/falcons-map-michael-penix-jr-daniel-jones-qb-plan",
      "date": "2026-12-02",
      "both": true,
-     "score": 17.5,
-     "touches": {
-      "TuanonStan": [
-       {
-        "n": "Kyle Pitts Sr.",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ],
-      "HillBillyWorm": [
-       {
-        "n": "Bijan Robinson",
-        "p": "RB",
-        "how": "ripple"
-       },
-       {
-        "n": "Brian Robinson Jr.",
-        "p": "RB",
-        "how": "ripple"
-       },
-       {
-        "n": "Jahan Dotson",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Falcons QB Michael Penix Jr. expected to start vs. Lions, sources say",
-     "url": "https://www.espn.com/nfl/story/_/id/50701416/sources-falcons-qb-michael-penix-jr-set-start-vs-lions",
-     "date": "2026-12-06",
-     "both": true,
-     "score": 16.0,
+     "score": 16.5,
      "touches": {
       "TuanonStan": [
        {
@@ -692,7 +672,7 @@
   {
    "a": "brettmn13",
    "b": "Wallner",
-   "a_win": 34.5,
+   "a_win": 34.1,
    "rec": {
     "brettmn13": [
      4,
@@ -720,8 +700,8 @@
     ]
    },
    "proj": {
-    "brettmn13": 113.61,
-    "Wallner": 133.08
+    "brettmn13": 114.01,
+    "Wallner": 134.02
    },
    "h2h": {
     "brettmn13": 3,
@@ -750,7 +730,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50686423/bengals-taylor-feels-good-burrow-higgins-playing",
      "date": "2026-12-04",
      "both": true,
-     "score": 20.0,
+     "score": 18.0,
      "touches": {
       "brettmn13": [
        {
@@ -773,7 +753,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50686885/giants-rule-cam-skattebo-49ers-game-malik-nabers-abdul-carter-questionable",
      "date": "2026-12-04",
      "both": true,
-     "score": 20.0,
+     "score": 18.0,
      "touches": {
       "brettmn13": [
        {
@@ -797,11 +777,34 @@
      }
     },
     {
+     "headline": "Bengals WR Tee Higgins a last-minute scratch vs. Browns, 2nd straight game out",
+     "url": "https://www.espn.com/nfl/story/_/id/50703237/bengals-wr-tee-higgins-last-minute-scratch-browns",
+     "date": "2026-12-06",
+     "both": true,
+     "score": 16.0,
+     "touches": {
+      "brettmn13": [
+       {
+        "n": "Joe Flacco",
+        "p": "QB",
+        "how": "ripple"
+       }
+      ],
+      "Wallner": [
+       {
+        "n": "Chase Brown",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
      "headline": "Jaguars' Parker Washington, Bhayshul Tuten out vs. Bears",
      "url": "https://www.espn.com/nfl/story/_/id/50686678/jaguars-parker-washington-bhayshul-tuten-vs-bears",
      "date": "2026-12-04",
      "both": false,
-     "score": 20.5,
+     "score": 18.5,
      "touches": {
       "Wallner": [
        {
@@ -811,34 +814,13 @@
        }
       ]
      }
-    },
-    {
-     "headline": "Panthers place WR Xavier Legette (knee) on IR, activate RB Jonathon Brooks",
-     "url": "https://www.espn.com/nfl/story/_/id/50666108/panthers-place-wr-legette-ir-activate-rb-brooks",
-     "date": "2026-12-02",
-     "both": false,
-     "score": 18.0,
-     "touches": {
-      "brettmn13": [
-       {
-        "n": "Xavier Legette",
-        "p": "WR",
-        "how": "named"
-       },
-       {
-        "n": "Bryce Young",
-        "p": "QB",
-        "how": "ripple"
-       }
-      ]
-     }
     }
    ]
   },
   {
    "a": "Thnu",
    "b": "YoungBuck04",
-   "a_win": 44.6,
+   "a_win": 44.5,
    "rec": {
     "Thnu": [
      4,
@@ -866,8 +848,8 @@
     ]
    },
    "proj": {
-    "Thnu": 109.04,
-    "YoungBuck04": 115.74
+    "Thnu": 109.14,
+    "YoungBuck04": 115.89
    },
    "h2h": {
     "Thnu": 1,
@@ -891,6 +873,49 @@
     "Revenge game: {YoungBuck04} lost in week 2"
    ],
    "nfl": [
+    {
+     "headline": "Titans' Saleh enthused by QB Ward's play, connection with WR Tate",
+     "url": "https://www.espn.com/nfl/story/_/id/50708457/saleh-enthused-qb-ward-play-connection-wr-tate",
+     "date": "2026-12-06",
+     "both": true,
+     "score": 17.0,
+     "touches": {
+      "YoungBuck04": [
+       {
+        "n": "Carnell Tate",
+        "p": "WR",
+        "how": "named"
+       },
+       {
+        "n": "Daniel Bellinger",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ],
+      "Thnu": [
+       {
+        "n": "Cam Ward",
+        "p": "QB",
+        "how": "named"
+       },
+       {
+        "n": "Nicholas Singleton",
+        "p": "RB",
+        "how": "ripple"
+       },
+       {
+        "n": "Jaren Kanak",
+        "p": "TE",
+        "how": "ripple"
+       },
+       {
+        "n": "Tony Pollard",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
     {
      "headline": "Vikings waive WR Jauan Jennings, claim WR Cody White",
      "url": "https://www.espn.com/nfl/story/_/id/50647954/vikings-waive-wr-jennings-weeks-trade-talks-49ers",
@@ -925,22 +950,37 @@
      }
     },
     {
-     "headline": "Sources: QB Shough fined $50K for taking knee, not leaving field after injury",
-     "url": "https://www.espn.com/nfl/story/_/id/50693489/sources-saints-shough-fined-50k-attempt-delay-game",
-     "date": "2026-12-06",
+     "headline": "Packers' Watson, Golden hit 1,000 yards on Love's big passes",
+     "url": "https://www.espn.com/nfl/story/_/id/50709059/packers-love-watson-golden-explosives-1000-yards",
+     "date": "2026-12-07",
      "both": true,
      "score": 16.0,
      "touches": {
       "Thnu": [
        {
-        "n": "Noah Fant",
+        "n": "Christian Watson",
+        "p": "WR",
+        "how": "named"
+       },
+       {
+        "n": "Jayden Reed",
+        "p": "WR",
+        "how": "ripple"
+       },
+       {
+        "n": "Skyy Moore",
+        "p": "WR",
+        "how": "ripple"
+       },
+       {
+        "n": "Tucker Kraft",
         "p": "TE",
         "how": "ripple"
        }
       ],
       "YoungBuck04": [
        {
-        "n": "Alvin Kamara",
+        "n": "Chris Brooks",
         "p": "RB",
         "how": "ripple"
        }
@@ -948,56 +988,16 @@
      }
     },
     {
-     "headline": "Patriots activate WR Romeo Doubs (scapula) from IR",
-     "url": "https://www.espn.com/nfl/story/_/id/50693720/patriots-activate-wr-romeo-doubs-scapula-source-says",
-     "date": "2026-12-05",
-     "both": true,
-     "score": 16.0,
-     "touches": {
-      "Thnu": [
-       {
-        "n": "Tommy DeVito",
-        "p": "QB",
-        "how": "ripple"
-       },
-       {
-        "n": "Efton Chism III",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ],
-      "YoungBuck04": [
-       {
-        "n": "Eli Raridon",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Cardinals QB Kedon Slovis to make 1st career start with Carson Beck ruled out",
-     "url": "https://www.espn.com/nfl/story/_/id/50685826/cardinals-slovis-make-1st-career-start-beck-ruled-out",
+     "headline": "Bengals' Taylor 'feels good' about QB Burrow, WR Higgins playing vs. Browns",
+     "url": "https://www.espn.com/nfl/story/_/id/50686423/bengals-taylor-feels-good-burrow-higgins-playing",
      "date": "2026-12-04",
-     "both": true,
-     "score": 16.0,
+     "both": false,
+     "score": 18.0,
      "touches": {
-      "Thnu": [
-       {
-        "n": "Jeremiyah Love",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ],
       "YoungBuck04": [
        {
-        "n": "Kendrick Bourne",
+        "n": "Dohnte Meyers",
         "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "James Conner",
-        "p": "RB",
         "how": "ripple"
        }
       ]
@@ -1009,6 +1009,6 @@
  "league_note": "",
  "byline": "",
  "note": "Win chances use each team's scoring this season, pulled toward last season while the sample is small.",
- "nfl_read_at": "2026-12-06T13:15+00:00",
+ "nfl_read_at": "2026-12-07T13:15+00:00",
  "nfl_note": "NFL headlines from ESPN that touch a player on either roster. A 'ripple' player was not in the headline; he plays on that NFL offence, so the story moves his value too."
 }
