@@ -1,302 +1,90 @@
 {
- "generated": "2026-12-07T13:15:29+00:00",
+ "generated": "2026-12-08T13:15:32+00:00",
  "season": 2026,
- "week": 13,
+ "week": 14,
  "playoff": false,
  "games": [
   {
-   "a": "butterygoop",
-   "b": "triccster",
-   "a_win": 70.9,
-   "rec": {
-    "butterygoop": [
-     10,
-     2
-    ],
-    "triccster": [
-     7,
-     5
-    ]
-   },
-   "avg": {
-    "butterygoop": 172.59,
-    "triccster": 133.17
-   },
-   "last3": {
-    "butterygoop": [
-     143.48,
-     172.32,
-     163.38
-    ],
-    "triccster": [
-     167.6,
-     134.34,
-     129.54
-    ]
-   },
-   "proj": {
-    "butterygoop": 165.86,
-    "triccster": 138.87
-   },
-   "h2h": {
-    "butterygoop": 3,
-    "triccster": 0,
-    "games": 3
-   },
-   "streak": [
-    "butterygoop",
-    3
-   ],
-   "last": {
-    "season": 2026,
-    "week": 2,
-    "label": null,
-    "score": {
-     "butterygoop": 191.64,
-     "triccster": 110.46
-    }
-   },
-   "flags": [
-    "{butterygoop} has won 3 straight in this series",
-    "Revenge game: {triccster} lost in week 2",
-    "Upset watch: {triccster} is the underdog"
-   ],
-   "nfl": [
-    {
-     "headline": "Falcons' Kevin Stefanski maps out QB plan for Michael Penix Jr., Daniel Jones",
-     "url": "https://www.espn.com/nfl/story/_/id/50667708/falcons-map-michael-penix-jr-daniel-jones-qb-plan",
-     "date": "2026-12-02",
-     "both": true,
-     "score": 16.5,
-     "touches": {
-      "triccster": [
-       {
-        "n": "Michael Penix Jr.",
-        "p": "QB",
-        "how": "named"
-       }
-      ],
-      "butterygoop": [
-       {
-        "n": "Drake London",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "MRI up next for Michael Penix Jr. after exiting Falcons' loss with shoulder injury",
-     "url": "https://www.espn.com/nfl/story/_/id/50704717/falcons-quarterback-michael-penix-suffers-shoulder-injury",
-     "date": "2026-12-06",
-     "both": true,
-     "score": 16.0,
-     "touches": {
-      "triccster": [
-       {
-        "n": "Michael Penix Jr.",
-        "p": "QB",
-        "how": "named"
-       }
-      ],
-      "butterygoop": [
-       {
-        "n": "Drake London",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Sources: Seahawks tried to sign Daniel Jones, but QB chose to stay with Falcons",
-     "url": "https://www.espn.com/nfl/story/_/id/50697224/sources-seahawks-tried-sign-daniel-jones-falcons",
-     "date": "2026-12-06",
-     "both": true,
-     "score": 16.0,
-     "touches": {
-      "butterygoop": [
-       {
-        "n": "Drake London",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ],
-      "triccster": [
-       {
-        "n": "Michael Penix Jr.",
-        "p": "QB",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Lions All-Pro OT Sewell suffers MCL sprain, but RB Gibbs (ankle) might be OK",
-     "url": "https://www.espn.com/nfl/story/_/id/50704855/lions-all-pro-ot-penei-sewell-carted-knee-injury",
-     "date": "2026-12-06",
-     "both": true,
-     "score": 16.0,
-     "touches": {
-      "butterygoop": [
-       {
-        "n": "Sione Vaki",
-        "p": "RB",
-        "how": "ripple"
-       },
-       {
-        "n": "Sam LaPorta",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ],
-      "triccster": [
-       {
-        "n": "Jared Goff",
-        "p": "QB",
-        "how": "ripple"
-       }
-      ]
-     }
-    }
-   ]
-  },
-  {
-   "a": "DMsourbeer",
+   "a": "Jbird531",
    "b": "Colt45Johnson",
-   "a_win": 20.9,
+   "a_win": 8.6,
    "rec": {
-    "DMsourbeer": [
-     7,
-     5
+    "Jbird531": [
+     2,
+     11
     ],
     "Colt45Johnson": [
-     11,
+     12,
      1
     ]
    },
    "avg": {
-    "DMsourbeer": 128.42,
-    "Colt45Johnson": 183.35
+    "Jbird531": 102.3,
+    "Colt45Johnson": 178.21
    },
    "last3": {
-    "DMsourbeer": [
-     137.42,
-     144.6,
-     143.78
+    "Jbird531": [
+     102.1,
+     115.08,
+     70.02
     ],
     "Colt45Johnson": [
-     225.68,
      211.1,
-     244.38
+     244.38,
+     116.56
     ]
    },
    "proj": {
-    "DMsourbeer": 133.66,
-    "Colt45Johnson": 173.39
+    "Jbird531": 105.72,
+    "Colt45Johnson": 172.42
    },
    "h2h": {
-    "DMsourbeer": 6,
-    "Colt45Johnson": 2,
-    "games": 8
+    "Jbird531": 0,
+    "Colt45Johnson": 6,
+    "games": 6
    },
    "streak": [
-    "DMsourbeer",
-    1
+    "Colt45Johnson",
+    6
    ],
    "last": {
     "season": 2026,
-    "week": 2,
+    "week": 3,
     "label": null,
     "score": {
-     "DMsourbeer": 179.28,
-     "Colt45Johnson": 173.44
+     "Jbird531": 101.52,
+     "Colt45Johnson": 187.08
     }
    },
    "flags": [
-    "Revenge game: {Colt45Johnson} lost in week 2",
-    "{DMsourbeer} owns this series 6-2",
-    "Upset watch: {DMsourbeer} is the underdog"
+    "{Colt45Johnson} has won 6 straight in this series",
+    "Revenge game: {Jbird531} lost in week 3",
+    "{Colt45Johnson} owns this series 6-0",
+    "Upset watch: {Jbird531} is the underdog"
    ],
    "nfl": [
     {
-     "headline": "Bengals' Taylor 'feels good' about QB Burrow, WR Higgins playing vs. Browns",
-     "url": "https://www.espn.com/nfl/story/_/id/50686423/bengals-taylor-feels-good-burrow-higgins-playing",
-     "date": "2026-12-04",
+     "headline": "Bears coach Ben Johnson unconcerned about Caleb Williams' finger injury",
+     "url": "https://www.espn.com/nfl/story/_/id/50717005/bears-johnson-unconcerned-caleb-williams-finger-injury",
+     "date": "2026-12-07",
      "both": true,
-     "score": 18.0,
+     "score": 16.0,
      "touches": {
-      "Colt45Johnson": [
+      "Jbird531": [
        {
-        "n": "Joe Burrow",
-        "p": "QB",
-        "how": "named"
-       }
-      ],
-      "DMsourbeer": [
-       {
-        "n": "Mike Gesicki",
-        "p": "TE",
+        "n": "Kyle Monangai",
+        "p": "RB",
         "how": "ripple"
        },
        {
-        "n": "Jack Endries",
+        "n": "Colston Loveland",
         "p": "TE",
         "how": "ripple"
        }
-      ]
-     }
-    },
-    {
-     "headline": "Panthers place WR Xavier Legette (knee) on IR, activate RB Jonathon Brooks",
-     "url": "https://www.espn.com/nfl/story/_/id/50666108/panthers-place-wr-legette-ir-activate-rb-brooks",
-     "date": "2026-12-02",
-     "both": true,
-     "score": 17.0,
-     "touches": {
+      ],
       "Colt45Johnson": [
        {
-        "n": "Jonathon Brooks",
-        "p": "RB",
-        "how": "named"
-       },
-       {
-        "n": "Chuba Hubbard",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ],
-      "DMsourbeer": [
-       {
-        "n": "Ja'Tavion Sanders",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Falcons' Kevin Stefanski maps out QB plan for Michael Penix Jr., Daniel Jones",
-     "url": "https://www.espn.com/nfl/story/_/id/50667708/falcons-map-michael-penix-jr-daniel-jones-qb-plan",
-     "date": "2026-12-02",
-     "both": true,
-     "score": 16.5,
-     "touches": {
-      "Colt45Johnson": [
-       {
-        "n": "Daniel Jones",
-        "p": "QB",
-        "how": "named"
-       },
-       {
-        "n": "Jam Miller",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ],
-      "DMsourbeer": [
-       {
-        "n": "Zachariah Branch",
+        "n": "Rome Odunze",
         "p": "WR",
         "how": "ripple"
        }
@@ -317,15 +105,47 @@
         "how": "named"
        }
       ],
-      "DMsourbeer": [
+      "Jbird531": [
        {
-        "n": "Michael Pittman Jr.",
+        "n": "Germie Bernard",
         "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Bengals' Taylor 'feels good' about QB Burrow, WR Higgins playing vs. Browns",
+     "url": "https://www.espn.com/nfl/story/_/id/50686423/bengals-taylor-feels-good-burrow-higgins-playing",
+     "date": "2026-12-04",
+     "both": false,
+     "score": 18.0,
+     "touches": {
+      "Colt45Johnson": [
+       {
+        "n": "Joe Burrow",
+        "p": "QB",
+        "how": "named"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Titans' Saleh enthused by QB Ward's play, connection with WR Tate",
+     "url": "https://www.espn.com/nfl/story/_/id/50708457/saleh-enthused-qb-ward-play-connection-wr-tate",
+     "date": "2026-12-06",
+     "both": false,
+     "score": 17.0,
+     "touches": {
+      "Jbird531": [
+       {
+        "n": "Tyjae Spears",
+        "p": "RB",
         "how": "ripple"
        },
        {
-        "n": "Darnell Washington",
-        "p": "TE",
+        "n": "Chimere Dike",
+        "p": "WR",
         "how": "ripple"
        }
       ]
@@ -334,159 +154,176 @@
    ]
   },
   {
-   "a": "Jbird531",
-   "b": "BROCKSTARxD",
-   "a_win": 29.7,
+   "a": "brettmn13",
+   "b": "butterygoop",
+   "a_win": 19.6,
    "rec": {
-    "Jbird531": [
-     2,
-     10
-    ],
-    "BROCKSTARxD": [
+    "brettmn13": [
      4,
-     8
+     9
+    ],
+    "butterygoop": [
+     10,
+     3
     ]
    },
    "avg": {
-    "Jbird531": 104.98,
-    "BROCKSTARxD": 123.01
+    "brettmn13": 111.57,
+    "butterygoop": 169.69
    },
    "last3": {
-    "Jbird531": [
-     64.44,
-     102.1,
-     115.08
+    "brettmn13": [
+     89.92,
+     128.36,
+     92.1
     ],
-    "BROCKSTARxD": [
-     161.42,
-     125.98,
-     131.04
+    "butterygoop": [
+     172.32,
+     163.38,
+     134.9
     ]
    },
    "proj": {
-    "Jbird531": 99.63,
-    "BROCKSTARxD": 125.7
+    "brettmn13": 114.29,
+    "butterygoop": 156.07
    },
    "h2h": {
-    "Jbird531": 4,
-    "BROCKSTARxD": 5,
-    "games": 9
+    "brettmn13": 2,
+    "butterygoop": 6,
+    "games": 8
    },
    "streak": [
-    "BROCKSTARxD",
-    1
+    "butterygoop",
+    3
    ],
    "last": {
     "season": 2026,
-    "week": 2,
+    "week": 3,
     "label": null,
     "score": {
-     "Jbird531": 108.84,
-     "BROCKSTARxD": 135.98
+     "brettmn13": 117.46,
+     "butterygoop": 175.24
     }
    },
    "flags": [
-    "Revenge game: {Jbird531} lost in week 2",
-    "Upset watch: {Jbird531} is the underdog"
+    "{butterygoop} has won 3 straight in this series",
+    "Revenge game: {brettmn13} lost in week 3",
+    "{butterygoop} owns this series 6-2",
+    "Upset watch: {brettmn13} is the underdog"
    ],
    "nfl": [
     {
-     "headline": "Jaguars' Parker Washington, Bhayshul Tuten out vs. Bears",
-     "url": "https://www.espn.com/nfl/story/_/id/50686678/jaguars-parker-washington-bhayshul-tuten-vs-bears",
-     "date": "2026-12-04",
-     "both": true,
-     "score": 18.5,
-     "touches": {
-      "Jbird531": [
-       {
-        "n": "Josh Cameron",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ],
-      "BROCKSTARxD": [
-       {
-        "n": "Chris Rodriguez Jr.",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Giants rule out Cam Skattebo vs. 49ers; Malik Nabers, Abdul Carter questionable",
-     "url": "https://www.espn.com/nfl/story/_/id/50686885/giants-rule-cam-skattebo-49ers-game-malik-nabers-abdul-carter-questionable",
-     "date": "2026-12-04",
-     "both": true,
-     "score": 18.0,
-     "touches": {
-      "Jbird531": [
-       {
-        "n": "J.J. McCarthy",
-        "p": "QB",
-        "how": "ripple"
-       }
-      ],
-      "BROCKSTARxD": [
-       {
-        "n": "Malachi Fields",
-        "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "Jaxson Dart",
-        "p": "QB",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Vikings waive WR Jauan Jennings, claim WR Cody White",
-     "url": "https://www.espn.com/nfl/story/_/id/50647954/vikings-waive-wr-jennings-weeks-trade-talks-49ers",
-     "date": "2026-11-30",
+     "headline": "Panthers place WR Xavier Legette (knee) on IR, activate RB Jonathon Brooks",
+     "url": "https://www.espn.com/nfl/story/_/id/50666108/panthers-place-wr-legette-ir-activate-rb-brooks",
+     "date": "2026-12-02",
      "both": true,
      "score": 17.0,
      "touches": {
-      "BROCKSTARxD": [
+      "brettmn13": [
        {
-        "n": "Cody White",
+        "n": "Xavier Legette",
         "p": "WR",
         "how": "named"
        },
        {
-        "n": "Odell Beckham Jr.",
-        "p": "WR",
+        "n": "Bryce Young",
+        "p": "QB",
         "how": "ripple"
        }
       ],
-      "Jbird531": [
+      "butterygoop": [
        {
-        "n": "Jordan Addison",
-        "p": "WR",
+        "n": "Darren Waller",
+        "p": "TE",
         "how": "ripple"
        }
       ]
      }
     },
     {
-     "headline": "Packers' Watson, Golden hit 1,000 yards on Love's big passes",
-     "url": "https://www.espn.com/nfl/story/_/id/50709059/packers-love-watson-golden-explosives-1000-yards",
+     "headline": "Testing shows Eagles QB Jalen Hurts' blood clots have decreased, agent says",
+     "url": "https://www.espn.com/nfl/story/_/id/50716959/agent-eagles-jalen-hurts-making-positive-progress-recovery",
+     "date": "2026-12-08",
+     "both": true,
+     "score": 16.0,
+     "touches": {
+      "brettmn13": [
+       {
+        "n": "Darius Cooper",
+        "p": "WR",
+        "how": "ripple"
+       },
+       {
+        "n": "Eli Stowers",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ],
+      "butterygoop": [
+       {
+        "n": "Saquon Barkley",
+        "p": "RB",
+        "how": "ripple"
+       },
+       {
+        "n": "Zach Ertz",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Bears coach Ben Johnson unconcerned about Caleb Williams' finger injury",
+     "url": "https://www.espn.com/nfl/story/_/id/50717005/bears-johnson-unconcerned-caleb-williams-finger-injury",
      "date": "2026-12-07",
      "both": true,
      "score": 16.0,
      "touches": {
-      "Jbird531": [
+      "brettmn13": [
        {
-        "n": "Savion Williams",
+        "n": "D'Andre Swift",
+        "p": "RB",
+        "how": "ripple"
+       },
+       {
+        "n": "Dameon Pierce",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ],
+      "butterygoop": [
+       {
+        "n": "Cole Kmet",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Steelers RB Rico Dowdle exits with concussion vs. Texans",
+     "url": "https://www.espn.com/nfl/story/_/id/50710493/steelers-rb-rico-dowdle-ruled-concussion-vs-texans",
+     "date": "2026-12-07",
+     "both": true,
+     "score": 16.0,
+     "touches": {
+      "brettmn13": [
+       {
+        "n": "Will Howard",
+        "p": "QB",
+        "how": "ripple"
+       },
+       {
+        "n": "DK Metcalf",
         "p": "WR",
         "how": "ripple"
        }
       ],
-      "BROCKSTARxD": [
+      "butterygoop": [
        {
-        "n": "Jonnu Smith",
-        "p": "TE",
+        "n": "Jaylen Warren",
+        "p": "RB",
         "how": "ripple"
        }
       ]
@@ -496,58 +333,58 @@
   },
   {
    "a": "TuanonStan",
-   "b": "HillBillyWorm",
-   "a_win": 41.5,
+   "b": "DMsourbeer",
+   "a_win": 40.8,
    "rec": {
     "TuanonStan": [
      8,
-     4
-    ],
-    "HillBillyWorm": [
-     7,
      5
+    ],
+    "DMsourbeer": [
+     7,
+     6
     ]
    },
    "avg": {
-    "TuanonStan": 131.74,
-    "HillBillyWorm": 134.7
+    "TuanonStan": 127.88,
+    "DMsourbeer": 126.84
    },
    "last3": {
     "TuanonStan": [
-     148.76,
      92.9,
-     56.5
+     56.5,
+     81.64
     ],
-    "HillBillyWorm": [
-     129.08,
-     110.38,
-     108.02
+    "DMsourbeer": [
+     144.6,
+     143.78,
+     107.86
     ]
    },
    "proj": {
-    "TuanonStan": 127.71,
-    "HillBillyWorm": 138.21
+    "TuanonStan": 123.56,
+    "DMsourbeer": 134.9
    },
    "h2h": {
-    "TuanonStan": 0,
-    "HillBillyWorm": 1,
-    "games": 1
+    "TuanonStan": 3,
+    "DMsourbeer": 3,
+    "games": 6
    },
    "streak": [
-    "HillBillyWorm",
-    1
+    "TuanonStan",
+    2
    ],
    "last": {
     "season": 2026,
-    "week": 2,
+    "week": 3,
     "label": null,
     "score": {
-     "TuanonStan": 102.64,
-     "HillBillyWorm": 110.78
+     "TuanonStan": 151.42,
+     "DMsourbeer": 105.42
     }
    },
    "flags": [
-    "Revenge game: {TuanonStan} lost in week 2"
+    "Revenge game: {DMsourbeer} lost in week 3"
    ],
    "nfl": [
     {
@@ -557,22 +394,22 @@
      "both": true,
      "score": 18.0,
      "touches": {
-      "HillBillyWorm": [
-       {
-        "n": "Tee Higgins",
-        "p": "WR",
-        "how": "named"
-       },
-       {
-        "n": "Colbie Young",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ],
       "TuanonStan": [
        {
         "n": "Samaje Perine",
         "p": "RB",
+        "how": "ripple"
+       }
+      ],
+      "DMsourbeer": [
+       {
+        "n": "Mike Gesicki",
+        "p": "TE",
+        "how": "ripple"
+       },
+       {
+        "n": "Jack Endries",
+        "p": "TE",
         "how": "ripple"
        }
       ]
@@ -592,10 +429,10 @@
         "how": "ripple"
        }
       ],
-      "HillBillyWorm": [
+      "DMsourbeer": [
        {
-        "n": "Wan'Dale Robinson",
-        "p": "WR",
+        "n": "Gunnar Helm",
+        "p": "TE",
         "how": "ripple"
        }
       ]
@@ -620,15 +457,10 @@
         "how": "ripple"
        }
       ],
-      "HillBillyWorm": [
+      "DMsourbeer": [
        {
-        "n": "Jalen Coker",
-        "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "Tetairoa McMillan",
-        "p": "WR",
+        "n": "Ja'Tavion Sanders",
+        "p": "TE",
         "how": "ripple"
        }
       ]
@@ -648,19 +480,9 @@
         "how": "ripple"
        }
       ],
-      "HillBillyWorm": [
+      "DMsourbeer": [
        {
-        "n": "Bijan Robinson",
-        "p": "RB",
-        "how": "ripple"
-       },
-       {
-        "n": "Brian Robinson Jr.",
-        "p": "RB",
-        "how": "ripple"
-       },
-       {
-        "n": "Jahan Dotson",
+        "n": "Zachariah Branch",
         "p": "WR",
         "how": "ripple"
        }
@@ -670,190 +492,42 @@
    ]
   },
   {
-   "a": "brettmn13",
-   "b": "Wallner",
-   "a_win": 34.1,
+   "a": "BROCKSTARxD",
+   "b": "Thnu",
+   "a_win": 57.0,
    "rec": {
-    "brettmn13": [
-     4,
+    "BROCKSTARxD": [
+     5,
      8
     ],
-    "Wallner": [
-     5,
-     7
-    ]
-   },
-   "avg": {
-    "brettmn13": 113.19,
-    "Wallner": 129.37
-   },
-   "last3": {
-    "brettmn13": [
-     113.66,
-     89.92,
-     128.36
-    ],
-    "Wallner": [
-     138.9,
-     84.34,
-     119.5
-    ]
-   },
-   "proj": {
-    "brettmn13": 114.01,
-    "Wallner": 134.02
-   },
-   "h2h": {
-    "brettmn13": 3,
-    "Wallner": 4,
-    "games": 7
-   },
-   "streak": [
-    "Wallner",
-    1
-   ],
-   "last": {
-    "season": 2026,
-    "week": 2,
-    "label": null,
-    "score": {
-     "brettmn13": 109.16,
-     "Wallner": 142.32
-    }
-   },
-   "flags": [
-    "Revenge game: {brettmn13} lost in week 2"
-   ],
-   "nfl": [
-    {
-     "headline": "Bengals' Taylor 'feels good' about QB Burrow, WR Higgins playing vs. Browns",
-     "url": "https://www.espn.com/nfl/story/_/id/50686423/bengals-taylor-feels-good-burrow-higgins-playing",
-     "date": "2026-12-04",
-     "both": true,
-     "score": 18.0,
-     "touches": {
-      "brettmn13": [
-       {
-        "n": "Joe Flacco",
-        "p": "QB",
-        "how": "ripple"
-       }
-      ],
-      "Wallner": [
-       {
-        "n": "Chase Brown",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Giants rule out Cam Skattebo vs. 49ers; Malik Nabers, Abdul Carter questionable",
-     "url": "https://www.espn.com/nfl/story/_/id/50686885/giants-rule-cam-skattebo-49ers-game-malik-nabers-abdul-carter-questionable",
-     "date": "2026-12-04",
-     "both": true,
-     "score": 18.0,
-     "touches": {
-      "brettmn13": [
-       {
-        "n": "Theo Johnson",
-        "p": "TE",
-        "how": "ripple"
-       },
-       {
-        "n": "Jameis Winston",
-        "p": "QB",
-        "how": "ripple"
-       }
-      ],
-      "Wallner": [
-       {
-        "n": "Isaiah Likely",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Bengals WR Tee Higgins a last-minute scratch vs. Browns, 2nd straight game out",
-     "url": "https://www.espn.com/nfl/story/_/id/50703237/bengals-wr-tee-higgins-last-minute-scratch-browns",
-     "date": "2026-12-06",
-     "both": true,
-     "score": 16.0,
-     "touches": {
-      "brettmn13": [
-       {
-        "n": "Joe Flacco",
-        "p": "QB",
-        "how": "ripple"
-       }
-      ],
-      "Wallner": [
-       {
-        "n": "Chase Brown",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Jaguars' Parker Washington, Bhayshul Tuten out vs. Bears",
-     "url": "https://www.espn.com/nfl/story/_/id/50686678/jaguars-parker-washington-bhayshul-tuten-vs-bears",
-     "date": "2026-12-04",
-     "both": false,
-     "score": 18.5,
-     "touches": {
-      "Wallner": [
-       {
-        "n": "Parker Washington",
-        "p": "WR",
-        "how": "named"
-       }
-      ]
-     }
-    }
-   ]
-  },
-  {
-   "a": "Thnu",
-   "b": "YoungBuck04",
-   "a_win": 44.5,
-   "rec": {
     "Thnu": [
      4,
-     8
-    ],
-    "YoungBuck04": [
-     3,
      9
     ]
    },
    "avg": {
-    "Thnu": 106.52,
-    "YoungBuck04": 111.39
+    "BROCKSTARxD": 123.76,
+    "Thnu": 105.17
    },
    "last3": {
-    "Thnu": [
-     80.34,
-     65.42,
-     79.62
+    "BROCKSTARxD": [
+     125.98,
+     131.04,
+     132.68
     ],
-    "YoungBuck04": [
-     157.82,
-     130.52,
-     112.52
+    "Thnu": [
+     65.42,
+     79.62,
+     89.0
     ]
    },
    "proj": {
-    "Thnu": 109.14,
-    "YoungBuck04": 115.89
+    "BROCKSTARxD": 122.29,
+    "Thnu": 113.63
    },
    "h2h": {
+    "BROCKSTARxD": 0,
     "Thnu": 1,
-    "YoungBuck04": 0,
     "games": 1
    },
    "streak": [
@@ -862,93 +536,17 @@
    ],
    "last": {
     "season": 2026,
-    "week": 2,
+    "week": 3,
     "label": null,
     "score": {
-     "Thnu": 119.32,
-     "YoungBuck04": 72.98
+     "BROCKSTARxD": 129.36,
+     "Thnu": 132.56
     }
    },
    "flags": [
-    "Revenge game: {YoungBuck04} lost in week 2"
+    "Revenge game: {BROCKSTARxD} lost in week 3"
    ],
    "nfl": [
-    {
-     "headline": "Titans' Saleh enthused by QB Ward's play, connection with WR Tate",
-     "url": "https://www.espn.com/nfl/story/_/id/50708457/saleh-enthused-qb-ward-play-connection-wr-tate",
-     "date": "2026-12-06",
-     "both": true,
-     "score": 17.0,
-     "touches": {
-      "YoungBuck04": [
-       {
-        "n": "Carnell Tate",
-        "p": "WR",
-        "how": "named"
-       },
-       {
-        "n": "Daniel Bellinger",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ],
-      "Thnu": [
-       {
-        "n": "Cam Ward",
-        "p": "QB",
-        "how": "named"
-       },
-       {
-        "n": "Nicholas Singleton",
-        "p": "RB",
-        "how": "ripple"
-       },
-       {
-        "n": "Jaren Kanak",
-        "p": "TE",
-        "how": "ripple"
-       },
-       {
-        "n": "Tony Pollard",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Vikings waive WR Jauan Jennings, claim WR Cody White",
-     "url": "https://www.espn.com/nfl/story/_/id/50647954/vikings-waive-wr-jennings-weeks-trade-talks-49ers",
-     "date": "2026-11-30",
-     "both": true,
-     "score": 17.0,
-     "touches": {
-      "Thnu": [
-       {
-        "n": "Aaron Jones Sr.",
-        "p": "RB",
-        "how": "ripple"
-       },
-       {
-        "n": "Kyler Murray",
-        "p": "QB",
-        "how": "ripple"
-       }
-      ],
-      "YoungBuck04": [
-       {
-        "n": "Justin Jefferson",
-        "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "T.J. Hockenson",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
     {
      "headline": "Packers' Watson, Golden hit 1,000 yards on Love's big passes",
      "url": "https://www.espn.com/nfl/story/_/id/50709059/packers-love-watson-golden-explosives-1000-yards",
@@ -978,10 +576,33 @@
         "how": "ripple"
        }
       ],
-      "YoungBuck04": [
+      "BROCKSTARxD": [
        {
-        "n": "Chris Brooks",
+        "n": "Jonnu Smith",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Commanders' Dan Quinn: QB Jayden Daniels' MRI on ankle comes back clean",
+     "url": "https://www.espn.com/nfl/story/_/id/50716323/commanders-qb-daniels-mri-ankle-comes-back-clean",
+     "date": "2026-12-07",
+     "both": true,
+     "score": 16.0,
+     "touches": {
+      "BROCKSTARxD": [
+       {
+        "n": "Jeremy McNichols",
         "p": "RB",
+        "how": "ripple"
+       }
+      ],
+      "Thnu": [
+       {
+        "n": "Brandon Aiyuk",
+        "p": "WR",
         "how": "ripple"
        }
       ]
@@ -994,9 +615,410 @@
      "both": false,
      "score": 18.0,
      "touches": {
+      "BROCKSTARxD": [
+       {
+        "n": "Andrei Iosivas",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Titans' Saleh enthused by QB Ward's play, connection with WR Tate",
+     "url": "https://www.espn.com/nfl/story/_/id/50708457/saleh-enthused-qb-ward-play-connection-wr-tate",
+     "date": "2026-12-06",
+     "both": false,
+     "score": 17.0,
+     "touches": {
+      "Thnu": [
+       {
+        "n": "Cam Ward",
+        "p": "QB",
+        "how": "named"
+       },
+       {
+        "n": "Nicholas Singleton",
+        "p": "RB",
+        "how": "ripple"
+       },
+       {
+        "n": "Jaren Kanak",
+        "p": "TE",
+        "how": "ripple"
+       },
+       {
+        "n": "Tony Pollard",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "a": "Wallner",
+   "b": "YoungBuck04",
+   "a_win": 59.9,
+   "rec": {
+    "Wallner": [
+     6,
+     7
+    ],
+    "YoungBuck04": [
+     4,
+     9
+    ]
+   },
+   "avg": {
+    "Wallner": 130.29,
+    "YoungBuck04": 116.23
+   },
+   "last3": {
+    "Wallner": [
+     84.34,
+     119.5,
+     141.42
+    ],
+    "YoungBuck04": [
+     130.52,
+     112.52,
+     174.3
+    ]
+   },
+   "proj": {
+    "Wallner": 131.6,
+    "YoungBuck04": 119.35
+   },
+   "h2h": {
+    "Wallner": 1,
+    "YoungBuck04": 0,
+    "games": 1
+   },
+   "streak": [
+    "Wallner",
+    1
+   ],
+   "last": {
+    "season": 2026,
+    "week": 3,
+    "label": null,
+    "score": {
+     "Wallner": 150.78,
+     "YoungBuck04": 95.08
+    }
+   },
+   "flags": [
+    "Revenge game: {YoungBuck04} lost in week 3"
+   ],
+   "nfl": [
+    {
+     "headline": "Bengals' Taylor 'feels good' about QB Burrow, WR Higgins playing vs. Browns",
+     "url": "https://www.espn.com/nfl/story/_/id/50686423/bengals-taylor-feels-good-burrow-higgins-playing",
+     "date": "2026-12-04",
+     "both": true,
+     "score": 18.0,
+     "touches": {
+      "Wallner": [
+       {
+        "n": "Chase Brown",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ],
       "YoungBuck04": [
        {
         "n": "Dohnte Meyers",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Testing shows Eagles QB Jalen Hurts' blood clots have decreased, agent says",
+     "url": "https://www.espn.com/nfl/story/_/id/50716959/agent-eagles-jalen-hurts-making-positive-progress-recovery",
+     "date": "2026-12-08",
+     "both": true,
+     "score": 16.0,
+     "touches": {
+      "Wallner": [
+       {
+        "n": "Tank Bigsby",
+        "p": "RB",
+        "how": "ripple"
+       },
+       {
+        "n": "Joe Milton",
+        "p": "QB",
+        "how": "ripple"
+       }
+      ],
+      "YoungBuck04": [
+       {
+        "n": "Dallas Goedert",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Commanders' Dan Quinn: QB Jayden Daniels' MRI on ankle comes back clean",
+     "url": "https://www.espn.com/nfl/story/_/id/50716323/commanders-qb-daniels-mri-ankle-comes-back-clean",
+     "date": "2026-12-07",
+     "both": true,
+     "score": 16.0,
+     "touches": {
+      "Wallner": [
+       {
+        "n": "Terry McLaurin",
+        "p": "WR",
+        "how": "ripple"
+       },
+       {
+        "n": "Treylon Burks",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ],
+      "YoungBuck04": [
+       {
+        "n": "Marcus Mariota",
+        "p": "QB",
+        "how": "ripple"
+       },
+       {
+        "n": "Stefon Diggs",
+        "p": "WR",
+        "how": "ripple"
+       },
+       {
+        "n": "Antonio Williams",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Bengals WR Tee Higgins a last-minute scratch vs. Browns, 2nd straight game out",
+     "url": "https://www.espn.com/nfl/story/_/id/50703237/bengals-wr-tee-higgins-last-minute-scratch-browns",
+     "date": "2026-12-06",
+     "both": true,
+     "score": 16.0,
+     "touches": {
+      "Wallner": [
+       {
+        "n": "Chase Brown",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ],
+      "YoungBuck04": [
+       {
+        "n": "Dohnte Meyers",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "a": "HillBillyWorm",
+   "b": "triccster",
+   "a_win": 61.2,
+   "rec": {
+    "HillBillyWorm": [
+     8,
+     5
+    ],
+    "triccster": [
+     8,
+     5
+    ]
+   },
+   "avg": {
+    "HillBillyWorm": 136.96,
+    "triccster": 133.74
+   },
+   "last3": {
+    "HillBillyWorm": [
+     110.38,
+     108.02,
+     164.02
+    ],
+    "triccster": [
+     134.34,
+     129.54,
+     140.52
+    ]
+   },
+   "proj": {
+    "HillBillyWorm": 143.05,
+    "triccster": 129.17
+   },
+   "h2h": {
+    "HillBillyWorm": 1,
+    "triccster": 0,
+    "games": 1
+   },
+   "streak": [
+    "HillBillyWorm",
+    1
+   ],
+   "last": {
+    "season": 2026,
+    "week": 3,
+    "label": null,
+    "score": {
+     "HillBillyWorm": 162.82,
+     "triccster": 136.16
+    }
+   },
+   "flags": [
+    "Revenge game: {triccster} lost in week 3"
+   ],
+   "nfl": [
+    {
+     "headline": "Bengals' Taylor 'feels good' about QB Burrow, WR Higgins playing vs. Browns",
+     "url": "https://www.espn.com/nfl/story/_/id/50686423/bengals-taylor-feels-good-burrow-higgins-playing",
+     "date": "2026-12-04",
+     "both": true,
+     "score": 18.0,
+     "touches": {
+      "HillBillyWorm": [
+       {
+        "n": "Tee Higgins",
+        "p": "WR",
+        "how": "named"
+       },
+       {
+        "n": "Colbie Young",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ],
+      "triccster": [
+       {
+        "n": "Erick All Jr.",
+        "p": "TE",
+        "how": "ripple"
+       },
+       {
+        "n": "Ja'Marr Chase",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Falcons' Kevin Stefanski maps out QB plan for Michael Penix Jr., Daniel Jones",
+     "url": "https://www.espn.com/nfl/story/_/id/50667708/falcons-map-michael-penix-jr-daniel-jones-qb-plan",
+     "date": "2026-12-02",
+     "both": true,
+     "score": 16.5,
+     "touches": {
+      "triccster": [
+       {
+        "n": "Michael Penix Jr.",
+        "p": "QB",
+        "how": "named"
+       }
+      ],
+      "HillBillyWorm": [
+       {
+        "n": "Bijan Robinson",
+        "p": "RB",
+        "how": "ripple"
+       },
+       {
+        "n": "Brian Robinson Jr.",
+        "p": "RB",
+        "how": "ripple"
+       },
+       {
+        "n": "Jahan Dotson",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Falcons rule out Michael Penix Jr. (shoulder) for Week 14",
+     "url": "https://www.espn.com/nfl/story/_/id/50715286/falcons-rule-michael-penix-jr-shoulder-week-14",
+     "date": "2026-12-07",
+     "both": true,
+     "score": 16.0,
+     "touches": {
+      "triccster": [
+       {
+        "n": "Michael Penix Jr.",
+        "p": "QB",
+        "how": "named"
+       }
+      ],
+      "HillBillyWorm": [
+       {
+        "n": "Bijan Robinson",
+        "p": "RB",
+        "how": "ripple"
+       },
+       {
+        "n": "Brian Robinson Jr.",
+        "p": "RB",
+        "how": "ripple"
+       },
+       {
+        "n": "Jahan Dotson",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "RB J.K. Dobbins signs one-year deal with Jaguars",
+     "url": "https://www.espn.com/nfl/story/_/id/50714612/agents-rb-jk-dobbins-signing-one-year-deal-jaguars",
+     "date": "2026-12-07",
+     "both": true,
+     "score": 16.0,
+     "touches": {
+      "HillBillyWorm": [
+       {
+        "n": "Brian Thomas Jr.",
+        "p": "WR",
+        "how": "ripple"
+       },
+       {
+        "n": "Bhayshul Tuten",
+        "p": "RB",
+        "how": "ripple"
+       },
+       {
+        "n": "Trevor Lawrence",
+        "p": "QB",
+        "how": "ripple"
+       },
+       {
+        "n": "Brenton Strange",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ],
+      "triccster": [
+       {
+        "n": "Quinn Ewers",
+        "p": "QB",
+        "how": "ripple"
+       },
+       {
+        "n": "Jakobi Meyers",
         "p": "WR",
         "how": "ripple"
        }
@@ -1009,6 +1031,6 @@
  "league_note": "",
  "byline": "",
  "note": "Win chances use each team's scoring this season, pulled toward last season while the sample is small.",
- "nfl_read_at": "2026-12-07T13:15+00:00",
+ "nfl_read_at": "2026-12-08T13:15+00:00",
  "nfl_note": "NFL headlines from ESPN that touch a player on either roster. A 'ripple' player was not in the headline; he plays on that NFL offence, so the story moves his value too."
 }
