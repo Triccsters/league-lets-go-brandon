@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T13:15:32+00:00",
+ "generated": "2026-12-09T13:15:49+00:00",
  "season": 2026,
  "week": 14,
  "playoff": false,
@@ -7,7 +7,7 @@
   {
    "a": "Jbird531",
    "b": "Colt45Johnson",
-   "a_win": 8.6,
+   "a_win": 10.0,
    "rec": {
     "Jbird531": [
      2,
@@ -35,8 +35,8 @@
     ]
    },
    "proj": {
-    "Jbird531": 105.72,
-    "Colt45Johnson": 172.42
+    "Jbird531": 107.71,
+    "Colt45Johnson": 170.32
    },
    "h2h": {
     "Jbird531": 0,
@@ -96,7 +96,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50710493/steelers-rb-rico-dowdle-ruled-concussion-vs-texans",
      "date": "2026-12-07",
      "both": true,
-     "score": 16.0,
+     "score": 14.0,
      "touches": {
       "Colt45Johnson": [
        {
@@ -119,7 +119,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50686423/bengals-taylor-feels-good-burrow-higgins-playing",
      "date": "2026-12-04",
      "both": false,
-     "score": 18.0,
+     "score": 17.0,
      "touches": {
       "Colt45Johnson": [
        {
@@ -131,21 +131,21 @@
      }
     },
     {
-     "headline": "Titans' Saleh enthused by QB Ward's play, connection with WR Tate",
-     "url": "https://www.espn.com/nfl/story/_/id/50708457/saleh-enthused-qb-ward-play-connection-wr-tate",
-     "date": "2026-12-06",
+     "headline": "Panthers place WR Xavier Legette (knee) on IR, activate RB Jonathon Brooks",
+     "url": "https://www.espn.com/nfl/story/_/id/50666108/panthers-place-wr-legette-ir-activate-rb-brooks",
+     "date": "2026-12-02",
      "both": false,
      "score": 17.0,
      "touches": {
-      "Jbird531": [
+      "Colt45Johnson": [
        {
-        "n": "Tyjae Spears",
+        "n": "Jonathon Brooks",
         "p": "RB",
-        "how": "ripple"
+        "how": "named"
        },
        {
-        "n": "Chimere Dike",
-        "p": "WR",
+        "n": "Chuba Hubbard",
+        "p": "RB",
         "how": "ripple"
        }
       ]
@@ -156,7 +156,7 @@
   {
    "a": "brettmn13",
    "b": "butterygoop",
-   "a_win": 19.6,
+   "a_win": 18.9,
    "rec": {
     "brettmn13": [
      4,
@@ -184,8 +184,8 @@
     ]
    },
    "proj": {
-    "brettmn13": 114.29,
-    "butterygoop": 156.07
+    "brettmn13": 112.45,
+    "butterygoop": 155.48
    },
    "h2h": {
     "brettmn13": 2,
@@ -306,7 +306,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50710493/steelers-rb-rico-dowdle-ruled-concussion-vs-texans",
      "date": "2026-12-07",
      "both": true,
-     "score": 16.0,
+     "score": 14.0,
      "touches": {
       "brettmn13": [
        {
@@ -334,7 +334,7 @@
   {
    "a": "TuanonStan",
    "b": "DMsourbeer",
-   "a_win": 40.8,
+   "a_win": 39.9,
    "rec": {
     "TuanonStan": [
      8,
@@ -362,8 +362,8 @@
     ]
    },
    "proj": {
-    "TuanonStan": 123.56,
-    "DMsourbeer": 134.9
+    "TuanonStan": 122.3,
+    "DMsourbeer": 134.86
    },
    "h2h": {
     "TuanonStan": 3,
@@ -392,7 +392,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50686423/bengals-taylor-feels-good-burrow-higgins-playing",
      "date": "2026-12-04",
      "both": true,
-     "score": 18.0,
+     "score": 17.0,
      "touches": {
       "TuanonStan": [
        {
@@ -409,29 +409,6 @@
        },
        {
         "n": "Jack Endries",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Titans' Saleh enthused by QB Ward's play, connection with WR Tate",
-     "url": "https://www.espn.com/nfl/story/_/id/50708457/saleh-enthused-qb-ward-play-connection-wr-tate",
-     "date": "2026-12-06",
-     "both": true,
-     "score": 17.0,
-     "touches": {
-      "TuanonStan": [
-       {
-        "n": "Calvin Ridley",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ],
-      "DMsourbeer": [
-       {
-        "n": "Gunnar Helm",
         "p": "TE",
         "how": "ripple"
        }
@@ -488,13 +465,41 @@
        }
       ]
      }
+    },
+    {
+     "headline": "Testing shows Eagles QB Jalen Hurts' blood clots have decreased, agent says",
+     "url": "https://www.espn.com/nfl/story/_/id/50716959/agent-eagles-jalen-hurts-making-positive-progress-recovery",
+     "date": "2026-12-08",
+     "both": true,
+     "score": 16.0,
+     "touches": {
+      "TuanonStan": [
+       {
+        "n": "Jalen Hurts",
+        "p": "QB",
+        "how": "named"
+       },
+       {
+        "n": "Tanner McKee",
+        "p": "QB",
+        "how": "ripple"
+       }
+      ],
+      "DMsourbeer": [
+       {
+        "n": "DeVonta Smith",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
     }
    ]
   },
   {
    "a": "BROCKSTARxD",
    "b": "Thnu",
-   "a_win": 57.0,
+   "a_win": 58.5,
    "rec": {
     "BROCKSTARxD": [
      5,
@@ -522,8 +527,8 @@
     ]
    },
    "proj": {
-    "BROCKSTARxD": 122.29,
-    "Thnu": 113.63
+    "BROCKSTARxD": 124.64,
+    "Thnu": 114.19
    },
    "h2h": {
     "BROCKSTARxD": 0,
@@ -548,11 +553,34 @@
    ],
    "nfl": [
     {
+     "headline": "Commanders' Dan Quinn: QB Jayden Daniels' MRI on ankle comes back clean",
+     "url": "https://www.espn.com/nfl/story/_/id/50716323/commanders-qb-daniels-mri-ankle-comes-back-clean",
+     "date": "2026-12-07",
+     "both": true,
+     "score": 16.0,
+     "touches": {
+      "BROCKSTARxD": [
+       {
+        "n": "Jeremy McNichols",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ],
+      "Thnu": [
+       {
+        "n": "Brandon Aiyuk",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
      "headline": "Packers' Watson, Golden hit 1,000 yards on Love's big passes",
      "url": "https://www.espn.com/nfl/story/_/id/50709059/packers-love-watson-golden-explosives-1000-yards",
      "date": "2026-12-07",
      "both": true,
-     "score": 16.0,
+     "score": 14.0,
      "touches": {
       "Thnu": [
        {
@@ -586,22 +614,15 @@
      }
     },
     {
-     "headline": "Commanders' Dan Quinn: QB Jayden Daniels' MRI on ankle comes back clean",
-     "url": "https://www.espn.com/nfl/story/_/id/50716323/commanders-qb-daniels-mri-ankle-comes-back-clean",
-     "date": "2026-12-07",
-     "both": true,
-     "score": 16.0,
+     "headline": "How youngsters Pat Bryant, Jonah Coleman, RJ Harvey could boost Broncos' offense",
+     "url": "https://www.espn.com/nfl/story/_/id/50724796/broncos-young-players-bryant-coleman-harvey-playoff-run",
+     "date": "2026-12-09",
+     "both": false,
+     "score": 18.5,
      "touches": {
       "BROCKSTARxD": [
        {
-        "n": "Jeremy McNichols",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ],
-      "Thnu": [
-       {
-        "n": "Brandon Aiyuk",
+        "n": "Courtland Sutton",
         "p": "WR",
         "how": "ripple"
        }
@@ -613,43 +634,12 @@
      "url": "https://www.espn.com/nfl/story/_/id/50686423/bengals-taylor-feels-good-burrow-higgins-playing",
      "date": "2026-12-04",
      "both": false,
-     "score": 18.0,
+     "score": 17.0,
      "touches": {
       "BROCKSTARxD": [
        {
         "n": "Andrei Iosivas",
         "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Titans' Saleh enthused by QB Ward's play, connection with WR Tate",
-     "url": "https://www.espn.com/nfl/story/_/id/50708457/saleh-enthused-qb-ward-play-connection-wr-tate",
-     "date": "2026-12-06",
-     "both": false,
-     "score": 17.0,
-     "touches": {
-      "Thnu": [
-       {
-        "n": "Cam Ward",
-        "p": "QB",
-        "how": "named"
-       },
-       {
-        "n": "Nicholas Singleton",
-        "p": "RB",
-        "how": "ripple"
-       },
-       {
-        "n": "Jaren Kanak",
-        "p": "TE",
-        "how": "ripple"
-       },
-       {
-        "n": "Tony Pollard",
-        "p": "RB",
         "how": "ripple"
        }
       ]
@@ -660,7 +650,7 @@
   {
    "a": "Wallner",
    "b": "YoungBuck04",
-   "a_win": 59.9,
+   "a_win": 59.5,
    "rec": {
     "Wallner": [
      6,
@@ -688,8 +678,8 @@
     ]
    },
    "proj": {
-    "Wallner": 131.6,
-    "YoungBuck04": 119.35
+    "Wallner": 131.69,
+    "YoungBuck04": 119.9
    },
    "h2h": {
     "Wallner": 1,
@@ -718,7 +708,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50686423/bengals-taylor-feels-good-burrow-higgins-playing",
      "date": "2026-12-04",
      "both": true,
-     "score": 18.0,
+     "score": 17.0,
      "touches": {
       "Wallner": [
        {
@@ -803,23 +793,26 @@
      }
     },
     {
-     "headline": "Bengals WR Tee Higgins a last-minute scratch vs. Browns, 2nd straight game out",
-     "url": "https://www.espn.com/nfl/story/_/id/50703237/bengals-wr-tee-higgins-last-minute-scratch-browns",
-     "date": "2026-12-06",
-     "both": true,
-     "score": 16.0,
+     "headline": "How youngsters Pat Bryant, Jonah Coleman, RJ Harvey could boost Broncos' offense",
+     "url": "https://www.espn.com/nfl/story/_/id/50724796/broncos-young-players-bryant-coleman-harvey-playoff-run",
+     "date": "2026-12-09",
+     "both": false,
+     "score": 18.5,
      "touches": {
       "Wallner": [
        {
-        "n": "Chase Brown",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ],
-      "YoungBuck04": [
-       {
-        "n": "Dohnte Meyers",
+        "n": "Pat Bryant",
         "p": "WR",
+        "how": "named"
+       },
+       {
+        "n": "Jarrett Stidham",
+        "p": "QB",
+        "how": "ripple"
+       },
+       {
+        "n": "Bo Nix",
+        "p": "QB",
         "how": "ripple"
        }
       ]
@@ -830,7 +823,7 @@
   {
    "a": "HillBillyWorm",
    "b": "triccster",
-   "a_win": 61.2,
+   "a_win": 59.6,
    "rec": {
     "HillBillyWorm": [
      8,
@@ -858,8 +851,8 @@
     ]
    },
    "proj": {
-    "HillBillyWorm": 143.05,
-    "triccster": 129.17
+    "HillBillyWorm": 142.16,
+    "triccster": 130.32
    },
    "h2h": {
     "HillBillyWorm": 1,
@@ -884,11 +877,44 @@
    ],
    "nfl": [
     {
+     "headline": "How youngsters Pat Bryant, Jonah Coleman, RJ Harvey could boost Broncos' offense",
+     "url": "https://www.espn.com/nfl/story/_/id/50724796/broncos-young-players-bryant-coleman-harvey-playoff-run",
+     "date": "2026-12-09",
+     "both": true,
+     "score": 18.5,
+     "touches": {
+      "triccster": [
+       {
+        "n": "Jonah Coleman",
+        "p": "RB",
+        "how": "named"
+       },
+       {
+        "n": "Troy Franklin",
+        "p": "WR",
+        "how": "ripple"
+       },
+       {
+        "n": "Jaylen Waddle",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ],
+      "HillBillyWorm": [
+       {
+        "n": "RJ Harvey",
+        "p": "RB",
+        "how": "named"
+       }
+      ]
+     }
+    },
+    {
      "headline": "Bengals' Taylor 'feels good' about QB Burrow, WR Higgins playing vs. Browns",
      "url": "https://www.espn.com/nfl/story/_/id/50686423/bengals-taylor-feels-good-burrow-higgins-playing",
      "date": "2026-12-04",
      "both": true,
-     "score": 18.0,
+     "score": 17.0,
      "touches": {
       "HillBillyWorm": [
        {
@@ -981,49 +1007,6 @@
        }
       ]
      }
-    },
-    {
-     "headline": "RB J.K. Dobbins signs one-year deal with Jaguars",
-     "url": "https://www.espn.com/nfl/story/_/id/50714612/agents-rb-jk-dobbins-signing-one-year-deal-jaguars",
-     "date": "2026-12-07",
-     "both": true,
-     "score": 16.0,
-     "touches": {
-      "HillBillyWorm": [
-       {
-        "n": "Brian Thomas Jr.",
-        "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "Bhayshul Tuten",
-        "p": "RB",
-        "how": "ripple"
-       },
-       {
-        "n": "Trevor Lawrence",
-        "p": "QB",
-        "how": "ripple"
-       },
-       {
-        "n": "Brenton Strange",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ],
-      "triccster": [
-       {
-        "n": "Quinn Ewers",
-        "p": "QB",
-        "how": "ripple"
-       },
-       {
-        "n": "Jakobi Meyers",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
     }
    ]
   }
@@ -1031,6 +1014,6 @@
  "league_note": "",
  "byline": "",
  "note": "Win chances use each team's scoring this season, pulled toward last season while the sample is small.",
- "nfl_read_at": "2026-12-08T13:15+00:00",
+ "nfl_read_at": "2026-12-09T13:15+00:00",
  "nfl_note": "NFL headlines from ESPN that touch a player on either roster. A 'ripple' player was not in the headline; he plays on that NFL offence, so the story moves his value too."
 }
