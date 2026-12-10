@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T13:15:49+00:00",
+ "generated": "2026-12-10T13:15:27+00:00",
  "season": 2026,
  "week": 14,
  "playoff": false,
@@ -7,7 +7,7 @@
   {
    "a": "Jbird531",
    "b": "Colt45Johnson",
-   "a_win": 10.0,
+   "a_win": 9.7,
    "rec": {
     "Jbird531": [
      2,
@@ -35,8 +35,8 @@
     ]
    },
    "proj": {
-    "Jbird531": 107.71,
-    "Colt45Johnson": 170.32
+    "Jbird531": 107.5,
+    "Colt45Johnson": 170.89
    },
    "h2h": {
     "Jbird531": 0,
@@ -64,11 +64,90 @@
    ],
    "nfl": [
     {
+     "headline": "Texans place RB David Montgomery on injured reserve with foot injury",
+     "url": "https://www.espn.com/nfl/story/_/id/50733073/texans-place-rb-david-montgomery-ir-foot-injury",
+     "date": "2026-12-09",
+     "both": true,
+     "score": 17.0,
+     "touches": {
+      "Jbird531": [
+       {
+        "n": "Tank Dell",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ],
+      "Colt45Johnson": [
+       {
+        "n": "Kayshon Boutte",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "How Vikings unlocked Hockenson even before Cousins arrived",
+     "url": "https://www.espn.com/nfl/story/_/id/50731339/vikings-tj-hockenson-kirk-cousins-free-agency",
+     "date": "2026-12-10",
+     "both": true,
+     "score": 15.0,
+     "touches": {
+      "Colt45Johnson": [
+       {
+        "n": "Kirk Cousins",
+        "p": "QB",
+        "how": "named"
+       },
+       {
+        "n": "DeeJay Dallas",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ],
+      "Jbird531": [
+       {
+        "n": "Jordan Addison",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Raiders' Brock Bowers (ankle) expected to play vs. Chargers, Klint Kubiak says",
+     "url": "https://www.espn.com/nfl/story/_/id/50735695/raiders-brock-bowers-expected-play-vs-chargers-missing-games-ankle-injury",
+     "date": "2026-12-09",
+     "both": true,
+     "score": 14.0,
+     "touches": {
+      "Jbird531": [
+       {
+        "n": "Michael Mayer",
+        "p": "TE",
+        "how": "ripple"
+       },
+       {
+        "n": "Fernando Mendoza",
+        "p": "QB",
+        "how": "ripple"
+       }
+      ],
+      "Colt45Johnson": [
+       {
+        "n": "Ashton Jeanty",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
      "headline": "Bears coach Ben Johnson unconcerned about Caleb Williams' finger injury",
      "url": "https://www.espn.com/nfl/story/_/id/50717005/bears-johnson-unconcerned-caleb-williams-finger-injury",
      "date": "2026-12-07",
      "both": true,
-     "score": 16.0,
+     "score": 14.0,
      "touches": {
       "Jbird531": [
        {
@@ -90,73 +169,13 @@
        }
       ]
      }
-    },
-    {
-     "headline": "Steelers RB Rico Dowdle exits with concussion vs. Texans",
-     "url": "https://www.espn.com/nfl/story/_/id/50710493/steelers-rb-rico-dowdle-ruled-concussion-vs-texans",
-     "date": "2026-12-07",
-     "both": true,
-     "score": 14.0,
-     "touches": {
-      "Colt45Johnson": [
-       {
-        "n": "Rico Dowdle",
-        "p": "RB",
-        "how": "named"
-       }
-      ],
-      "Jbird531": [
-       {
-        "n": "Germie Bernard",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Bengals' Taylor 'feels good' about QB Burrow, WR Higgins playing vs. Browns",
-     "url": "https://www.espn.com/nfl/story/_/id/50686423/bengals-taylor-feels-good-burrow-higgins-playing",
-     "date": "2026-12-04",
-     "both": false,
-     "score": 17.0,
-     "touches": {
-      "Colt45Johnson": [
-       {
-        "n": "Joe Burrow",
-        "p": "QB",
-        "how": "named"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Panthers place WR Xavier Legette (knee) on IR, activate RB Jonathon Brooks",
-     "url": "https://www.espn.com/nfl/story/_/id/50666108/panthers-place-wr-legette-ir-activate-rb-brooks",
-     "date": "2026-12-02",
-     "both": false,
-     "score": 17.0,
-     "touches": {
-      "Colt45Johnson": [
-       {
-        "n": "Jonathon Brooks",
-        "p": "RB",
-        "how": "named"
-       },
-       {
-        "n": "Chuba Hubbard",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ]
-     }
     }
    ]
   },
   {
    "a": "brettmn13",
    "b": "butterygoop",
-   "a_win": 18.9,
+   "a_win": 19.0,
    "rec": {
     "brettmn13": [
      4,
@@ -184,8 +203,8 @@
     ]
    },
    "proj": {
-    "brettmn13": 112.45,
-    "butterygoop": 155.48
+    "brettmn13": 112.63,
+    "butterygoop": 155.43
    },
    "h2h": {
     "brettmn13": 2,
@@ -213,39 +232,39 @@
    ],
    "nfl": [
     {
-     "headline": "Panthers place WR Xavier Legette (knee) on IR, activate RB Jonathon Brooks",
-     "url": "https://www.espn.com/nfl/story/_/id/50666108/panthers-place-wr-legette-ir-activate-rb-brooks",
-     "date": "2026-12-02",
+     "headline": "Texans place RB David Montgomery on injured reserve with foot injury",
+     "url": "https://www.espn.com/nfl/story/_/id/50733073/texans-place-rb-david-montgomery-ir-foot-injury",
+     "date": "2026-12-09",
      "both": true,
      "score": 17.0,
      "touches": {
       "brettmn13": [
        {
-        "n": "Xavier Legette",
+        "n": "Marvin Harrison Jr.",
         "p": "WR",
-        "how": "named"
-       },
-       {
-        "n": "Bryce Young",
-        "p": "QB",
         "how": "ripple"
        }
       ],
       "butterygoop": [
        {
-        "n": "Darren Waller",
-        "p": "TE",
+        "n": "C.J. Stroud",
+        "p": "QB",
+        "how": "ripple"
+       },
+       {
+        "n": "Nico Collins",
+        "p": "WR",
         "how": "ripple"
        }
       ]
      }
     },
     {
-     "headline": "Testing shows Eagles QB Jalen Hurts' blood clots have decreased, agent says",
-     "url": "https://www.espn.com/nfl/story/_/id/50716959/agent-eagles-jalen-hurts-making-positive-progress-recovery",
-     "date": "2026-12-08",
+     "headline": "Sources: Jalen Hurts visits Eagles' facility again, takes part in some meetings",
+     "url": "https://www.espn.com/nfl/story/_/id/50735392/sources-jalen-hurts-visits-eagles-practice-facility",
+     "date": "2026-12-10",
      "both": true,
-     "score": 16.0,
+     "score": 14.0,
      "touches": {
       "brettmn13": [
        {
@@ -278,7 +297,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50717005/bears-johnson-unconcerned-caleb-williams-finger-injury",
      "date": "2026-12-07",
      "both": true,
-     "score": 16.0,
+     "score": 14.0,
      "touches": {
       "brettmn13": [
        {
@@ -334,7 +353,7 @@
   {
    "a": "TuanonStan",
    "b": "DMsourbeer",
-   "a_win": 39.9,
+   "a_win": 40.8,
    "rec": {
     "TuanonStan": [
      8,
@@ -362,8 +381,8 @@
     ]
    },
    "proj": {
-    "TuanonStan": 122.3,
-    "DMsourbeer": 134.86
+    "TuanonStan": 121.9,
+    "DMsourbeer": 133.22
    },
    "h2h": {
     "TuanonStan": 3,
@@ -416,37 +435,9 @@
      }
     },
     {
-     "headline": "Panthers place WR Xavier Legette (knee) on IR, activate RB Jonathon Brooks",
-     "url": "https://www.espn.com/nfl/story/_/id/50666108/panthers-place-wr-legette-ir-activate-rb-brooks",
-     "date": "2026-12-02",
-     "both": true,
-     "score": 17.0,
-     "touches": {
-      "TuanonStan": [
-       {
-        "n": "Trevor Etienne",
-        "p": "RB",
-        "how": "ripple"
-       },
-       {
-        "n": "Chris Brazzell II",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ],
-      "DMsourbeer": [
-       {
-        "n": "Ja'Tavion Sanders",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Falcons' Kevin Stefanski maps out QB plan for Michael Penix Jr., Daniel Jones",
-     "url": "https://www.espn.com/nfl/story/_/id/50667708/falcons-map-michael-penix-jr-daniel-jones-qb-plan",
-     "date": "2026-12-02",
+     "headline": "Falcons put QB Michael Penix (shoulder) on IR, possibly ending his season",
+     "url": "https://www.espn.com/nfl/story/_/id/50732418/falcons-place-qb-michael-penix-shoulder-ir",
+     "date": "2026-12-09",
      "both": true,
      "score": 16.5,
      "touches": {
@@ -467,11 +458,34 @@
      }
     },
     {
-     "headline": "Testing shows Eagles QB Jalen Hurts' blood clots have decreased, agent says",
-     "url": "https://www.espn.com/nfl/story/_/id/50716959/agent-eagles-jalen-hurts-making-positive-progress-recovery",
-     "date": "2026-12-08",
+     "headline": "Titans' Saleh enthused by QB Ward's play, connection with WR Tate",
+     "url": "https://www.espn.com/nfl/story/_/id/50708457/saleh-enthused-qb-ward-play-connection-wr-tate",
+     "date": "2026-12-06",
      "both": true,
-     "score": 16.0,
+     "score": 15.0,
+     "touches": {
+      "TuanonStan": [
+       {
+        "n": "Calvin Ridley",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ],
+      "DMsourbeer": [
+       {
+        "n": "Gunnar Helm",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Sources: Jalen Hurts visits Eagles' facility again, takes part in some meetings",
+     "url": "https://www.espn.com/nfl/story/_/id/50735392/sources-jalen-hurts-visits-eagles-practice-facility",
+     "date": "2026-12-10",
+     "both": true,
+     "score": 14.0,
      "touches": {
       "TuanonStan": [
        {
@@ -499,7 +513,7 @@
   {
    "a": "BROCKSTARxD",
    "b": "Thnu",
-   "a_win": 58.5,
+   "a_win": 56.8,
    "rec": {
     "BROCKSTARxD": [
      5,
@@ -527,8 +541,8 @@
     ]
    },
    "proj": {
-    "BROCKSTARxD": 124.64,
-    "Thnu": 114.19
+    "BROCKSTARxD": 124.38,
+    "Thnu": 116.02
    },
    "h2h": {
     "BROCKSTARxD": 0,
@@ -553,23 +567,61 @@
    ],
    "nfl": [
     {
-     "headline": "Commanders' Dan Quinn: QB Jayden Daniels' MRI on ankle comes back clean",
-     "url": "https://www.espn.com/nfl/story/_/id/50716323/commanders-qb-daniels-mri-ankle-comes-back-clean",
-     "date": "2026-12-07",
+     "headline": "Texans place RB David Montgomery on injured reserve with foot injury",
+     "url": "https://www.espn.com/nfl/story/_/id/50733073/texans-place-rb-david-montgomery-ir-foot-injury",
+     "date": "2026-12-09",
      "both": true,
-     "score": 16.0,
+     "score": 17.0,
+     "touches": {
+      "Thnu": [
+       {
+        "n": "Woody Marks",
+        "p": "RB",
+        "how": "named"
+       },
+       {
+        "n": "Jaylin Noel",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ],
+      "BROCKSTARxD": [
+       {
+        "n": "Xavier Hutchinson",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "How Vikings unlocked Hockenson even before Cousins arrived",
+     "url": "https://www.espn.com/nfl/story/_/id/50731339/vikings-tj-hockenson-kirk-cousins-free-agency",
+     "date": "2026-12-10",
+     "both": true,
+     "score": 15.0,
      "touches": {
       "BROCKSTARxD": [
        {
-        "n": "Jeremy McNichols",
-        "p": "RB",
+        "n": "Odell Beckham Jr.",
+        "p": "WR",
+        "how": "ripple"
+       },
+       {
+        "n": "Cody White",
+        "p": "WR",
         "how": "ripple"
        }
       ],
       "Thnu": [
        {
-        "n": "Brandon Aiyuk",
-        "p": "WR",
+        "n": "Aaron Jones Sr.",
+        "p": "RB",
+        "how": "ripple"
+       },
+       {
+        "n": "Kyler Murray",
+        "p": "QB",
         "how": "ripple"
        }
       ]
@@ -628,29 +680,13 @@
        }
       ]
      }
-    },
-    {
-     "headline": "Bengals' Taylor 'feels good' about QB Burrow, WR Higgins playing vs. Browns",
-     "url": "https://www.espn.com/nfl/story/_/id/50686423/bengals-taylor-feels-good-burrow-higgins-playing",
-     "date": "2026-12-04",
-     "both": false,
-     "score": 17.0,
-     "touches": {
-      "BROCKSTARxD": [
-       {
-        "n": "Andrei Iosivas",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
     }
    ]
   },
   {
    "a": "Wallner",
    "b": "YoungBuck04",
-   "a_win": 59.5,
+   "a_win": 59.7,
    "rec": {
     "Wallner": [
      6,
@@ -678,8 +714,8 @@
     ]
    },
    "proj": {
-    "Wallner": 131.69,
-    "YoungBuck04": 119.9
+    "Wallner": 132.2,
+    "YoungBuck04": 120.15
    },
    "h2h": {
     "Wallner": 1,
@@ -727,11 +763,11 @@
      }
     },
     {
-     "headline": "Testing shows Eagles QB Jalen Hurts' blood clots have decreased, agent says",
-     "url": "https://www.espn.com/nfl/story/_/id/50716959/agent-eagles-jalen-hurts-making-positive-progress-recovery",
-     "date": "2026-12-08",
+     "headline": "Sources: Jalen Hurts visits Eagles' facility again, takes part in some meetings",
+     "url": "https://www.espn.com/nfl/story/_/id/50735392/sources-jalen-hurts-visits-eagles-practice-facility",
+     "date": "2026-12-10",
      "both": true,
-     "score": 16.0,
+     "score": 14.0,
      "touches": {
       "Wallner": [
        {
@@ -755,37 +791,27 @@
      }
     },
     {
-     "headline": "Commanders' Dan Quinn: QB Jayden Daniels' MRI on ankle comes back clean",
-     "url": "https://www.espn.com/nfl/story/_/id/50716323/commanders-qb-daniels-mri-ankle-comes-back-clean",
-     "date": "2026-12-07",
+     "headline": "Raiders' Brock Bowers (ankle) expected to play vs. Chargers, Klint Kubiak says",
+     "url": "https://www.espn.com/nfl/story/_/id/50735695/raiders-brock-bowers-expected-play-vs-chargers-missing-games-ankle-injury",
+     "date": "2026-12-09",
      "both": true,
-     "score": 16.0,
+     "score": 14.0,
      "touches": {
       "Wallner": [
        {
-        "n": "Terry McLaurin",
+        "n": "Jack Bech",
         "p": "WR",
         "how": "ripple"
        },
        {
-        "n": "Treylon Burks",
+        "n": "Tre Tucker",
         "p": "WR",
         "how": "ripple"
        }
       ],
       "YoungBuck04": [
        {
-        "n": "Marcus Mariota",
-        "p": "QB",
-        "how": "ripple"
-       },
-       {
-        "n": "Stefon Diggs",
-        "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "Antonio Williams",
+        "n": "Jalen Nailor",
         "p": "WR",
         "how": "ripple"
        }
@@ -823,7 +849,7 @@
   {
    "a": "HillBillyWorm",
    "b": "triccster",
-   "a_win": 59.6,
+   "a_win": 58.7,
    "rec": {
     "HillBillyWorm": [
      8,
@@ -851,8 +877,8 @@
     ]
    },
    "proj": {
-    "HillBillyWorm": 142.16,
-    "triccster": 130.32
+    "HillBillyWorm": 141.22,
+    "triccster": 130.52
    },
    "h2h": {
     "HillBillyWorm": 1,
@@ -910,6 +936,29 @@
      }
     },
     {
+     "headline": "Texans place RB David Montgomery on injured reserve with foot injury",
+     "url": "https://www.espn.com/nfl/story/_/id/50733073/texans-place-rb-david-montgomery-ir-foot-injury",
+     "date": "2026-12-09",
+     "both": true,
+     "score": 17.0,
+     "touches": {
+      "HillBillyWorm": [
+       {
+        "n": "Jayden Higgins",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ],
+      "triccster": [
+       {
+        "n": "Dalton Schultz",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
      "headline": "Bengals' Taylor 'feels good' about QB Burrow, WR Higgins playing vs. Browns",
      "url": "https://www.espn.com/nfl/story/_/id/50686423/bengals-taylor-feels-good-burrow-higgins-playing",
      "date": "2026-12-04",
@@ -943,44 +992,11 @@
      }
     },
     {
-     "headline": "Falcons' Kevin Stefanski maps out QB plan for Michael Penix Jr., Daniel Jones",
-     "url": "https://www.espn.com/nfl/story/_/id/50667708/falcons-map-michael-penix-jr-daniel-jones-qb-plan",
-     "date": "2026-12-02",
+     "headline": "Falcons put QB Michael Penix (shoulder) on IR, possibly ending his season",
+     "url": "https://www.espn.com/nfl/story/_/id/50732418/falcons-place-qb-michael-penix-shoulder-ir",
+     "date": "2026-12-09",
      "both": true,
      "score": 16.5,
-     "touches": {
-      "triccster": [
-       {
-        "n": "Michael Penix Jr.",
-        "p": "QB",
-        "how": "named"
-       }
-      ],
-      "HillBillyWorm": [
-       {
-        "n": "Bijan Robinson",
-        "p": "RB",
-        "how": "ripple"
-       },
-       {
-        "n": "Brian Robinson Jr.",
-        "p": "RB",
-        "how": "ripple"
-       },
-       {
-        "n": "Jahan Dotson",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Falcons rule out Michael Penix Jr. (shoulder) for Week 14",
-     "url": "https://www.espn.com/nfl/story/_/id/50715286/falcons-rule-michael-penix-jr-shoulder-week-14",
-     "date": "2026-12-07",
-     "both": true,
-     "score": 16.0,
      "touches": {
       "triccster": [
        {
@@ -1014,6 +1030,6 @@
  "league_note": "",
  "byline": "",
  "note": "Win chances use each team's scoring this season, pulled toward last season while the sample is small.",
- "nfl_read_at": "2026-12-09T13:15+00:00",
+ "nfl_read_at": "2026-12-10T13:15+00:00",
  "nfl_note": "NFL headlines from ESPN that touch a player on either roster. A 'ripple' player was not in the headline; he plays on that NFL offence, so the story moves his value too."
 }

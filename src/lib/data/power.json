@@ -29,8 +29,8 @@
   {
    "h": "Colt45Johnson",
    "rank": 1,
-   "score": 2.164,
-   "ros": 173.96,
+   "score": 2.208,
+   "ros": 174.49,
    "ppg": 178.21,
    "allplay": 0.867,
    "ros_rank": 1,
@@ -43,8 +43,8 @@
   {
    "h": "butterygoop",
    "rank": 2,
-   "score": 1.377,
-   "ros": 149.67,
+   "score": 1.378,
+   "ros": 148.94,
    "ppg": 169.69,
    "allplay": 0.874,
    "ros_rank": 3,
@@ -57,8 +57,8 @@
   {
    "h": "HillBillyWorm",
    "rank": 3,
-   "score": 0.69,
-   "ros": 151.9,
+   "score": 0.641,
+   "ros": 149.39,
    "ppg": 136.96,
    "allplay": 0.573,
    "ros_rank": 2,
@@ -69,24 +69,10 @@
    "dyn_rank": 2
   },
   {
-   "h": "DMsourbeer",
-   "rank": 4,
-   "score": 0.166,
-   "ros": 142.62,
-   "ppg": 126.84,
-   "allplay": 0.448,
-   "ros_rank": 4,
-   "ppg_rank": 7,
-   "allplay_rank": 8,
-   "prev": 5,
-   "dyn": 8.05,
-   "dyn_rank": 7
-  },
-  {
    "h": "triccster",
-   "rank": 5,
-   "score": 0.108,
-   "ros": 132.39,
+   "rank": 4,
+   "score": 0.119,
+   "ros": 132.18,
    "ppg": 133.74,
    "allplay": 0.58,
    "ros_rank": 6,
@@ -98,9 +84,9 @@
   },
   {
    "h": "Wallner",
-   "rank": 6,
-   "score": 0.064,
-   "ros": 135.52,
+   "rank": 5,
+   "score": 0.093,
+   "ros": 135.91,
    "ppg": 130.29,
    "allplay": 0.497,
    "ros_rank": 5,
@@ -111,10 +97,24 @@
    "dyn_rank": 4
   },
   {
+   "h": "DMsourbeer",
+   "rank": 6,
+   "score": 0.076,
+   "ros": 138.72,
+   "ppg": 126.84,
+   "allplay": 0.448,
+   "ros_rank": 4,
+   "ppg_rank": 7,
+   "allplay_rank": 8,
+   "prev": 5,
+   "dyn": 8.05,
+   "dyn_rank": 7
+  },
+  {
    "h": "BROCKSTARxD",
    "rank": 7,
-   "score": -0.325,
-   "ros": 126.31,
+   "score": -0.342,
+   "ros": 125.16,
    "ppg": 123.76,
    "allplay": 0.455,
    "ros_rank": 7,
@@ -127,8 +127,8 @@
   {
    "h": "TuanonStan",
    "rank": 8,
-   "score": -0.411,
-   "ros": 119.23,
+   "score": -0.438,
+   "ros": 117.81,
    "ppg": 127.88,
    "allplay": 0.51,
    "ros_rank": 10,
@@ -141,11 +141,11 @@
   {
    "h": "YoungBuck04",
    "rank": 9,
-   "score": -0.649,
-   "ros": 123.22,
+   "score": -0.638,
+   "ros": 123.1,
    "ppg": 116.23,
    "allplay": 0.322,
-   "ros_rank": 8,
+   "ros_rank": 9,
    "ppg_rank": 9,
    "allplay_rank": 10,
    "prev": 9,
@@ -155,11 +155,11 @@
   {
    "h": "Thnu",
    "rank": 10,
-   "score": -0.91,
-   "ros": 120.26,
+   "score": -0.81,
+   "ros": 123.31,
    "ppg": 105.17,
    "allplay": 0.294,
-   "ros_rank": 9,
+   "ros_rank": 8,
    "ppg_rank": 11,
    "allplay_rank": 11,
    "prev": 11,
@@ -169,8 +169,8 @@
   {
    "h": "brettmn13",
    "rank": 11,
-   "score": -0.995,
-   "ros": 112.32,
+   "score": -0.991,
+   "ros": 112.06,
    "ppg": 111.57,
    "allplay": 0.343,
    "ros_rank": 11,
@@ -183,8 +183,8 @@
   {
    "h": "Jbird531",
    "rank": 12,
-   "score": -1.278,
-   "ros": 110.53,
+   "score": -1.297,
+   "ros": 109.48,
    "ppg": 102.3,
    "allplay": 0.238,
    "ros_rank": 12,
@@ -196,7 +196,7 @@
   }
  ],
  "source": "Sleeper weekly projections scored with this league's scoring",
- "generated": "2026-12-09",
+ "generated": "2026-12-10",
  "history": {
   "9": {
    "butterygoop": {
@@ -401,51 +401,51 @@
   "13": {
    "Colt45Johnson": {
     "rank": 1,
-    "score": 2.164
+    "score": 2.208
    },
    "butterygoop": {
     "rank": 2,
-    "score": 1.377
+    "score": 1.378
    },
    "HillBillyWorm": {
     "rank": 3,
-    "score": 0.69
-   },
-   "DMsourbeer": {
-    "rank": 4,
-    "score": 0.166
+    "score": 0.641
    },
    "triccster": {
-    "rank": 5,
-    "score": 0.108
+    "rank": 4,
+    "score": 0.119
    },
    "Wallner": {
+    "rank": 5,
+    "score": 0.093
+   },
+   "DMsourbeer": {
     "rank": 6,
-    "score": 0.064
+    "score": 0.076
    },
    "BROCKSTARxD": {
     "rank": 7,
-    "score": -0.325
+    "score": -0.342
    },
    "TuanonStan": {
     "rank": 8,
-    "score": -0.411
+    "score": -0.438
    },
    "YoungBuck04": {
     "rank": 9,
-    "score": -0.649
+    "score": -0.638
    },
    "Thnu": {
     "rank": 10,
-    "score": -0.91
+    "score": -0.81
    },
    "brettmn13": {
     "rank": 11,
-    "score": -0.995
+    "score": -0.991
    },
    "Jbird531": {
     "rank": 12,
-    "score": -1.278
+    "score": -1.297
    }
   }
  }
