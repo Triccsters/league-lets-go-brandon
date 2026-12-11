@@ -459,15 +459,15 @@
       ],
       [
        "@@DMsourbeer",
-       "76.2%",
+       "76.5%",
        "Likely",
-       "+58.0"
+       "+58.3"
       ],
       [
        "@@Wallner",
-       "23.8%",
+       "23.6%",
        "Fading",
-       "+0.2"
+       0.0
       ],
       [
        "@@BROCKSTARxD",
@@ -856,19 +856,19 @@
        "@@DMsourbeer",
        "QB",
        "RB, TE",
-       "QB 2 RB 10 WR 2 TE 10"
+       "QB 2 RB 11 WR 1 TE 10"
       ],
       [
        "@@HillBillyWorm",
        "QB, RB",
        "TE",
-       "QB 6 RB 3 WR 4 TE 9"
+       "QB 8 RB 3 WR 4 TE 9"
       ],
       [
        "@@Jbird531",
        "-",
        "RB, WR",
-       "QB 8 RB 11 WR 10 TE 7"
+       "QB 7 RB 10 WR 10 TE 7"
       ],
       [
        "@@Thnu",
@@ -890,27 +890,27 @@
       ],
       [
        "@@YoungBuck04",
-       "WR",
+       "-",
        "QB, RB",
-       "QB 12 RB 12 WR 3 TE 5"
+       "QB 12 RB 12 WR 3 TE 4"
       ],
       [
        "@@brettmn13",
        "QB, RB",
        "WR, TE",
-       "QB 7 RB 7 WR 11 TE 11"
+       "QB 6 RB 7 WR 11 TE 11"
       ],
       [
        "@@Colt45Johnson",
        "QB, WR, TE",
        "-",
-       "QB 5 RB 1 WR 1 TE 3"
+       "QB 5 RB 1 WR 2 TE 3"
       ],
       [
        "@@butterygoop",
        "QB, RB, WR",
        "-",
-       "QB 1 RB 5 WR 6 TE 4"
+       "QB 1 RB 5 WR 6 TE 5"
       ],
       [
        "@@triccster",
@@ -946,12 +946,6 @@
       [
        "@@Wallner",
        "WR/TE",
-       "@@brettmn13",
-       "QB/RB"
-      ],
-      [
-       "@@YoungBuck04",
-       "WR",
        "@@brettmn13",
        "QB/RB"
       ]
@@ -996,7 +990,7 @@
        "@@Colt45Johnson",
        "Kirk Cousins",
        "QB MIN",
-       17.1
+       17.0
       ],
       [
        "@@DMsourbeer",
@@ -1041,16 +1035,16 @@
        9.4
       ],
       [
-       "@@triccster",
-       "Dalton Schultz",
-       "TE HOU",
+       "@@brettmn13",
+       "Ollie Gordon II",
+       "RB MIA",
        9.3
       ],
       [
        "@@triccster",
-       "Audric Estime",
-       "RB NO",
-       9.0
+       "Dalton Schultz",
+       "TE HOU",
+       9.3
       ],
       [
        "@@Wallner",
@@ -1081,13 +1075,13 @@
       [
        1,
        "@@HillBillyWorm",
-       39.7,
+       39.6,
        "Justin Herbert, Sam Darnold, Pat Freiermuth"
       ],
       [
        2,
        "@@DMsourbeer",
-       36.8,
+       37.0,
        "Geno Smith, Spencer Rattler, Mason Taylor"
       ],
       [
@@ -1099,20 +1093,20 @@
       [
        4,
        "@@brettmn13",
-       28.0,
+       28.4,
        "Malik Willis, Ollie Gordon II, David Njoku"
       ],
       [
        5,
        "@@butterygoop",
-       28.0,
+       28.1,
        "Kyren Williams, Darren Waller, Khalil Shakir"
       ],
       [
        6,
        "@@YoungBuck04",
-       26.8,
-       "Mason Rudolph, Keenan Allen, Xavier Restrepo"
+       25.9,
+       "Mason Rudolph, Xavier Restrepo, Keenan Allen"
       ],
       [
        7,
@@ -1147,8 +1141,8 @@
       [
        12,
        "@@Thnu",
-       13.1,
-       "Tommy Tremble, Noah Fant, Tez Johnson"
+       13.6,
+       "Tommy Tremble, Noah Fant, Efton Chism III"
       ]
      ]
     },
@@ -1372,6 +1366,13 @@
      ],
      "rows": [
       [
+       "@@butterygoop",
+       2,
+       1,
+       27.3,
+       "Dynasty power"
+      ],
+      [
        "@@Colt45Johnson",
        1,
        3,
@@ -1380,16 +1381,9 @@
       ],
       [
        "@@HillBillyWorm",
-       2,
+       3,
        2,
        25.2,
-       "Dynasty power"
-      ],
-      [
-       "@@butterygoop",
-       3,
-       1,
-       27.3,
        "Dynasty power"
       ],
       [
@@ -1429,9 +1423,16 @@
       ],
       [
        "@@Thnu",
-       8,
+       9,
        11,
        26.9,
+       "Rebuild"
+      ],
+      [
+       "@@YoungBuck04",
+       8,
+       12,
+       27.5,
        "Rebuild"
       ],
       [
@@ -1439,13 +1440,6 @@
        12,
        9,
        24.1,
-       "Rebuild"
-      ],
-      [
-       "@@YoungBuck04",
-       9,
-       12,
-       27.5,
        "Rebuild"
       ],
       [
@@ -1570,13 +1564,13 @@
        "@@HillBillyWorm",
        4,
        4,
-       "Caleb Williams 18.4, Trevor Lawrence 17.5, Justin Herbert 15.8"
+       "Caleb Williams 17.6, Trevor Lawrence 17.5, Justin Herbert 15.8"
       ],
       [
        "@@Wallner",
        8,
        3,
-       "Joe Milton 15.4, Bo Nix 14.9, Anthony Richardson Sr. 14.3"
+       "Joe Milton 15.3, Bo Nix 15.0, Anthony Richardson Sr. 14.3"
       ],
       [
        "@@DMsourbeer",
@@ -1588,13 +1582,13 @@
        "@@brettmn13",
        7,
        2,
-       "Bryce Young 17.8, Jayden Daniels 17.2, Malik Willis 10.7"
+       "Bryce Young 17.9, Jayden Daniels 17.2, Malik Willis 10.5"
       ],
       [
        "@@Colt45Johnson",
        7,
        2,
-       "Joe Burrow 18.8, Kirk Cousins 17.1, Sam Howell 0.0"
+       "Joe Burrow 18.8, Kirk Cousins 17.0, Sam Howell 0.0"
       ],
       [
        "@@BROCKSTARxD",
@@ -1612,13 +1606,13 @@
        "@@YoungBuck04",
        6,
        2,
-       "Shedeur Sanders 12.9, Jacoby Brissett 12.7, Mason Rudolph 11.5"
+       "Shedeur Sanders 12.9, Jacoby Brissett 12.7, Mason Rudolph 11.6"
       ],
       [
        "@@Jbird531",
        6,
        1,
-       "Fernando Mendoza 17.6, J.J. McCarthy 12.1, Drake Maye 0.0"
+       "Fernando Mendoza 17.6, J.J. McCarthy 12.0, Drake Maye 0.0"
       ],
       [
        "@@TuanonStan",
@@ -1630,7 +1624,7 @@
        "@@triccster",
        5,
        1,
-       "Jared Goff 19.0, Michael Penix Jr. 0.0, Quinn Ewers 0.0"
+       "Jared Goff 19.2, Michael Penix Jr. 0.0, Quinn Ewers 0.0"
       ],
       [
        "@@Thnu",
@@ -1678,14 +1672,14 @@
        "Chuba Hubbard",
        27,
        1,
-       19.3
+       19.1
       ],
       [
        "@@butterygoop",
        "Saquon Barkley",
        29,
        2,
-       12.8
+       12.9
       ],
       [
        "@@butterygoop",
@@ -1755,7 +1749,7 @@
        "Travis Etienne Jr.",
        27,
        5,
-       10.0
+       9.9
       ]
      ]
     },
