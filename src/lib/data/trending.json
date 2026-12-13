@@ -6,213 +6,213 @@
    "n": "Sione Vaki",
    "p": "RB",
    "t": "DET",
-   "c": 4449263,
+   "c": 4523491,
    "h": "butterygoop"
   },
   {
    "n": "Pat Bryant",
    "p": "WR",
    "t": "DEN",
-   "c": 3406776,
+   "c": 3385944,
    "h": "Wallner"
   },
   {
    "n": "Cleveland Browns",
    "p": "DEF",
    "t": "CLE",
-   "c": 2739926,
+   "c": 2795233,
    "h": null
-  },
-  {
-   "n": "Emanuel Wilson",
-   "p": "RB",
-   "t": "SEA",
-   "c": 2458026,
-   "h": "BROCKSTARxD"
   },
   {
    "n": "Shedeur Sanders",
    "p": "QB",
    "t": "CLE",
-   "c": 1653432,
+   "c": 1653784,
    "h": "YoungBuck04"
   },
   {
-   "n": "Devin Singletary",
+   "n": "Emanuel Wilson",
    "p": "RB",
-   "t": "NYG",
-   "c": 1592217,
-   "h": "triccster"
+   "t": "SEA",
+   "c": 1637775,
+   "h": "BROCKSTARxD"
   },
   {
    "n": "Matt Gay",
    "p": "K",
    "t": "LV",
-   "c": 1334415,
+   "c": 1379620,
    "h": null
   },
   {
    "n": "Isiah Pacheco",
    "p": "RB",
    "t": "DET",
-   "c": 1190928,
+   "c": 1275896,
    "h": "DMsourbeer"
   },
   {
    "n": "Darren Waller",
    "p": "TE",
    "t": "CAR",
-   "c": 1177443,
+   "c": 1174077,
    "h": "butterygoop"
   },
   {
    "n": "Audric Estime",
    "p": "RB",
    "t": "NO",
-   "c": 1117719,
+   "c": 1140969,
    "h": "triccster"
   },
   {
    "n": "Fernando Mendoza",
    "p": "QB",
    "t": "LV",
-   "c": 1056000,
+   "c": 1100696,
    "h": "Jbird531"
   },
   {
    "n": "Las Vegas Raiders",
    "p": "DEF",
    "t": "LV",
-   "c": 941520,
+   "c": 987054,
    "h": null
   },
   {
-   "n": "AJ Barner",
-   "p": "TE",
-   "t": "SEA",
-   "c": 731262,
-   "h": "Colt45Johnson"
+   "n": "Raheim Sanders",
+   "p": "RB",
+   "t": "CLE",
+   "c": 980280,
+   "h": "TuanonStan"
   },
   {
    "n": "Dylan Sampson",
    "p": "RB",
    "t": "CLE",
-   "c": 615915,
+   "c": 811860,
    "h": "YoungBuck04"
-  },
-  {
-   "n": "Eli Raridon",
-   "p": "TE",
-   "t": "NE",
-   "c": 611877,
-   "h": "YoungBuck04"
-  }
- ],
- "drop": [
-  {
-   "n": "Jadarian Price",
-   "p": "RB",
-   "t": "SEA",
-   "c": 2140506,
-   "h": "HillBillyWorm"
-  },
-  {
-   "n": "Chris Rodriguez Jr.",
-   "p": "RB",
-   "t": "JAX",
-   "c": 1670589,
-   "h": "BROCKSTARxD"
   },
   {
    "n": "Devin Singletary",
    "p": "RB",
    "t": "NYG",
-   "c": 1645308,
+   "c": 651033,
    "h": "triccster"
+  },
+  {
+   "n": "AJ Barner",
+   "p": "TE",
+   "t": "SEA",
+   "c": 640740,
+   "h": "Colt45Johnson"
+  }
+ ],
+ "drop": [
+  {
+   "n": "Devin Singletary",
+   "p": "RB",
+   "t": "NYG",
+   "c": 1760778,
+   "h": "triccster"
+  },
+  {
+   "n": "Chris Rodriguez Jr.",
+   "p": "RB",
+   "t": "JAX",
+   "c": 1751094,
+   "h": "BROCKSTARxD"
   },
   {
    "n": "Sam Roush",
    "p": "TE",
    "t": "CHI",
-   "c": 1564626,
+   "c": 1593802,
    "h": "YoungBuck04"
-  },
-  {
-   "n": "Chimere Dike",
-   "p": "WR",
-   "t": "TEN",
-   "c": 1493541,
-   "h": "Jbird531"
   },
   {
    "n": "Washington Commanders",
    "p": "DEF",
    "t": "WAS",
-   "c": 1182083,
+   "c": 1194599,
    "h": null
+  },
+  {
+   "n": "Jadarian Price",
+   "p": "RB",
+   "t": "SEA",
+   "c": 1144161,
+   "h": "HillBillyWorm"
+  },
+  {
+   "n": "Chimere Dike",
+   "p": "WR",
+   "t": "TEN",
+   "c": 1049814,
+   "h": "Jbird531"
   },
   {
    "n": "David Montgomery",
    "p": "RB",
    "t": "HOU",
-   "c": 971424,
+   "c": 1016010,
    "h": "DMsourbeer"
   },
   {
    "n": "Sean Tucker",
    "p": "RB",
    "t": "TB",
-   "c": 970407,
+   "c": 965709,
    "h": "brettmn13"
-  },
-  {
-   "n": "Ryan Flournoy",
-   "p": "WR",
-   "t": "DAL",
-   "c": 651552,
-   "h": "triccster"
   },
   {
    "n": "Brandon Aubrey",
    "p": "K",
    "t": "DAL",
-   "c": 623777,
+   "c": 648326,
    "h": null
   },
   {
    "n": "Malachi Fields",
    "p": "WR",
    "t": "NYG",
-   "c": 622070,
+   "c": 644105,
    "h": "BROCKSTARxD"
+  },
+  {
+   "n": "Ryan Flournoy",
+   "p": "WR",
+   "t": "DAL",
+   "c": 638256,
+   "h": "triccster"
   },
   {
    "n": "Brandon McManus",
    "p": "K",
    "t": "LAR",
-   "c": 608528,
+   "c": 621120,
    "h": null
-  },
-  {
-   "n": "Alvin Kamara",
-   "p": "RB",
-   "t": "NO",
-   "c": 600432,
-   "h": "YoungBuck04"
   },
   {
    "n": "Jordyn Tyson",
    "p": "WR",
    "t": "NO",
-   "c": 572736,
+   "c": 587864,
    "h": "Wallner"
   },
   {
-   "n": "Romeo Doubs",
-   "p": "WR",
-   "t": "NE",
-   "c": 537536,
-   "h": "brettmn13"
+   "n": "Alvin Kamara",
+   "p": "RB",
+   "t": "NO",
+   "c": 577848,
+   "h": "YoungBuck04"
+  },
+  {
+   "n": "Tampa Bay Buccaneers",
+   "p": "DEF",
+   "t": "TB",
+   "c": 498440,
+   "h": null
   }
  ]
 }

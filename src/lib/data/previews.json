@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T13:15:34+00:00",
+ "generated": "2026-12-13T13:15:27+00:00",
  "season": 2026,
  "week": 14,
  "playoff": false,
@@ -7,7 +7,7 @@
   {
    "a": "Jbird531",
    "b": "Colt45Johnson",
-   "a_win": 10.2,
+   "a_win": 10.4,
    "rec": {
     "Jbird531": [
      2,
@@ -35,8 +35,8 @@
     ]
    },
    "proj": {
-    "Jbird531": 107.52,
-    "Colt45Johnson": 169.7
+    "Jbird531": 107.74,
+    "Colt45Johnson": 169.24
    },
    "h2h": {
     "Jbird531": 0,
@@ -64,11 +64,39 @@
    ],
    "nfl": [
     {
+     "headline": "Sources: Bears RB D'Andre Swift likely out vs. Dolphins",
+     "url": "https://www.espn.com/nfl/story/_/id/50768633/bears-rb-dandre-swift-likely-vs-dolphins-sources-say",
+     "date": "2026-12-13",
+     "both": true,
+     "score": 17.0,
+     "touches": {
+      "Jbird531": [
+       {
+        "n": "Kyle Monangai",
+        "p": "RB",
+        "how": "named"
+       },
+       {
+        "n": "Colston Loveland",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ],
+      "Colt45Johnson": [
+       {
+        "n": "Rome Odunze",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
      "headline": "Giants' Malik Nabers denies mocking or yelling at J.J. McCarthy on Sunday",
      "url": "https://www.espn.com/nfl/story/_/id/50745368/giants-malik-nabers-denies-mocking-jj-mccarthy-sunday",
      "date": "2026-12-11",
      "both": true,
-     "score": 18.0,
+     "score": 16.0,
      "touches": {
       "Colt45Johnson": [
        {
@@ -82,34 +110,6 @@
         "n": "J.J. McCarthy",
         "p": "QB",
         "how": "named"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Bears RB D'Andre Swift questionable, CB Kyler Gordon set to play vs. Dolphins",
-     "url": "https://www.espn.com/nfl/story/_/id/50754421/bears-list-dandre-swift-questionable-vs-dolphins",
-     "date": "2026-12-11",
-     "both": true,
-     "score": 16.5,
-     "touches": {
-      "Jbird531": [
-       {
-        "n": "Colston Loveland",
-        "p": "TE",
-        "how": "named"
-       },
-       {
-        "n": "Kyle Monangai",
-        "p": "RB",
-        "how": "named"
-       }
-      ],
-      "Colt45Johnson": [
-       {
-        "n": "Rome Odunze",
-        "p": "WR",
-        "how": "ripple"
        }
       ]
      }
@@ -138,43 +138,16 @@
      }
     },
     {
-     "headline": "Chargers' Shane Day working with Justin Herbert on footwork, comfortability",
-     "url": "https://www.espn.com/nfl/story/_/id/50746416/interim-chargers-oc-shane-day-working-justin-herbert",
-     "date": "2026-12-11",
-     "both": true,
-     "score": 14.0,
+     "headline": "Jaguars rule out Parker Washington; J.K. Dobbins to play",
+     "url": "https://www.espn.com/nfl/story/_/id/50763453/jaguars-rule-parker-washington-jk-dobbins-play",
+     "date": "2026-12-12",
+     "both": false,
+     "score": 21.0,
      "touches": {
       "Jbird531": [
        {
-        "n": "Quentin Johnston",
+        "n": "Josh Cameron",
         "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "Tre' Harris",
-        "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "Kimani Vidal",
-        "p": "RB",
-        "how": "ripple"
-       },
-       {
-        "n": "Omarion Hampton",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ],
-      "Colt45Johnson": [
-       {
-        "n": "Trey Lance",
-        "p": "QB",
-        "how": "ripple"
-       },
-       {
-        "n": "Keaton Mitchell",
-        "p": "RB",
         "how": "ripple"
        }
       ]
@@ -213,8 +186,8 @@
     ]
    },
    "proj": {
-    "brettmn13": 112.69,
-    "butterygoop": 155.69
+    "brettmn13": 112.56,
+    "butterygoop": 155.61
    },
    "h2h": {
     "brettmn13": 2,
@@ -242,11 +215,11 @@
    ],
    "nfl": [
     {
-     "headline": "Bears RB D'Andre Swift questionable, CB Kyler Gordon set to play vs. Dolphins",
-     "url": "https://www.espn.com/nfl/story/_/id/50754421/bears-list-dandre-swift-questionable-vs-dolphins",
-     "date": "2026-12-11",
+     "headline": "Sources: Bears RB D'Andre Swift likely out vs. Dolphins",
+     "url": "https://www.espn.com/nfl/story/_/id/50768633/bears-rb-dandre-swift-likely-vs-dolphins-sources-say",
+     "date": "2026-12-13",
      "both": true,
-     "score": 16.5,
+     "score": 17.0,
      "touches": {
       "brettmn13": [
        {
@@ -298,22 +271,15 @@
      }
     },
     {
-     "headline": "Chargers' Shane Day working with Justin Herbert on footwork, comfortability",
-     "url": "https://www.espn.com/nfl/story/_/id/50746416/interim-chargers-oc-shane-day-working-justin-herbert",
+     "headline": "Browns rule out Quinshon Judkins (concussion) vs. Falcons",
+     "url": "https://www.espn.com/nfl/story/_/id/50753617/browns-rule-quinshon-judkins-concussion-vs-falcons",
      "date": "2026-12-11",
-     "both": true,
-     "score": 14.0,
+     "both": false,
+     "score": 18.0,
      "touches": {
-      "brettmn13": [
-       {
-        "n": "David Njoku",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ],
       "butterygoop": [
        {
-        "n": "DJ Uiagalelei",
+        "n": "Dillon Gabriel",
         "p": "QB",
         "how": "ripple"
        }
@@ -321,38 +287,21 @@
      }
     },
     {
-     "headline": "Miami Dolphins eager for return of quarterback Malik Willis",
-     "url": "https://www.espn.com/nfl/story/_/id/50746403/dolphins-qb-malik-willis-return-2027-draft",
-     "date": "2026-12-11",
-     "both": true,
-     "score": 14.0,
+     "headline": "Sources: Rams QB Matthew Stafford dealing with UCL sprain",
+     "url": "https://www.espn.com/nfl/story/_/id/50768782/rams-matthew-stafford-dealing-ucl-sprain-sources-say",
+     "date": "2026-12-13",
+     "both": false,
+     "score": 16.0,
      "touches": {
-      "brettmn13": [
-       {
-        "n": "Malik Willis",
-        "p": "QB",
-        "how": "named"
-       },
-       {
-        "n": "Ollie Gordon II",
-        "p": "RB",
-        "how": "ripple"
-       },
-       {
-        "n": "Kaytron Allen",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ],
       "butterygoop": [
        {
-        "n": "Kevin Coleman Jr.",
-        "p": "WR",
+        "n": "Kyren Williams",
+        "p": "RB",
         "how": "ripple"
        },
        {
-        "n": "Jalen Tolbert",
-        "p": "WR",
+        "n": "Blake Corum",
+        "p": "RB",
         "how": "ripple"
        }
       ]
@@ -391,8 +340,8 @@
     ]
    },
    "proj": {
-    "TuanonStan": 120.29,
-    "DMsourbeer": 132.94
+    "TuanonStan": 120.59,
+    "DMsourbeer": 133.17
    },
    "h2h": {
     "TuanonStan": 3,
@@ -416,6 +365,72 @@
     "Revenge game: {DMsourbeer} lost in week 3"
    ],
    "nfl": [
+    {
+     "headline": "Sources: Rams QB Matthew Stafford dealing with UCL sprain",
+     "url": "https://www.espn.com/nfl/story/_/id/50768782/rams-matthew-stafford-dealing-ucl-sprain-sources-say",
+     "date": "2026-12-13",
+     "both": true,
+     "score": 16.0,
+     "touches": {
+      "TuanonStan": [
+       {
+        "n": "Matthew Stafford",
+        "p": "QB",
+        "how": "named"
+       },
+       {
+        "n": "Ty Simpson",
+        "p": "QB",
+        "how": "ripple"
+       },
+       {
+        "n": "Max Klare",
+        "p": "TE",
+        "how": "ripple"
+       },
+       {
+        "n": "Puka Nacua",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ],
+      "DMsourbeer": [
+       {
+        "n": "Konata Mumpfield",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Isiah Pacheco set to make Lions debut; OT Penei Sewell on IR",
+     "url": "https://www.espn.com/nfl/story/_/id/50764510/isiah-pacheco-set-make-lions-debut-ot-penei-sewell-ir",
+     "date": "2026-12-12",
+     "both": true,
+     "score": 16.0,
+     "touches": {
+      "DMsourbeer": [
+       {
+        "n": "Isiah Pacheco",
+        "p": "RB",
+        "how": "named"
+       },
+       {
+        "n": "Amon-Ra St. Brown",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ],
+      "TuanonStan": [
+       {
+        "n": "Isaac TeSlaa",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
     {
      "headline": "Lions RB Jahmyr Gibbs (ankle) returns to practice, feels 'really good'",
      "url": "https://www.espn.com/nfl/story/_/id/50754623/lions-rb-jahmyr-gibbs-returns-practice-feels-really-good",
@@ -445,11 +460,11 @@
      }
     },
     {
-     "headline": "Falcons QB Michael Penix says he has Grade 2 AC joint sprain",
-     "url": "https://www.espn.com/nfl/story/_/id/50744882/falcons-michael-penix-says-grade-2-ac-joint-sprain",
-     "date": "2026-12-10",
+     "headline": "Falcons put QB Michael Penix (shoulder) on IR, possibly ending his season",
+     "url": "https://www.espn.com/nfl/story/_/id/50732418/falcons-place-qb-michael-penix-shoulder-ir",
+     "date": "2026-12-09",
      "both": true,
-     "score": 16.0,
+     "score": 14.5,
      "touches": {
       "TuanonStan": [
        {
@@ -466,69 +481,13 @@
        }
       ]
      }
-    },
-    {
-     "headline": "With hamstring 'great,' Bengals' Tee Higgins expecting to return vs. Chiefs",
-     "url": "https://www.espn.com/nfl/story/_/id/50745437/bengals-tee-higgins-hamstring-expects-face-chiefs",
-     "date": "2026-12-10",
-     "both": true,
-     "score": 16.0,
-     "touches": {
-      "TuanonStan": [
-       {
-        "n": "Samaje Perine",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ],
-      "DMsourbeer": [
-       {
-        "n": "Mike Gesicki",
-        "p": "TE",
-        "how": "ripple"
-       },
-       {
-        "n": "Jack Endries",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Lions keeping TE Sam LaPorta with 4-year, $76M extension",
-     "url": "https://www.espn.com/nfl/story/_/id/50754728/lions-te-sam-laporta-reach-4-year-76m-extension",
-     "date": "2026-12-11",
-     "both": true,
-     "score": 14.0,
-     "touches": {
-      "TuanonStan": [
-       {
-        "n": "Isaac TeSlaa",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ],
-      "DMsourbeer": [
-       {
-        "n": "Amon-Ra St. Brown",
-        "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "Isiah Pacheco",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ]
-     }
     }
    ]
   },
   {
    "a": "BROCKSTARxD",
    "b": "Thnu",
-   "a_win": 57.1,
+   "a_win": 57.5,
    "rec": {
     "BROCKSTARxD": [
      5,
@@ -557,7 +516,7 @@
    },
    "proj": {
     "BROCKSTARxD": 124.56,
-    "Thnu": 115.83
+    "Thnu": 115.36
    },
    "h2h": {
     "BROCKSTARxD": 0,
@@ -582,11 +541,57 @@
    ],
    "nfl": [
     {
+     "headline": "Sources: Rams QB Matthew Stafford dealing with UCL sprain",
+     "url": "https://www.espn.com/nfl/story/_/id/50768782/rams-matthew-stafford-dealing-ucl-sprain-sources-say",
+     "date": "2026-12-13",
+     "both": true,
+     "score": 16.0,
+     "touches": {
+      "BROCKSTARxD": [
+       {
+        "n": "Terrance Ferguson",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ],
+      "Thnu": [
+       {
+        "n": "Davante Adams",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Commanders WR Brandon Aiyuk not activated ahead of Texans game",
+     "url": "https://www.espn.com/nfl/story/_/id/50760711/brandon-aiyuk-activated-vs-texans-sources-say",
+     "date": "2026-12-12",
+     "both": true,
+     "score": 16.0,
+     "touches": {
+      "Thnu": [
+       {
+        "n": "Brandon Aiyuk",
+        "p": "WR",
+        "how": "named"
+       }
+      ],
+      "BROCKSTARxD": [
+       {
+        "n": "Jeremy McNichols",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
      "headline": "Giants' Malik Nabers denies mocking or yelling at J.J. McCarthy on Sunday",
      "url": "https://www.espn.com/nfl/story/_/id/50745368/giants-malik-nabers-denies-mocking-jj-mccarthy-sunday",
      "date": "2026-12-11",
      "both": true,
-     "score": 18.0,
+     "score": 16.0,
      "touches": {
       "BROCKSTARxD": [
        {
@@ -603,29 +608,6 @@
       "Thnu": [
        {
         "n": "Darnell Mooney",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Commanders QB Jayden Daniels says ankle 'feels good,' he'll have no limitations",
-     "url": "https://www.espn.com/nfl/story/_/id/50744979/commanders-qb-jayden-daniels-says-ankle-feels-good",
-     "date": "2026-12-10",
-     "both": true,
-     "score": 16.0,
-     "touches": {
-      "BROCKSTARxD": [
-       {
-        "n": "Jeremy McNichols",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ],
-      "Thnu": [
-       {
-        "n": "Brandon Aiyuk",
         "p": "WR",
         "how": "ripple"
        }
@@ -659,46 +641,13 @@
        }
       ]
      }
-    },
-    {
-     "headline": "Vikings overcome Cousins' 3 turnovers to squeak past Patriots",
-     "url": "https://www.espn.com/nfl/story/_/id/50749665/vikings-overcome-cousins-3-turnovers-squeak-patriots",
-     "date": "2026-12-11",
-     "both": true,
-     "score": 14.0,
-     "touches": {
-      "BROCKSTARxD": [
-       {
-        "n": "Odell Beckham Jr.",
-        "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "Cody White",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ],
-      "Thnu": [
-       {
-        "n": "Aaron Jones Sr.",
-        "p": "RB",
-        "how": "ripple"
-       },
-       {
-        "n": "Kyler Murray",
-        "p": "QB",
-        "how": "ripple"
-       }
-      ]
-     }
     }
    ]
   },
   {
    "a": "Wallner",
    "b": "YoungBuck04",
-   "a_win": 58.3,
+   "a_win": 57.7,
    "rec": {
     "Wallner": [
      6,
@@ -726,8 +675,8 @@
     ]
    },
    "proj": {
-    "Wallner": 132.12,
-    "YoungBuck04": 121.89
+    "Wallner": 131.17,
+    "YoungBuck04": 121.7
    },
    "h2h": {
     "Wallner": 1,
@@ -752,32 +701,37 @@
    ],
    "nfl": [
     {
-     "headline": "With hamstring 'great,' Bengals' Tee Higgins expecting to return vs. Chiefs",
-     "url": "https://www.espn.com/nfl/story/_/id/50745437/bengals-tee-higgins-hamstring-expects-face-chiefs",
-     "date": "2026-12-10",
+     "headline": "Sources: Rams QB Matthew Stafford dealing with UCL sprain",
+     "url": "https://www.espn.com/nfl/story/_/id/50768782/rams-matthew-stafford-dealing-ucl-sprain-sources-say",
+     "date": "2026-12-13",
      "both": true,
      "score": 16.0,
      "touches": {
       "Wallner": [
        {
-        "n": "Chase Brown",
-        "p": "RB",
+        "n": "Colby Parkinson",
+        "p": "TE",
+        "how": "ripple"
+       },
+       {
+        "n": "Stetson Bennett IV",
+        "p": "QB",
         "how": "ripple"
        }
       ],
       "YoungBuck04": [
        {
-        "n": "Dohnte Meyers",
-        "p": "WR",
+        "n": "Tyler Higbee",
+        "p": "TE",
         "how": "ripple"
        }
       ]
      }
     },
     {
-     "headline": "Commanders QB Jayden Daniels says ankle 'feels good,' he'll have no limitations",
-     "url": "https://www.espn.com/nfl/story/_/id/50744979/commanders-qb-jayden-daniels-says-ankle-feels-good",
-     "date": "2026-12-10",
+     "headline": "Commanders WR Brandon Aiyuk not activated ahead of Texans game",
+     "url": "https://www.espn.com/nfl/story/_/id/50760711/brandon-aiyuk-activated-vs-texans-sources-say",
+     "date": "2026-12-12",
      "both": true,
      "score": 16.0,
      "touches": {
@@ -836,21 +790,23 @@
      }
     },
     {
-     "headline": "Browns rule out Quinshon Judkins (concussion) vs. Falcons",
-     "url": "https://www.espn.com/nfl/story/_/id/50753617/browns-rule-quinshon-judkins-concussion-vs-falcons",
-     "date": "2026-12-11",
-     "both": false,
-     "score": 18.0,
+     "headline": "With hamstring 'great,' Bengals' Tee Higgins expecting to return vs. Chiefs",
+     "url": "https://www.espn.com/nfl/story/_/id/50745437/bengals-tee-higgins-hamstring-expects-face-chiefs",
+     "date": "2026-12-10",
+     "both": true,
+     "score": 14.0,
      "touches": {
+      "Wallner": [
+       {
+        "n": "Chase Brown",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ],
       "YoungBuck04": [
        {
-        "n": "Dylan Sampson",
-        "p": "RB",
-        "how": "named"
-       },
-       {
-        "n": "Shedeur Sanders",
-        "p": "QB",
+        "n": "Dohnte Meyers",
+        "p": "WR",
         "how": "ripple"
        }
       ]
@@ -889,8 +845,8 @@
     ]
    },
    "proj": {
-    "HillBillyWorm": 141.44,
-    "triccster": 131.38
+    "HillBillyWorm": 142.23,
+    "triccster": 132.11
    },
    "h2h": {
     "HillBillyWorm": 1,
@@ -914,6 +870,49 @@
     "Revenge game: {triccster} lost in week 3"
    ],
    "nfl": [
+    {
+     "headline": "Jaguars rule out Parker Washington; J.K. Dobbins to play",
+     "url": "https://www.espn.com/nfl/story/_/id/50763453/jaguars-rule-parker-washington-jk-dobbins-play",
+     "date": "2026-12-12",
+     "both": true,
+     "score": 21.0,
+     "touches": {
+      "HillBillyWorm": [
+       {
+        "n": "Bhayshul Tuten",
+        "p": "RB",
+        "how": "named"
+       },
+       {
+        "n": "Brian Thomas Jr.",
+        "p": "WR",
+        "how": "ripple"
+       },
+       {
+        "n": "Trevor Lawrence",
+        "p": "QB",
+        "how": "ripple"
+       },
+       {
+        "n": "Brenton Strange",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ],
+      "triccster": [
+       {
+        "n": "Quinn Ewers",
+        "p": "QB",
+        "how": "ripple"
+       },
+       {
+        "n": "Jakobi Meyers",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
     {
      "headline": "Browns rule out Quinshon Judkins (concussion) vs. Falcons",
      "url": "https://www.espn.com/nfl/story/_/id/50753617/browns-rule-quinshon-judkins-concussion-vs-falcons",
@@ -942,7 +941,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50724796/broncos-young-players-bryant-coleman-harvey-playoff-run",
      "date": "2026-12-09",
      "both": true,
-     "score": 16.5,
+     "score": 15.5,
      "touches": {
       "triccster": [
        {
@@ -971,66 +970,23 @@
      }
     },
     {
-     "headline": "Falcons QB Michael Penix says he has Grade 2 AC joint sprain",
-     "url": "https://www.espn.com/nfl/story/_/id/50744882/falcons-michael-penix-says-grade-2-ac-joint-sprain",
-     "date": "2026-12-10",
+     "headline": "Texans place RB David Montgomery on injured reserve with foot injury",
+     "url": "https://www.espn.com/nfl/story/_/id/50733073/texans-place-rb-david-montgomery-ir-foot-injury",
+     "date": "2026-12-09",
      "both": true,
-     "score": 16.0,
-     "touches": {
-      "triccster": [
-       {
-        "n": "Michael Penix Jr.",
-        "p": "QB",
-        "how": "named"
-       }
-      ],
-      "HillBillyWorm": [
-       {
-        "n": "Bijan Robinson",
-        "p": "RB",
-        "how": "ripple"
-       },
-       {
-        "n": "Brian Robinson Jr.",
-        "p": "RB",
-        "how": "ripple"
-       },
-       {
-        "n": "Jahan Dotson",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "With hamstring 'great,' Bengals' Tee Higgins expecting to return vs. Chiefs",
-     "url": "https://www.espn.com/nfl/story/_/id/50745437/bengals-tee-higgins-hamstring-expects-face-chiefs",
-     "date": "2026-12-10",
-     "both": true,
-     "score": 16.0,
+     "score": 15.0,
      "touches": {
       "HillBillyWorm": [
        {
-        "n": "Tee Higgins",
-        "p": "WR",
-        "how": "named"
-       },
-       {
-        "n": "Colbie Young",
+        "n": "Jayden Higgins",
         "p": "WR",
         "how": "ripple"
        }
       ],
       "triccster": [
        {
-        "n": "Erick All Jr.",
+        "n": "Dalton Schultz",
         "p": "TE",
-        "how": "ripple"
-       },
-       {
-        "n": "Ja'Marr Chase",
-        "p": "WR",
         "how": "ripple"
        }
       ]
@@ -1042,6 +998,6 @@
  "league_note": "",
  "byline": "",
  "note": "Win chances use each team's scoring this season, pulled toward last season while the sample is small.",
- "nfl_read_at": "2026-12-12T13:15+00:00",
+ "nfl_read_at": "2026-12-13T13:15+00:00",
  "nfl_note": "NFL headlines from ESPN that touch a player on either roster. A 'ripple' player was not in the headline; he plays on that NFL offence, so the story moves his value too."
 }
