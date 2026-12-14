@@ -43,7 +43,7 @@
   {
    "h": "butterygoop",
    "rank": 2,
-   "score": 1.552,
+   "score": 1.553,
    "ros": 154.55,
    "ppg": 169.69,
    "allplay": 0.874,
@@ -58,7 +58,7 @@
    "h": "HillBillyWorm",
    "rank": 3,
    "score": 0.766,
-   "ros": 153.38,
+   "ros": 153.39,
    "ppg": 136.96,
    "allplay": 0.573,
    "ros_rank": 3,
@@ -85,8 +85,8 @@
   {
    "h": "triccster",
    "rank": 5,
-   "score": 0.285,
-   "ros": 139.31,
+   "score": 0.286,
+   "ros": 139.33,
    "ppg": 133.74,
    "allplay": 0.58,
    "ros_rank": 5,
@@ -99,7 +99,7 @@
   {
    "h": "Wallner",
    "rank": 6,
-   "score": 0.016,
+   "score": 0.015,
    "ros": 134.94,
    "ppg": 130.29,
    "allplay": 0.497,
@@ -113,7 +113,7 @@
   {
    "h": "BROCKSTARxD",
    "rank": 7,
-   "score": -0.375,
+   "score": -0.376,
    "ros": 126.71,
    "ppg": 123.76,
    "allplay": 0.455,
@@ -169,8 +169,8 @@
   {
    "h": "Jbird531",
    "rank": 11,
-   "score": -1.175,
-   "ros": 117.58,
+   "score": -1.176,
+   "ros": 117.59,
    "ppg": 102.3,
    "allplay": 0.238,
    "ros_rank": 11,
@@ -183,8 +183,8 @@
   {
    "h": "brettmn13",
    "rank": 12,
-   "score": -1.27,
-   "ros": 107.23,
+   "score": -1.268,
+   "ros": 107.3,
    "ppg": 111.57,
    "allplay": 0.343,
    "ros_rank": 12,
@@ -405,7 +405,7 @@
    },
    "butterygoop": {
     "rank": 2,
-    "score": 1.552
+    "score": 1.553
    },
    "HillBillyWorm": {
     "rank": 3,
@@ -417,15 +417,15 @@
    },
    "triccster": {
     "rank": 5,
-    "score": 0.285
+    "score": 0.286
    },
    "Wallner": {
     "rank": 6,
-    "score": 0.016
+    "score": 0.015
    },
    "BROCKSTARxD": {
     "rank": 7,
-    "score": -0.375
+    "score": -0.376
    },
    "TuanonStan": {
     "rank": 8,
@@ -441,11 +441,11 @@
    },
    "Jbird531": {
     "rank": 11,
-    "score": -1.175
+    "score": -1.176
    },
    "brettmn13": {
     "rank": 12,
-    "score": -1.27
+    "score": -1.268
    }
   }
  }

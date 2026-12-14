@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T13:15:38+00:00",
+ "generated": "2026-12-14T17:53:19+00:00",
  "season": 2026,
  "week": 14,
  "playoff": false,
@@ -36,7 +36,7 @@
    },
    "proj": {
     "Jbird531": 110.63,
-    "Colt45Johnson": 162.02
+    "Colt45Johnson": 162.01
    },
    "h2h": {
     "Jbird531": 0,
@@ -63,34 +63,6 @@
     "Upset watch: {Jbird531} is the underdog"
    ],
    "nfl": [
-    {
-     "headline": "Bears RB D'Andre Swift questionable, CB Kyler Gordon set to play vs. Dolphins",
-     "url": "https://www.espn.com/nfl/story/_/id/50754421/bears-list-dandre-swift-questionable-vs-dolphins",
-     "date": "2026-12-12",
-     "both": true,
-     "score": 16.5,
-     "touches": {
-      "Jbird531": [
-       {
-        "n": "Colston Loveland",
-        "p": "TE",
-        "how": "named"
-       },
-       {
-        "n": "Kyle Monangai",
-        "p": "RB",
-        "how": "named"
-       }
-      ],
-      "Colt45Johnson": [
-       {
-        "n": "Rome Odunze",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
     {
      "headline": "QB Justin Herbert has best game of season in Chargers' rout of Raiders",
      "url": "https://www.espn.com/nfl/story/_/id/50777048/justin-herbert-best-game-season-chargers-rout-raiders",
@@ -184,6 +156,22 @@
        }
       ]
      }
+    },
+    {
+     "headline": "Jaguars rule out Parker Washington; J.K. Dobbins to play",
+     "url": "https://www.espn.com/nfl/story/_/id/50763453/jaguars-rule-parker-washington-jk-dobbins-play",
+     "date": "2026-12-12",
+     "both": false,
+     "score": 21.0,
+     "touches": {
+      "Jbird531": [
+       {
+        "n": "Josh Cameron",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
     }
    ]
   },
@@ -218,8 +206,8 @@
     ]
    },
    "proj": {
-    "brettmn13": 109.3,
-    "butterygoop": 157.32
+    "brettmn13": 109.33,
+    "butterygoop": 157.31
    },
    "h2h": {
     "brettmn13": 2,
@@ -246,34 +234,6 @@
     "Upset watch: {brettmn13} is the underdog"
    ],
    "nfl": [
-    {
-     "headline": "Bears RB D'Andre Swift questionable, CB Kyler Gordon set to play vs. Dolphins",
-     "url": "https://www.espn.com/nfl/story/_/id/50754421/bears-list-dandre-swift-questionable-vs-dolphins",
-     "date": "2026-12-12",
-     "both": true,
-     "score": 16.5,
-     "touches": {
-      "brettmn13": [
-       {
-        "n": "D'Andre Swift",
-        "p": "RB",
-        "how": "named"
-       },
-       {
-        "n": "Dameon Pierce",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ],
-      "butterygoop": [
-       {
-        "n": "Cole Kmet",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
     {
      "headline": "'Nothing wrong with Josh Allen': Bills QB leads comeback win over Packers",
      "url": "https://www.espn.com/nfl/story/_/id/50777875/bills-qb-josh-allen-leads-comeback-win-packers",
@@ -352,6 +312,27 @@
        }
       ]
      }
+    },
+    {
+     "headline": "Lions star RB Jahmyr Gibbs inactive against Titans due to ankle injury",
+     "url": "https://www.espn.com/nfl/story/_/id/50768632/lions-rb-jahmyr-gibbs-ankle-unlikely-play-sources-say",
+     "date": "2026-12-13",
+     "both": false,
+     "score": 17.0,
+     "touches": {
+      "butterygoop": [
+       {
+        "n": "Sione Vaki",
+        "p": "RB",
+        "how": "named"
+       },
+       {
+        "n": "Sam LaPorta",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ]
+     }
     }
    ]
   },
@@ -386,7 +367,7 @@
     ]
    },
    "proj": {
-    "TuanonStan": 120.99,
+    "TuanonStan": 120.98,
     "DMsourbeer": 136.81
    },
    "h2h": {
@@ -561,8 +542,8 @@
     ]
    },
    "proj": {
-    "BROCKSTARxD": 124.24,
-    "Thnu": 117.11
+    "BROCKSTARxD": 124.23,
+    "Thnu": 117.1
    },
    "h2h": {
     "BROCKSTARxD": 0,
@@ -731,7 +712,7 @@
     ]
    },
    "proj": {
-    "Wallner": 130.8,
+    "Wallner": 130.79,
     "YoungBuck04": 121.36
    },
    "h2h": {
@@ -895,7 +876,7 @@
    },
    "proj": {
     "HillBillyWorm": 142.3,
-    "triccster": 133.17
+    "triccster": 133.18
    },
    "h2h": {
     "HillBillyWorm": 1,
@@ -1052,6 +1033,6 @@
  "league_note": "",
  "byline": "",
  "note": "Win chances use each team's scoring this season, pulled toward last season while the sample is small.",
- "nfl_read_at": "2026-12-14T13:15+00:00",
+ "nfl_read_at": "2026-12-14T17:53+00:00",
  "nfl_note": "NFL headlines from ESPN that touch a player on either roster. A 'ripple' player was not in the headline; he plays on that NFL offence, so the story moves his value too."
 }
