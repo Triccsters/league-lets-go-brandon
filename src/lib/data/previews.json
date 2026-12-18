@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T13:15:31+00:00",
+ "generated": "2026-12-18T13:15:31+00:00",
  "season": 2026,
  "week": 15,
  "playoff": true,
@@ -7,7 +7,7 @@
   {
    "a": "TuanonStan",
    "b": "triccster",
-   "a_win": 45.7,
+   "a_win": 43.6,
    "rec": {
     "TuanonStan": [
      8,
@@ -35,8 +35,8 @@
     ]
    },
    "proj": {
-    "TuanonStan": 122.18,
-    "triccster": 127.39
+    "TuanonStan": 121.97,
+    "triccster": 129.76
    },
    "h2h": {
     "TuanonStan": 2,
@@ -61,6 +61,52 @@
    ],
    "nfl": [
     {
+     "headline": "Cardinals to again start Kedon Slovis at QB, with Carson Beck as his backup",
+     "url": "https://www.espn.com/nfl/story/_/id/50801827/cardinals-again-start-kedon-slovis-qb",
+     "date": "2026-12-16",
+     "both": true,
+     "score": 21.0,
+     "touches": {
+      "triccster": [
+       {
+        "n": "Kedon Slovis",
+        "p": "QB",
+        "how": "named"
+       }
+      ],
+      "TuanonStan": [
+       {
+        "n": "Michael Wilson",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Niners lose Mike Evans to new Achilles injury, Deebo Samuel to shoulder issue",
+     "url": "https://www.espn.com/nfl/story/_/id/50816194/niners-lose-mike-evans-deebo-samuel-injuries-vs-chargers",
+     "date": "2026-12-18",
+     "both": true,
+     "score": 20.0,
+     "touches": {
+      "TuanonStan": [
+       {
+        "n": "De'Zhaun Stribling",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ],
+      "triccster": [
+       {
+        "n": "Ricky Pearsall",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
      "headline": "Drake Maye to join Patriots on Kansas City trip in latest step in QB's recovery",
      "url": "https://www.espn.com/nfl/story/_/id/50801803/drake-maye-join-patriots-upcoming-kansas-city-trip",
      "date": "2026-12-16",
@@ -84,79 +130,23 @@
      }
     },
     {
-     "headline": "Brown's regular season over as Patriots use last IR-return move on Henderson",
-     "url": "https://www.espn.com/nfl/story/_/id/50791927/patriots-designate-henderson-return-brown-playoffs",
-     "date": "2026-12-15",
+     "headline": "Lions' Jahmyr Gibbs says ankle feels '90-95%,' trending toward return",
+     "url": "https://www.espn.com/nfl/story/_/id/50812796/lions-rb-jahmyr-gibbs-trending-return-vs-vikings",
+     "date": "2026-12-18",
      "both": true,
-     "score": 17.0,
+     "score": 16.0,
      "touches": {
       "TuanonStan": [
        {
-        "n": "Kyle Williams",
+        "n": "Isaac TeSlaa",
         "p": "WR",
         "how": "ripple"
        }
       ],
       "triccster": [
        {
-        "n": "Hunter Henry",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Buccaneers say Irving excused for 'personal reasons' amid RB's cryptic IG posts",
-     "url": "https://www.espn.com/nfl/story/_/id/50800472/buccaneers-say-bucky-irving-excused-personal-reasons",
-     "date": "2026-12-16",
-     "both": true,
-     "score": 15.0,
-     "touches": {
-      "triccster": [
-       {
-        "n": "Bucky Irving",
-        "p": "RB",
-        "how": "named"
-       }
-      ],
-      "TuanonStan": [
-       {
-        "n": "Ted Hurst III",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Browns rule out Quinshon Judkins (concussion) vs. Falcons",
-     "url": "https://www.espn.com/nfl/story/_/id/50753617/browns-rule-quinshon-judkins-concussion-vs-falcons",
-     "date": "2026-12-11",
-     "both": true,
-     "score": 15.0,
-     "touches": {
-      "TuanonStan": [
-       {
-        "n": "Quinshon Judkins",
-        "p": "RB",
-        "how": "named"
-       },
-       {
-        "n": "Raheim Sanders",
-        "p": "RB",
-        "how": "named"
-       },
-       {
-        "n": "Denzel Boston",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ],
-      "triccster": [
-       {
-        "n": "Harold Fannin Jr.",
-        "p": "TE",
+        "n": "Jared Goff",
+        "p": "QB",
         "how": "ripple"
        }
       ]
@@ -167,7 +157,7 @@
   {
    "a": "brettmn13",
    "b": "Wallner",
-   "a_win": 33.9,
+   "a_win": 34.0,
    "rec": {
     "brettmn13": [
      4,
@@ -195,8 +185,8 @@
     ]
    },
    "proj": {
-    "brettmn13": 113.47,
-    "Wallner": 133.49
+    "brettmn13": 113.24,
+    "Wallner": 133.17
    },
    "h2h": {
     "brettmn13": 3,
@@ -225,7 +215,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50801827/cardinals-again-start-kedon-slovis-qb",
      "date": "2026-12-16",
      "both": true,
-     "score": 17.0,
+     "score": 21.0,
      "touches": {
       "brettmn13": [
        {
@@ -254,84 +244,65 @@
      }
     },
     {
-     "headline": "Giants' Malik Nabers denies mocking or yelling at J.J. McCarthy on Sunday",
-     "url": "https://www.espn.com/nfl/story/_/id/50745368/giants-malik-nabers-denies-mocking-jj-mccarthy-sunday",
-     "date": "2026-12-11",
+     "headline": "Niners lose Mike Evans to new Achilles injury, Deebo Samuel to shoulder issue",
+     "url": "https://www.espn.com/nfl/story/_/id/50816194/niners-lose-mike-evans-deebo-samuel-injuries-vs-chargers",
+     "date": "2026-12-18",
      "both": true,
-     "score": 15.0,
+     "score": 20.0,
      "touches": {
-      "brettmn13": [
+      "Wallner": [
        {
-        "n": "Theo Johnson",
-        "p": "TE",
-        "how": "ripple"
+        "n": "Mike Evans",
+        "p": "WR",
+        "how": "named"
        },
        {
-        "n": "Jameis Winston",
-        "p": "QB",
-        "how": "ripple"
-       }
-      ],
-      "Wallner": [
+        "n": "Deebo Samuel Sr.",
+        "p": "WR",
+        "how": "named"
+       },
        {
-        "n": "Isaiah Likely",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Two Chilean men plead guilty to burglary of Burrow, Morant homes",
-     "url": "https://www.espn.com/nfl/story/_/id/50791619/two-chilean-men-plead-guilty-burglary-burrow-morant-homes",
-     "date": "2026-12-15",
-     "both": true,
-     "score": 14.0,
-     "touches": {
-      "brettmn13": [
-       {
-        "n": "Joe Flacco",
-        "p": "QB",
-        "how": "ripple"
-       }
-      ],
-      "Wallner": [
-       {
-        "n": "Chase Brown",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Source: Eagles' chief medical officer takes leave amid Hurts investigation",
-     "url": "https://www.espn.com/nfl/story/_/id/50783029/source-eagles-chief-medical-officer-takes-personal-leave",
-     "date": "2026-12-15",
-     "both": true,
-     "score": 14.0,
-     "touches": {
-      "brettmn13": [
-       {
-        "n": "Darius Cooper",
+        "n": "Jordan Watkins",
         "p": "WR",
         "how": "ripple"
-       },
-       {
-        "n": "Eli Stowers",
-        "p": "TE",
-        "how": "ripple"
        }
       ],
-      "Wallner": [
+      "brettmn13": [
        {
-        "n": "Tank Bigsby",
+        "n": "Kaelon Black",
         "p": "RB",
         "how": "ripple"
-       },
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Jaguars rule out Parker Washington; J.K. Dobbins to play",
+     "url": "https://www.espn.com/nfl/story/_/id/50763453/jaguars-rule-parker-washington-jk-dobbins-play",
+     "date": "2026-12-12",
+     "both": false,
+     "score": 18.0,
+     "touches": {
+      "Wallner": [
        {
-        "n": "Joe Milton",
-        "p": "QB",
+        "n": "Parker Washington",
+        "p": "WR",
+        "how": "named"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Drake Maye to join Patriots on Kansas City trip in latest step in QB's recovery",
+     "url": "https://www.espn.com/nfl/story/_/id/50801803/drake-maye-join-patriots-upcoming-kansas-city-trip",
+     "date": "2026-12-16",
+     "both": false,
+     "score": 17.0,
+     "touches": {
+      "brettmn13": [
+       {
+        "n": "Romeo Doubs",
+        "p": "WR",
         "how": "ripple"
        }
       ]
@@ -342,7 +313,7 @@
   {
    "a": "BROCKSTARxD",
    "b": "YoungBuck04",
-   "a_win": 54.2,
+   "a_win": 54.4,
    "rec": {
     "BROCKSTARxD": [
      6,
@@ -370,8 +341,8 @@
     ]
    },
    "proj": {
-    "BROCKSTARxD": 123.12,
-    "YoungBuck04": 118.02
+    "BROCKSTARxD": 122.86,
+    "YoungBuck04": 117.52
    },
    "h2h": {
     "BROCKSTARxD": 0,
@@ -395,6 +366,44 @@
     "Revenge game: {BROCKSTARxD} lost in week 4"
    ],
    "nfl": [
+    {
+     "headline": "Niners lose Mike Evans to new Achilles injury, Deebo Samuel to shoulder issue",
+     "url": "https://www.espn.com/nfl/story/_/id/50816194/niners-lose-mike-evans-deebo-samuel-injuries-vs-chargers",
+     "date": "2026-12-18",
+     "both": true,
+     "score": 20.0,
+     "touches": {
+      "BROCKSTARxD": [
+       {
+        "n": "Brock Purdy",
+        "p": "QB",
+        "how": "ripple"
+       },
+       {
+        "n": "Christian McCaffrey",
+        "p": "RB",
+        "how": "ripple"
+       },
+       {
+        "n": "Brandin Cooks",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ],
+      "YoungBuck04": [
+       {
+        "n": "Mac Jones",
+        "p": "QB",
+        "how": "ripple"
+       },
+       {
+        "n": "Keenan Allen",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
     {
      "headline": "Drake Maye to join Patriots on Kansas City trip in latest step in QB's recovery",
      "url": "https://www.espn.com/nfl/story/_/id/50801803/drake-maye-join-patriots-upcoming-kansas-city-trip",
@@ -423,7 +432,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50791927/patriots-designate-henderson-return-brown-playoffs",
      "date": "2026-12-15",
      "both": true,
-     "score": 17.0,
+     "score": 15.0,
      "touches": {
       "BROCKSTARxD": [
        {
@@ -436,29 +445,6 @@
        {
         "n": "Eli Raridon",
         "p": "TE",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Saints QB Tyler Shough says shoulder responding well, mum on return",
-     "url": "https://www.espn.com/nfl/story/_/id/50793791/saints-shough-says-shoulder-responding-well-mum-return",
-     "date": "2026-12-16",
-     "both": true,
-     "score": 16.0,
-     "touches": {
-      "BROCKSTARxD": [
-       {
-        "n": "CJ Donaldson",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ],
-      "YoungBuck04": [
-       {
-        "n": "Alvin Kamara",
-        "p": "RB",
         "how": "ripple"
        }
       ]
@@ -497,7 +483,7 @@
   {
    "a": "DMsourbeer",
    "b": "HillBillyWorm",
-   "a_win": 40.9,
+   "a_win": 41.0,
    "rec": {
     "DMsourbeer": [
      8,
@@ -525,8 +511,8 @@
     ]
    },
    "proj": {
-    "DMsourbeer": 131.5,
-    "HillBillyWorm": 142.55
+    "DMsourbeer": 131.3,
+    "HillBillyWorm": 142.27
    },
    "h2h": {
     "DMsourbeer": 0,
@@ -550,39 +536,6 @@
     "Revenge game: {DMsourbeer} lost in week 8"
    ],
    "nfl": [
-    {
-     "headline": "Steelers' Mike McCarthy backs DK Metcalf after sideline spat with Mason Rudolph",
-     "url": "https://www.espn.com/nfl/story/_/id/50792891/steelers-mike-mccarthy-backs-dk-metcalf-spat-mason-rudolph",
-     "date": "2026-12-16",
-     "both": true,
-     "score": 18.0,
-     "touches": {
-      "DMsourbeer": [
-       {
-        "n": "Michael Pittman Jr.",
-        "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "Darnell Washington",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ],
-      "HillBillyWorm": [
-       {
-        "n": "Pat Freiermuth",
-        "p": "TE",
-        "how": "ripple"
-       },
-       {
-        "n": "Roman Wilson",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
     {
      "headline": "Jaguars rule out Parker Washington; J.K. Dobbins to play",
      "url": "https://www.espn.com/nfl/story/_/id/50763453/jaguars-rule-parker-washington-jk-dobbins-play",
@@ -660,22 +613,75 @@
      }
     },
     {
-     "headline": "Saints QB Tyler Shough says shoulder responding well, mum on return",
-     "url": "https://www.espn.com/nfl/story/_/id/50793791/saints-shough-says-shoulder-responding-well-mum-return",
+     "headline": "Steelers' Mike McCarthy backs DK Metcalf after sideline spat with Mason Rudolph",
+     "url": "https://www.espn.com/nfl/story/_/id/50792891/steelers-mike-mccarthy-backs-dk-metcalf-spat-mason-rudolph",
      "date": "2026-12-16",
      "both": true,
      "score": 16.0,
      "touches": {
       "DMsourbeer": [
        {
-        "n": "Spencer Rattler",
-        "p": "QB",
+        "n": "Michael Pittman Jr.",
+        "p": "WR",
+        "how": "ripple"
+       },
+       {
+        "n": "Darnell Washington",
+        "p": "TE",
+        "how": "ripple"
+       },
+       {
+        "n": "Pierre Strong Jr.",
+        "p": "RB",
         "how": "ripple"
        }
       ],
       "HillBillyWorm": [
        {
-        "n": "Juwan Johnson",
+        "n": "Pat Freiermuth",
+        "p": "TE",
+        "how": "ripple"
+       },
+       {
+        "n": "Roman Wilson",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Jaguars hope their rushing success continues with Bhayshul Tuten, J.K. Dobbins",
+     "url": "https://www.espn.com/nfl/story/_/id/50802990/jaguars-run-game-success-rb-bhayshul-tuten-jk-dobbins",
+     "date": "2026-12-18",
+     "both": true,
+     "score": 15.0,
+     "touches": {
+      "HillBillyWorm": [
+       {
+        "n": "Bhayshul Tuten",
+        "p": "RB",
+        "how": "named"
+       },
+       {
+        "n": "Brian Thomas Jr.",
+        "p": "WR",
+        "how": "ripple"
+       },
+       {
+        "n": "Trevor Lawrence",
+        "p": "QB",
+        "how": "ripple"
+       },
+       {
+        "n": "Brenton Strange",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ],
+      "DMsourbeer": [
+       {
+        "n": "Tanner Koziol",
         "p": "TE",
         "how": "ripple"
        }
@@ -688,6 +694,6 @@
  "league_note": "",
  "byline": "",
  "note": "Win chances use each team's scoring this season, pulled toward last season while the sample is small.",
- "nfl_read_at": "2026-12-17T13:15+00:00",
+ "nfl_read_at": "2026-12-18T13:15+00:00",
  "nfl_note": "NFL headlines from ESPN that touch a player on either roster. A 'ripple' player was not in the headline; he plays on that NFL offence, so the story moves his value too."
 }
