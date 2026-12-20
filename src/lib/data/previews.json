@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T13:15:26+00:00",
+ "generated": "2026-12-20T13:15:29+00:00",
  "season": 2026,
  "week": 15,
  "playoff": true,
@@ -7,7 +7,7 @@
   {
    "a": "TuanonStan",
    "b": "triccster",
-   "a_win": 43.3,
+   "a_win": 43.4,
    "rec": {
     "TuanonStan": [
      8,
@@ -35,8 +35,8 @@
     ]
    },
    "proj": {
-    "TuanonStan": 121.61,
-    "triccster": 129.7
+    "TuanonStan": 121.64,
+    "triccster": 129.6
    },
    "h2h": {
     "TuanonStan": 2,
@@ -140,27 +140,32 @@
      }
     },
     {
-     "headline": "Bengals RB Samaje Perine questionable with hip injury",
-     "url": "https://www.espn.com/nfl/story/_/id/50820580/bengals-rb-samaje-perine-questionable-hip-injury",
-     "date": "2026-12-18",
+     "headline": "Eagles' Saquon Barkley suffers another stinger, Joe Milton carted off in loss",
+     "url": "https://www.espn.com/nfl/story/_/id/50832077/eagles-saquon-barkley-game-suffering-stinger",
+     "date": "2026-12-20",
      "both": true,
-     "score": 16.0,
+     "score": 18.0,
      "touches": {
       "TuanonStan": [
        {
-        "n": "Samaje Perine",
-        "p": "RB",
-        "how": "named"
+        "n": "Jalen Hurts",
+        "p": "QB",
+        "how": "ripple"
+       },
+       {
+        "n": "Tanner McKee",
+        "p": "QB",
+        "how": "ripple"
        }
       ],
       "triccster": [
        {
-        "n": "Erick All Jr.",
-        "p": "TE",
+        "n": "Will Shipley",
+        "p": "RB",
         "how": "ripple"
        },
        {
-        "n": "Ja'Marr Chase",
+        "n": "Makai Lemon",
         "p": "WR",
         "how": "ripple"
        }
@@ -172,7 +177,7 @@
   {
    "a": "brettmn13",
    "b": "Wallner",
-   "a_win": 34.2,
+   "a_win": 34.5,
    "rec": {
     "brettmn13": [
      4,
@@ -200,8 +205,8 @@
     ]
    },
    "proj": {
-    "brettmn13": 113.39,
-    "Wallner": 133.0
+    "brettmn13": 113.61,
+    "Wallner": 132.86
    },
    "h2h": {
     "brettmn13": 3,
@@ -292,6 +297,39 @@
      }
     },
     {
+     "headline": "Eagles' Saquon Barkley suffers another stinger, Joe Milton carted off in loss",
+     "url": "https://www.espn.com/nfl/story/_/id/50832077/eagles-saquon-barkley-game-suffering-stinger",
+     "date": "2026-12-20",
+     "both": true,
+     "score": 18.0,
+     "touches": {
+      "Wallner": [
+       {
+        "n": "Joe Milton",
+        "p": "QB",
+        "how": "named"
+       },
+       {
+        "n": "Tank Bigsby",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ],
+      "brettmn13": [
+       {
+        "n": "Darius Cooper",
+        "p": "WR",
+        "how": "ripple"
+       },
+       {
+        "n": "Eli Stowers",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
      "headline": "Bengals RB Samaje Perine questionable with hip injury",
      "url": "https://www.espn.com/nfl/story/_/id/50820580/bengals-rb-samaje-perine-questionable-hip-injury",
      "date": "2026-12-18",
@@ -309,22 +347,6 @@
        {
         "n": "Chase Brown",
         "p": "RB",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Jaguars rule out Trevor Lawrence, task Quinn Ewers with division-clinching shot",
-     "url": "https://www.espn.com/nfl/story/_/id/50818733/jaguars-rule-qb-trevor-lawrence-vs-texans",
-     "date": "2026-12-18",
-     "both": false,
-     "score": 20.0,
-     "touches": {
-      "Wallner": [
-       {
-        "n": "Parker Washington",
-        "p": "WR",
         "how": "ripple"
        }
       ]
@@ -363,8 +385,8 @@
     ]
    },
    "proj": {
-    "BROCKSTARxD": 123.31,
-    "YoungBuck04": 118.09
+    "BROCKSTARxD": 123.17,
+    "YoungBuck04": 117.99
    },
    "h2h": {
     "BROCKSTARxD": 0,
@@ -455,34 +477,39 @@
      }
     },
     {
-     "headline": "Bengals RB Samaje Perine questionable with hip injury",
-     "url": "https://www.espn.com/nfl/story/_/id/50820580/bengals-rb-samaje-perine-questionable-hip-injury",
-     "date": "2026-12-18",
+     "headline": "Dolphins QB Malik Willis returning to face Packers after IR activation",
+     "url": "https://www.espn.com/nfl/story/_/id/50829137/dolphins-activate-qb-malik-willis-injured-reserve",
+     "date": "2026-12-20",
      "both": true,
      "score": 16.0,
      "touches": {
       "BROCKSTARxD": [
        {
-        "n": "Andrei Iosivas",
+        "n": "Kyle McCord",
+        "p": "QB",
+        "how": "ripple"
+       },
+       {
+        "n": "Malik Washington",
         "p": "WR",
         "how": "ripple"
        }
       ],
       "YoungBuck04": [
        {
-        "n": "Dohnte Meyers",
-        "p": "WR",
+        "n": "Will Kacmarek",
+        "p": "TE",
         "how": "ripple"
        }
       ]
      }
     },
     {
-     "headline": "Drake Maye to join Patriots on Kansas City trip in latest step in QB's recovery",
-     "url": "https://www.espn.com/nfl/story/_/id/50801803/drake-maye-join-patriots-upcoming-kansas-city-trip",
-     "date": "2026-12-16",
+     "headline": "Patriots QB Tommy DeVito (ribs) questionable for MNF",
+     "url": "https://www.espn.com/nfl/story/_/id/50828840/patriots-qb-tommy-devito-ribs-questionable-mnf",
+     "date": "2026-12-20",
      "both": true,
-     "score": 15.0,
+     "score": 16.0,
      "touches": {
       "BROCKSTARxD": [
        {
@@ -505,7 +532,7 @@
   {
    "a": "DMsourbeer",
    "b": "HillBillyWorm",
-   "a_win": 41.3,
+   "a_win": 41.2,
    "rec": {
     "DMsourbeer": [
      8,
@@ -533,8 +560,8 @@
     ]
    },
    "proj": {
-    "DMsourbeer": 131.0,
-    "HillBillyWorm": 141.62
+    "DMsourbeer": 130.95,
+    "HillBillyWorm": 141.64
    },
    "h2h": {
     "DMsourbeer": 0,
@@ -597,38 +624,33 @@
      }
     },
     {
-     "headline": "Jaguars rule out Parker Washington; J.K. Dobbins to play",
-     "url": "https://www.espn.com/nfl/story/_/id/50763453/jaguars-rule-parker-washington-jk-dobbins-play",
-     "date": "2026-12-12",
+     "headline": "Sources: Falcons RB Brian Robinson Jr. to go off IR, play Sunday",
+     "url": "https://www.espn.com/nfl/story/_/id/50829576/sources-falcons-rb-brian-robinson-go-ir-play-sunday",
+     "date": "2026-12-19",
      "both": true,
-     "score": 18.0,
+     "score": 16.0,
      "touches": {
       "HillBillyWorm": [
        {
-        "n": "Bhayshul Tuten",
+        "n": "Brian Robinson Jr.",
         "p": "RB",
         "how": "named"
        },
        {
-        "n": "Brian Thomas Jr.",
+        "n": "Bijan Robinson",
+        "p": "RB",
+        "how": "ripple"
+       },
+       {
+        "n": "Jahan Dotson",
         "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "Trevor Lawrence",
-        "p": "QB",
-        "how": "ripple"
-       },
-       {
-        "n": "Brenton Strange",
-        "p": "TE",
         "how": "ripple"
        }
       ],
       "DMsourbeer": [
        {
-        "n": "Tanner Koziol",
-        "p": "TE",
+        "n": "Zachariah Branch",
+        "p": "WR",
         "how": "ripple"
        }
       ]
@@ -696,6 +718,6 @@
  "league_note": "",
  "byline": "",
  "note": "Win chances use each team's scoring this season, pulled toward last season while the sample is small.",
- "nfl_read_at": "2026-12-19T13:15+00:00",
+ "nfl_read_at": "2026-12-20T13:15+00:00",
  "nfl_note": "NFL headlines from ESPN that touch a player on either roster. A 'ripple' player was not in the headline; he plays on that NFL offence, so the story moves his value too."
 }
