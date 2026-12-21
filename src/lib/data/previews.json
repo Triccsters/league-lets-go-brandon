@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T13:15:29+00:00",
+ "generated": "2026-12-21T23:13:22+00:00",
  "season": 2026,
  "week": 15,
  "playoff": true,
@@ -7,7 +7,7 @@
   {
    "a": "TuanonStan",
    "b": "triccster",
-   "a_win": 43.4,
+   "a_win": 44.4,
    "rec": {
     "TuanonStan": [
      8,
@@ -35,8 +35,8 @@
     ]
    },
    "proj": {
-    "TuanonStan": 121.64,
-    "triccster": 129.6
+    "TuanonStan": 121.93,
+    "triccster": 128.72
    },
    "h2h": {
     "TuanonStan": 2,
@@ -61,79 +61,28 @@
    ],
    "nfl": [
     {
-     "headline": "49ers' Mike Evans, Deebo Samuel likely not out long term",
-     "url": "https://www.espn.com/nfl/story/_/id/50820622/49ers-mike-evans-deebo-samuel-likely-not-long-term",
-     "date": "2026-12-18",
+     "headline": "Falcons stun Commanders despite London, Robinson being sidelined with injuries",
+     "url": "https://www.espn.com/nfl/story/_/id/50839214/falcons-wr-drake-london-suffers-concussion-commanders",
+     "date": "2026-12-20",
      "both": true,
      "score": 20.0,
      "touches": {
       "TuanonStan": [
        {
-        "n": "De'Zhaun Stribling",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ],
-      "triccster": [
-       {
-        "n": "Ricky Pearsall",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Cardinals to again start Kedon Slovis at QB, with Carson Beck as his backup",
-     "url": "https://www.espn.com/nfl/story/_/id/50801827/cardinals-again-start-kedon-slovis-qb",
-     "date": "2026-12-16",
-     "both": true,
-     "score": 19.0,
-     "touches": {
-      "triccster": [
-       {
-        "n": "Kedon Slovis",
-        "p": "QB",
-        "how": "named"
-       }
-      ],
-      "TuanonStan": [
-       {
-        "n": "Michael Wilson",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Browns RB Quinshon Judkins again ruled out after concussion",
-     "url": "https://www.espn.com/nfl/story/_/id/50819938/browns-rb-quinshon-judkins-again-ruled-concussion",
-     "date": "2026-12-18",
-     "both": true,
-     "score": 18.5,
-     "touches": {
-      "TuanonStan": [
-       {
-        "n": "Quinshon Judkins",
-        "p": "RB",
-        "how": "named"
-       },
-       {
-        "n": "Denzel Boston",
-        "p": "WR",
-        "how": "named"
-       },
-       {
-        "n": "Raheim Sanders",
-        "p": "RB",
-        "how": "named"
-       }
-      ],
-      "triccster": [
-       {
-        "n": "Harold Fannin Jr.",
+        "n": "Kyle Pitts Sr.",
         "p": "TE",
+        "how": "ripple"
+       }
+      ],
+      "triccster": [
+       {
+        "n": "Michael Penix Jr.",
+        "p": "QB",
+        "how": "ripple"
+       },
+       {
+        "n": "Andy Dalton",
+        "p": "QB",
         "how": "ripple"
        }
       ]
@@ -171,13 +120,59 @@
        }
       ]
      }
+    },
+    {
+     "headline": "49ers' Mike Evans, Deebo Samuel likely not out long term",
+     "url": "https://www.espn.com/nfl/story/_/id/50820622/49ers-mike-evans-deebo-samuel-likely-not-long-term",
+     "date": "2026-12-18",
+     "both": true,
+     "score": 18.0,
+     "touches": {
+      "TuanonStan": [
+       {
+        "n": "De'Zhaun Stribling",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ],
+      "triccster": [
+       {
+        "n": "Ricky Pearsall",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Cardinals to again start Kedon Slovis at QB, with Carson Beck as his backup",
+     "url": "https://www.espn.com/nfl/story/_/id/50801827/cardinals-again-start-kedon-slovis-qb",
+     "date": "2026-12-16",
+     "both": true,
+     "score": 18.0,
+     "touches": {
+      "triccster": [
+       {
+        "n": "Kedon Slovis",
+        "p": "QB",
+        "how": "named"
+       }
+      ],
+      "TuanonStan": [
+       {
+        "n": "Michael Wilson",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
     }
    ]
   },
   {
    "a": "brettmn13",
    "b": "Wallner",
-   "a_win": 34.5,
+   "a_win": 33.6,
    "rec": {
     "brettmn13": [
      4,
@@ -205,8 +200,8 @@
     ]
    },
    "proj": {
-    "brettmn13": 113.61,
-    "Wallner": 132.86
+    "brettmn13": 114.1,
+    "Wallner": 134.53
    },
    "h2h": {
     "brettmn13": 3,
@@ -230,72 +225,6 @@
     "Revenge game: {brettmn13} lost in week 13"
    ],
    "nfl": [
-    {
-     "headline": "49ers' Mike Evans, Deebo Samuel likely not out long term",
-     "url": "https://www.espn.com/nfl/story/_/id/50820622/49ers-mike-evans-deebo-samuel-likely-not-long-term",
-     "date": "2026-12-18",
-     "both": true,
-     "score": 20.0,
-     "touches": {
-      "Wallner": [
-       {
-        "n": "Deebo Samuel Sr.",
-        "p": "WR",
-        "how": "named"
-       },
-       {
-        "n": "Mike Evans",
-        "p": "WR",
-        "how": "named"
-       },
-       {
-        "n": "Jordan Watkins",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ],
-      "brettmn13": [
-       {
-        "n": "Kaelon Black",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Cardinals to again start Kedon Slovis at QB, with Carson Beck as his backup",
-     "url": "https://www.espn.com/nfl/story/_/id/50801827/cardinals-again-start-kedon-slovis-qb",
-     "date": "2026-12-16",
-     "both": true,
-     "score": 19.0,
-     "touches": {
-      "brettmn13": [
-       {
-        "n": "Reggie Virgil",
-        "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "Harrison Wallace III",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ],
-      "Wallner": [
-       {
-        "n": "Zonovan Knight",
-        "p": "RB",
-        "how": "ripple"
-       },
-       {
-        "n": "Tyler Allgeier",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
     {
      "headline": "Eagles' Saquon Barkley suffers another stinger, Joe Milton carted off in loss",
      "url": "https://www.espn.com/nfl/story/_/id/50832077/eagles-saquon-barkley-game-suffering-stinger",
@@ -330,23 +259,99 @@
      }
     },
     {
-     "headline": "Bengals RB Samaje Perine questionable with hip injury",
-     "url": "https://www.espn.com/nfl/story/_/id/50820580/bengals-rb-samaje-perine-questionable-hip-injury",
+     "headline": "49ers' Mike Evans, Deebo Samuel likely not out long term",
+     "url": "https://www.espn.com/nfl/story/_/id/50820622/49ers-mike-evans-deebo-samuel-likely-not-long-term",
      "date": "2026-12-18",
      "both": true,
-     "score": 16.0,
+     "score": 18.0,
+     "touches": {
+      "Wallner": [
+       {
+        "n": "Deebo Samuel Sr.",
+        "p": "WR",
+        "how": "named"
+       },
+       {
+        "n": "Mike Evans",
+        "p": "WR",
+        "how": "named"
+       },
+       {
+        "n": "Jordan Watkins",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ],
+      "brettmn13": [
+       {
+        "n": "Kaelon Black",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Cardinals to again start Kedon Slovis at QB, with Carson Beck as his backup",
+     "url": "https://www.espn.com/nfl/story/_/id/50801827/cardinals-again-start-kedon-slovis-qb",
+     "date": "2026-12-16",
+     "both": true,
+     "score": 18.0,
      "touches": {
       "brettmn13": [
        {
-        "n": "Joe Flacco",
-        "p": "QB",
+        "n": "Reggie Virgil",
+        "p": "WR",
+        "how": "ripple"
+       },
+       {
+        "n": "Harrison Wallace III",
+        "p": "WR",
         "how": "ripple"
        }
       ],
       "Wallner": [
        {
-        "n": "Chase Brown",
+        "n": "Zonovan Knight",
         "p": "RB",
+        "how": "ripple"
+       },
+       {
+        "n": "Tyler Allgeier",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Sources: Eagles' Joe Milton III has high ankle sprain, rest of season in jeopardy",
+     "url": "https://www.espn.com/nfl/story/_/id/50842348/sources-eagles-joe-milton-iii-high-ankle-sprain",
+     "date": "2026-12-21",
+     "both": true,
+     "score": 16.0,
+     "touches": {
+      "Wallner": [
+       {
+        "n": "Joe Milton",
+        "p": "QB",
+        "how": "named"
+       },
+       {
+        "n": "Tank Bigsby",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ],
+      "brettmn13": [
+       {
+        "n": "Darius Cooper",
+        "p": "WR",
+        "how": "ripple"
+       },
+       {
+        "n": "Eli Stowers",
+        "p": "TE",
         "how": "ripple"
        }
       ]
@@ -357,7 +362,7 @@
   {
    "a": "BROCKSTARxD",
    "b": "YoungBuck04",
-   "a_win": 54.3,
+   "a_win": 54.8,
    "rec": {
     "BROCKSTARxD": [
      6,
@@ -385,8 +390,8 @@
     ]
    },
    "proj": {
-    "BROCKSTARxD": 123.17,
-    "YoungBuck04": 117.99
+    "BROCKSTARxD": 123.03,
+    "YoungBuck04": 117.2
    },
    "h2h": {
     "BROCKSTARxD": 0,
@@ -415,7 +420,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50820622/49ers-mike-evans-deebo-samuel-likely-not-long-term",
      "date": "2026-12-18",
      "both": true,
-     "score": 20.0,
+     "score": 18.0,
      "touches": {
       "BROCKSTARxD": [
        {
@@ -449,21 +454,21 @@
      }
     },
     {
-     "headline": "Browns RB Quinshon Judkins again ruled out after concussion",
-     "url": "https://www.espn.com/nfl/story/_/id/50819938/browns-rb-quinshon-judkins-again-ruled-concussion",
-     "date": "2026-12-18",
+     "headline": "QB Shedeur Sanders takes blame for Browns' loss to Giants after 3 turnovers",
+     "url": "https://www.espn.com/nfl/story/_/id/50842523/qb-shedeur-sanders-takes-blame-browns-loss-giants-3-turnovers",
+     "date": "2026-12-21",
      "both": true,
-     "score": 18.5,
+     "score": 16.0,
      "touches": {
       "YoungBuck04": [
        {
-        "n": "Dylan Sampson",
-        "p": "RB",
+        "n": "Shedeur Sanders",
+        "p": "QB",
         "how": "named"
        },
        {
-        "n": "Shedeur Sanders",
-        "p": "QB",
+        "n": "Dylan Sampson",
+        "p": "RB",
         "how": "ripple"
        }
       ],
@@ -471,6 +476,29 @@
        {
         "n": "KC Concepcion Jr.",
         "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "WR Davante Adams to return to practice, Rams hopeful he can play vs. Seahawks",
+     "url": "https://www.espn.com/nfl/story/_/id/50849417/rams-wr-davante-adams-return-practice-week",
+     "date": "2026-12-21",
+     "both": true,
+     "score": 16.0,
+     "touches": {
+      "BROCKSTARxD": [
+       {
+        "n": "Terrance Ferguson",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ],
+      "YoungBuck04": [
+       {
+        "n": "Tyler Higbee",
+        "p": "TE",
         "how": "ripple"
        }
       ]
@@ -503,36 +531,13 @@
        }
       ]
      }
-    },
-    {
-     "headline": "Patriots QB Tommy DeVito (ribs) questionable for MNF",
-     "url": "https://www.espn.com/nfl/story/_/id/50828840/patriots-qb-tommy-devito-ribs-questionable-mnf",
-     "date": "2026-12-20",
-     "both": true,
-     "score": 16.0,
-     "touches": {
-      "BROCKSTARxD": [
-       {
-        "n": "Mack Hollins",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ],
-      "YoungBuck04": [
-       {
-        "n": "Eli Raridon",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ]
-     }
     }
    ]
   },
   {
    "a": "DMsourbeer",
    "b": "HillBillyWorm",
-   "a_win": 41.2,
+   "a_win": 40.9,
    "rec": {
     "DMsourbeer": [
      8,
@@ -560,8 +565,8 @@
     ]
    },
    "proj": {
-    "DMsourbeer": 130.95,
-    "HillBillyWorm": 141.64
+    "DMsourbeer": 130.55,
+    "HillBillyWorm": 141.67
    },
    "h2h": {
     "DMsourbeer": 0,
@@ -586,11 +591,82 @@
    ],
    "nfl": [
     {
+     "headline": "Steelers turn to Will Howard as QB1 with Mason Rudolph out with hamstring injury",
+     "url": "https://www.espn.com/nfl/story/_/id/50850741/steelers-start-howard-qb-rudolph-hamstring-injured",
+     "date": "2026-12-21",
+     "both": true,
+     "score": 20.0,
+     "touches": {
+      "DMsourbeer": [
+       {
+        "n": "Michael Pittman Jr.",
+        "p": "WR",
+        "how": "ripple"
+       },
+       {
+        "n": "Darnell Washington",
+        "p": "TE",
+        "how": "ripple"
+       },
+       {
+        "n": "Pierre Strong",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ],
+      "HillBillyWorm": [
+       {
+        "n": "Pat Freiermuth",
+        "p": "TE",
+        "how": "ripple"
+       },
+       {
+        "n": "Roman Wilson",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Falcons stun Commanders despite London, Robinson being sidelined with injuries",
+     "url": "https://www.espn.com/nfl/story/_/id/50839214/falcons-wr-drake-london-suffers-concussion-commanders",
+     "date": "2026-12-20",
+     "both": true,
+     "score": 20.0,
+     "touches": {
+      "HillBillyWorm": [
+       {
+        "n": "Bijan Robinson",
+        "p": "RB",
+        "how": "named"
+       },
+       {
+        "n": "Brian Robinson Jr.",
+        "p": "RB",
+        "how": "ripple"
+       },
+       {
+        "n": "Jahan Dotson",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ],
+      "DMsourbeer": [
+       {
+        "n": "Zachariah Branch",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
      "headline": "Jaguars rule out Trevor Lawrence, task Quinn Ewers with division-clinching shot",
      "url": "https://www.espn.com/nfl/story/_/id/50818733/jaguars-rule-qb-trevor-lawrence-vs-texans",
      "date": "2026-12-18",
      "both": true,
-     "score": 20.0,
+     "score": 18.0,
      "touches": {
       "HillBillyWorm": [
        {
@@ -624,89 +700,23 @@
      }
     },
     {
-     "headline": "Sources: Falcons RB Brian Robinson Jr. to go off IR, play Sunday",
-     "url": "https://www.espn.com/nfl/story/_/id/50829576/sources-falcons-rb-brian-robinson-go-ir-play-sunday",
-     "date": "2026-12-19",
-     "both": true,
-     "score": 16.0,
-     "touches": {
-      "HillBillyWorm": [
-       {
-        "n": "Brian Robinson Jr.",
-        "p": "RB",
-        "how": "named"
-       },
-       {
-        "n": "Bijan Robinson",
-        "p": "RB",
-        "how": "ripple"
-       },
-       {
-        "n": "Jahan Dotson",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ],
-      "DMsourbeer": [
-       {
-        "n": "Zachariah Branch",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Bengals RB Samaje Perine questionable with hip injury",
-     "url": "https://www.espn.com/nfl/story/_/id/50820580/bengals-rb-samaje-perine-questionable-hip-injury",
-     "date": "2026-12-18",
+     "headline": "'Coach's decision': Cowboys WR Pickens benched for opening series of road loss",
+     "url": "https://www.espn.com/nfl/story/_/id/50841379/pickens-benched-1st-series-disciplinary-reasons",
+     "date": "2026-12-21",
      "both": true,
      "score": 16.0,
      "touches": {
       "DMsourbeer": [
        {
-        "n": "Mike Gesicki",
-        "p": "TE",
-        "how": "ripple"
-       },
-       {
-        "n": "Jack Endries",
+        "n": "Jake Ferguson",
         "p": "TE",
         "how": "ripple"
        }
       ],
       "HillBillyWorm": [
        {
-        "n": "Colbie Young",
-        "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "Tee Higgins",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Bucs rule RB Bucky Irving out with his 'safety and well-being' a priority",
-     "url": "https://www.espn.com/nfl/story/_/id/50819146/bucs-bucky-irving-focus-safety-well-being",
-     "date": "2026-12-18",
-     "both": true,
-     "score": 16.0,
-     "touches": {
-      "DMsourbeer": [
-       {
-        "n": "Chris Godwin Jr.",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ],
-      "HillBillyWorm": [
-       {
-        "n": "Kenny Gainwell",
-        "p": "RB",
+        "n": "Brevyn Spann-Ford",
+        "p": "TE",
         "how": "ripple"
        }
       ]
@@ -718,6 +728,6 @@
  "league_note": "",
  "byline": "",
  "note": "Win chances use each team's scoring this season, pulled toward last season while the sample is small.",
- "nfl_read_at": "2026-12-20T13:15+00:00",
+ "nfl_read_at": "2026-12-21T23:13+00:00",
  "nfl_note": "NFL headlines from ESPN that touch a player on either roster. A 'ripple' player was not in the headline; he plays on that NFL offence, so the story moves his value too."
 }
