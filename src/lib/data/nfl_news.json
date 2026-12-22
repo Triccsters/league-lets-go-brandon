@@ -1,12 +1,12 @@
 {
- "read_at": "2026-12-21T23:13+00:00",
+ "read_at": "2026-12-22T13:15+00:00",
  "days": 7,
- "count": 99,
+ "count": 101,
  "items": [
   {
    "headline": "Steelers turn to Will Howard as QB1 with Mason Rudolph out with hamstring injury",
    "url": "https://www.espn.com/nfl/story/_/id/50850741/steelers-start-howard-qb-rudolph-hamstring-injured",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "kind": "news",
    "teams": [
     "CAR",
@@ -189,119 +189,6 @@
     "triccster"
    ],
    "score": 20.0
-  },
-  {
-   "headline": "Eagles' Saquon Barkley suffers another stinger, Joe Milton carted off in loss",
-   "url": "https://www.espn.com/nfl/story/_/id/50832077/eagles-saquon-barkley-game-suffering-stinger",
-   "date": "2026-12-20",
-   "kind": "news",
-   "teams": [
-    "PHI"
-   ],
-   "named": [
-    {
-     "n": "Saquon Barkley",
-     "p": "RB",
-     "t": "PHI",
-     "h": "butterygoop"
-    },
-    {
-     "n": "Joe Milton",
-     "p": "QB",
-     "t": "PHI",
-     "h": "Wallner"
-    }
-   ],
-   "lead": [
-    "Saquon Barkley",
-    "Joe Milton"
-   ],
-   "ripple": [
-    {
-     "n": "Jalen Hurts",
-     "p": "QB",
-     "t": "PHI",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "Tanner McKee",
-     "p": "QB",
-     "t": "PHI",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "Darius Cooper",
-     "p": "WR",
-     "t": "PHI",
-     "h": "brettmn13"
-    },
-    {
-     "n": "Eli Stowers",
-     "p": "TE",
-     "t": "PHI",
-     "h": "brettmn13"
-    },
-    {
-     "n": "Zach Ertz",
-     "p": "TE",
-     "t": "PHI",
-     "h": "butterygoop"
-    },
-    {
-     "n": "Tank Bigsby",
-     "p": "RB",
-     "t": "PHI",
-     "h": "Wallner"
-    },
-    {
-     "n": "DeVonta Smith",
-     "p": "WR",
-     "t": "PHI",
-     "h": "DMsourbeer"
-    },
-    {
-     "n": "Dontayvion Wicks",
-     "p": "WR",
-     "t": "PHI",
-     "h": "Colt45Johnson"
-    },
-    {
-     "n": "A.J. Dillon",
-     "p": "RB",
-     "t": "PHI",
-     "h": "Thnu"
-    },
-    {
-     "n": "Dallas Goedert",
-     "p": "TE",
-     "t": "PHI",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "Will Shipley",
-     "p": "RB",
-     "t": "PHI",
-     "h": "triccster"
-    },
-    {
-     "n": "Makai Lemon",
-     "p": "WR",
-     "t": "PHI",
-     "h": "triccster"
-    }
-   ],
-   "managers": [
-    "Colt45Johnson",
-    "DMsourbeer",
-    "Thnu",
-    "TuanonStan",
-    "Wallner",
-    "YoungBuck04",
-    "brettmn13",
-    "butterygoop",
-    "triccster"
-   ],
-   "score": 18.0
   },
   {
    "headline": "Jaguars rule out Trevor Lawrence, task Quinn Ewers with division-clinching shot",
@@ -639,6 +526,196 @@
    "score": 18.0
   },
   {
+   "headline": "Cardinals to start Carson Beck at QB for Saints game",
+   "url": "https://www.espn.com/nfl/story/_/id/50852404/cardinals-qb-carson-beck-start-vs-saints",
+   "date": "2026-12-22",
+   "kind": "news",
+   "teams": [
+    "ARI"
+   ],
+   "named": [
+    {
+     "n": "Carson Beck",
+     "p": "QB",
+     "t": "ARI",
+     "h": "DMsourbeer"
+    },
+    {
+     "n": "Kedon Slovis",
+     "p": "QB",
+     "t": "ARI",
+     "h": "triccster"
+    }
+   ],
+   "lead": [
+    "Carson Beck"
+   ],
+   "ripple": [
+    {
+     "n": "Trey Benson",
+     "p": "RB",
+     "t": "ARI",
+     "h": "Jbird531"
+    },
+    {
+     "n": "Michael Wilson",
+     "p": "WR",
+     "t": "ARI",
+     "h": "TuanonStan"
+    },
+    {
+     "n": "Reggie Virgil",
+     "p": "WR",
+     "t": "ARI",
+     "h": "brettmn13"
+    },
+    {
+     "n": "Harrison Wallace III",
+     "p": "WR",
+     "t": "ARI",
+     "h": "brettmn13"
+    },
+    {
+     "n": "Gardner Minshew II",
+     "p": "QB",
+     "t": "ARI",
+     "h": "butterygoop"
+    },
+    {
+     "n": "Trey McBride",
+     "p": "TE",
+     "t": "ARI",
+     "h": "butterygoop"
+    },
+    {
+     "n": "Josh Johnson",
+     "p": "QB",
+     "t": "ARI",
+     "h": "butterygoop"
+    },
+    {
+     "n": "Zonovan Knight",
+     "p": "RB",
+     "t": "ARI",
+     "h": "Wallner"
+    },
+    {
+     "n": "Tyler Allgeier",
+     "p": "RB",
+     "t": "ARI",
+     "h": "Wallner"
+    },
+    {
+     "n": "Jeremiyah Love",
+     "p": "RB",
+     "t": "ARI",
+     "h": "Thnu"
+    },
+    {
+     "n": "Kendrick Bourne",
+     "p": "WR",
+     "t": "ARI",
+     "h": "YoungBuck04"
+    },
+    {
+     "n": "James Conner",
+     "p": "RB",
+     "t": "ARI",
+     "h": "YoungBuck04"
+    }
+   ],
+   "managers": [
+    "DMsourbeer",
+    "Jbird531",
+    "Thnu",
+    "TuanonStan",
+    "Wallner",
+    "YoungBuck04",
+    "brettmn13",
+    "butterygoop",
+    "triccster"
+   ],
+   "score": 17.0
+  },
+  {
+   "headline": "Sources: Lions WR St. Brown gets good news on injury, has chance to face Giants",
+   "url": "https://www.espn.com/nfl/story/_/id/50852208/lions-amon-ra-st-brown-gets-good-news-rib-injury",
+   "date": "2026-12-22",
+   "kind": "news",
+   "teams": [
+    "DET"
+   ],
+   "named": [
+    {
+     "n": "Amon-Ra St. Brown",
+     "p": "WR",
+     "t": "DET",
+     "h": "DMsourbeer"
+    }
+   ],
+   "lead": [
+    "Amon-Ra St. Brown"
+   ],
+   "ripple": [
+    {
+     "n": "Isaac TeSlaa",
+     "p": "WR",
+     "t": "DET",
+     "h": "TuanonStan"
+    },
+    {
+     "n": "Sione Vaki",
+     "p": "RB",
+     "t": "DET",
+     "h": "butterygoop"
+    },
+    {
+     "n": "Sam LaPorta",
+     "p": "TE",
+     "t": "DET",
+     "h": "butterygoop"
+    },
+    {
+     "n": "Isiah Pacheco",
+     "p": "RB",
+     "t": "DET",
+     "h": "DMsourbeer"
+    },
+    {
+     "n": "Jameson Williams",
+     "p": "WR",
+     "t": "DET",
+     "h": "Colt45Johnson"
+    },
+    {
+     "n": "Jahmyr Gibbs",
+     "p": "RB",
+     "t": "DET",
+     "h": "Colt45Johnson"
+    },
+    {
+     "n": "Jacob Saylors",
+     "p": "RB",
+     "t": "DET",
+     "h": "Colt45Johnson"
+    },
+    {
+     "n": "Jared Goff",
+     "p": "QB",
+     "t": "DET",
+     "h": "triccster"
+    }
+   ],
+   "managers": [
+    "Colt45Johnson",
+    "DMsourbeer",
+    "TuanonStan",
+    "butterygoop",
+    "triccster"
+   ],
+   "score": 16.0
+  },
+  {
    "headline": "QB Shedeur Sanders takes blame for Browns' loss to Giants after 3 turnovers",
    "url": "https://www.espn.com/nfl/story/_/id/50842523/qb-shedeur-sanders-takes-blame-browns-loss-giants-3-turnovers",
    "date": "2026-12-21",
@@ -824,84 +901,6 @@
     "Thnu",
     "TuanonStan",
     "YoungBuck04",
-    "butterygoop",
-    "triccster"
-   ],
-   "score": 16.0
-  },
-  {
-   "headline": "Lions' Amon-Ra St. Brown to have rib injury reevaluated Monday",
-   "url": "https://www.espn.com/nfl/story/_/id/50845031/lions-amon-ra-st-brown-ribs-ruled-vs-vikings",
-   "date": "2026-12-21",
-   "kind": "news",
-   "teams": [
-    "DET"
-   ],
-   "named": [
-    {
-     "n": "Amon-Ra St. Brown",
-     "p": "WR",
-     "t": "DET",
-     "h": "DMsourbeer"
-    }
-   ],
-   "lead": [
-    "Amon-Ra St. Brown"
-   ],
-   "ripple": [
-    {
-     "n": "Isaac TeSlaa",
-     "p": "WR",
-     "t": "DET",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "Sione Vaki",
-     "p": "RB",
-     "t": "DET",
-     "h": "butterygoop"
-    },
-    {
-     "n": "Sam LaPorta",
-     "p": "TE",
-     "t": "DET",
-     "h": "butterygoop"
-    },
-    {
-     "n": "Isiah Pacheco",
-     "p": "RB",
-     "t": "DET",
-     "h": "DMsourbeer"
-    },
-    {
-     "n": "Jameson Williams",
-     "p": "WR",
-     "t": "DET",
-     "h": "Colt45Johnson"
-    },
-    {
-     "n": "Jahmyr Gibbs",
-     "p": "RB",
-     "t": "DET",
-     "h": "Colt45Johnson"
-    },
-    {
-     "n": "Jacob Saylors",
-     "p": "RB",
-     "t": "DET",
-     "h": "Colt45Johnson"
-    },
-    {
-     "n": "Jared Goff",
-     "p": "QB",
-     "t": "DET",
-     "h": "triccster"
-    }
-   ],
-   "managers": [
-    "Colt45Johnson",
-    "DMsourbeer",
-    "TuanonStan",
     "butterygoop",
     "triccster"
    ],
@@ -1230,222 +1229,247 @@
    "score": 16.0
   },
   {
-   "headline": "Dolphins QB Malik Willis returning to face Packers after IR activation",
-   "url": "https://www.espn.com/nfl/story/_/id/50829137/dolphins-activate-qb-malik-willis-injured-reserve",
+   "headline": "Eagles' Saquon Barkley suffers another stinger, Joe Milton carted off in loss",
+   "url": "https://www.espn.com/nfl/story/_/id/50832077/eagles-saquon-barkley-game-suffering-stinger",
    "date": "2026-12-20",
    "kind": "news",
    "teams": [
-    "GB",
-    "MIA"
+    "PHI"
    ],
    "named": [
     {
-     "n": "Malik Willis",
+     "n": "Saquon Barkley",
+     "p": "RB",
+     "t": "PHI",
+     "h": "butterygoop"
+    },
+    {
+     "n": "Joe Milton",
      "p": "QB",
-     "t": "MIA",
-     "h": "brettmn13"
+     "t": "PHI",
+     "h": "Wallner"
     }
    ],
    "lead": [
-    "Malik Willis"
+    "Saquon Barkley",
+    "Joe Milton"
    ],
    "ripple": [
     {
-     "n": "Greg Dulcich",
-     "p": "TE",
-     "t": "MIA",
-     "h": "Jbird531"
-    },
-    {
-     "n": "Chris Bell",
-     "p": "WR",
-     "t": "MIA",
-     "h": "Jbird531"
-    },
-    {
-     "n": "Caleb Douglas",
-     "p": "WR",
-     "t": "MIA",
-     "h": "Jbird531"
-    },
-    {
-     "n": "Jaylen Wright",
-     "p": "RB",
-     "t": "MIA",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "Justin Joly",
-     "p": "TE",
-     "t": "MIA",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "Ollie Gordon II",
-     "p": "RB",
-     "t": "MIA",
-     "h": "brettmn13"
-    },
-    {
-     "n": "Kaytron Allen",
-     "p": "RB",
-     "t": "MIA",
-     "h": "brettmn13"
-    },
-    {
-     "n": "Kyle McCord",
+     "n": "Jalen Hurts",
      "p": "QB",
-     "t": "MIA",
-     "h": "BROCKSTARxD"
+     "t": "PHI",
+     "h": "TuanonStan"
     },
     {
-     "n": "Malik Washington",
-     "p": "WR",
-     "t": "MIA",
-     "h": "BROCKSTARxD"
+     "n": "Tanner McKee",
+     "p": "QB",
+     "t": "PHI",
+     "h": "TuanonStan"
     },
     {
-     "n": "Kevin Coleman Jr.",
+     "n": "Darius Cooper",
      "p": "WR",
-     "t": "MIA",
+     "t": "PHI",
+     "h": "brettmn13"
+    },
+    {
+     "n": "Eli Stowers",
+     "p": "TE",
+     "t": "PHI",
+     "h": "brettmn13"
+    },
+    {
+     "n": "Zach Ertz",
+     "p": "TE",
+     "t": "PHI",
      "h": "butterygoop"
     },
     {
-     "n": "Jalen Tolbert",
-     "p": "WR",
-     "t": "MIA",
-     "h": "butterygoop"
-    },
-    {
-     "n": "De'Von Achane",
+     "n": "Tank Bigsby",
      "p": "RB",
-     "t": "MIA",
+     "t": "PHI",
+     "h": "Wallner"
+    },
+    {
+     "n": "DeVonta Smith",
+     "p": "WR",
+     "t": "PHI",
      "h": "DMsourbeer"
     },
     {
-     "n": "Will Kacmarek",
-     "p": "TE",
-     "t": "MIA",
-     "h": "YoungBuck04"
-    }
-   ],
-   "managers": [
-    "BROCKSTARxD",
-    "DMsourbeer",
-    "Jbird531",
-    "TuanonStan",
-    "YoungBuck04",
-    "brettmn13",
-    "butterygoop"
-   ],
-   "score": 16.0
-  },
-  {
-   "headline": "Patriots QB Tommy DeVito (ribs) questionable for MNF",
-   "url": "https://www.espn.com/nfl/story/_/id/50828840/patriots-qb-tommy-devito-ribs-questionable-mnf",
-   "date": "2026-12-20",
-   "kind": "news",
-   "teams": [
-    "NE"
-   ],
-   "named": [
-    {
-     "n": "Tommy DeVito",
-     "p": "QB",
-     "t": "NE",
-     "h": "Thnu"
-    }
-   ],
-   "lead": [
-    "Tommy DeVito"
-   ],
-   "ripple": [
-    {
-     "n": "Drake Maye",
-     "p": "QB",
-     "t": "NE",
-     "h": "Jbird531"
-    },
-    {
-     "n": "Kyle Williams",
+     "n": "Dontayvion Wicks",
      "p": "WR",
-     "t": "NE",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "Romeo Doubs",
-     "p": "WR",
-     "t": "NE",
-     "h": "brettmn13"
-    },
-    {
-     "n": "Mack Hollins",
-     "p": "WR",
-     "t": "NE",
-     "h": "BROCKSTARxD"
-    },
-    {
-     "n": "Rhamondre Stevenson",
-     "p": "RB",
-     "t": "NE",
-     "h": "butterygoop"
-    },
-    {
-     "n": "A.J. Brown",
-     "p": "WR",
-     "t": "NE",
-     "h": "butterygoop"
-    },
-    {
-     "n": "Corey Kiner",
-     "p": "RB",
-     "t": "NE",
-     "h": "HillBillyWorm"
-    },
-    {
-     "n": "DeMario Douglas",
-     "p": "WR",
-     "t": "NE",
+     "t": "PHI",
      "h": "Colt45Johnson"
     },
     {
-     "n": "TreVeyon Henderson",
+     "n": "A.J. Dillon",
      "p": "RB",
-     "t": "NE",
-     "h": "Colt45Johnson"
-    },
-    {
-     "n": "Efton Chism III",
-     "p": "WR",
-     "t": "NE",
+     "t": "PHI",
      "h": "Thnu"
     },
     {
-     "n": "Eli Raridon",
+     "n": "Dallas Goedert",
      "p": "TE",
-     "t": "NE",
+     "t": "PHI",
      "h": "YoungBuck04"
     },
     {
-     "n": "Hunter Henry",
-     "p": "TE",
-     "t": "NE",
+     "n": "Will Shipley",
+     "p": "RB",
+     "t": "PHI",
+     "h": "triccster"
+    },
+    {
+     "n": "Makai Lemon",
+     "p": "WR",
+     "t": "PHI",
      "h": "triccster"
     }
    ],
    "managers": [
-    "BROCKSTARxD",
     "Colt45Johnson",
-    "HillBillyWorm",
-    "Jbird531",
+    "DMsourbeer",
     "Thnu",
     "TuanonStan",
+    "Wallner",
     "YoungBuck04",
     "brettmn13",
     "butterygoop",
     "triccster"
    ],
    "score": 16.0
+  },
+  {
+   "headline": "Has Kaelon Black solved the 49ers' RB2 spot behind Christian McCaffrey?",
+   "url": "https://www.espn.com/nfl/story/_/id/50849159/san-francisco-49ers-christian-mccaffrey-kaelon-black-rotation",
+   "date": "2026-12-22",
+   "kind": "story",
+   "teams": [
+    "SF"
+   ],
+   "named": [
+    {
+     "n": "Christian McCaffrey",
+     "p": "RB",
+     "t": "SF",
+     "h": "BROCKSTARxD"
+    },
+    {
+     "n": "Kaelon Black",
+     "p": "RB",
+     "t": "SF",
+     "h": "brettmn13"
+    }
+   ],
+   "lead": [
+    "Christian McCaffrey",
+    "Kaelon Black"
+   ],
+   "ripple": [
+    {
+     "n": "De'Zhaun Stribling",
+     "p": "WR",
+     "t": "SF",
+     "h": "TuanonStan"
+    },
+    {
+     "n": "Brock Purdy",
+     "p": "QB",
+     "t": "SF",
+     "h": "BROCKSTARxD"
+    },
+    {
+     "n": "Brandin Cooks",
+     "p": "WR",
+     "t": "SF",
+     "h": "BROCKSTARxD"
+    },
+    {
+     "n": "Jordan Watkins",
+     "p": "WR",
+     "t": "SF",
+     "h": "Wallner"
+    },
+    {
+     "n": "Mike Evans",
+     "p": "WR",
+     "t": "SF",
+     "h": "Wallner"
+    },
+    {
+     "n": "Deebo Samuel Sr.",
+     "p": "WR",
+     "t": "SF",
+     "h": "Wallner"
+    },
+    {
+     "n": "Jordan James",
+     "p": "RB",
+     "t": "SF",
+     "h": "Colt45Johnson"
+    },
+    {
+     "n": "George Kittle",
+     "p": "TE",
+     "t": "SF",
+     "h": "Colt45Johnson"
+    },
+    {
+     "n": "Jake Tonges",
+     "p": "TE",
+     "t": "SF",
+     "h": "Colt45Johnson"
+    },
+    {
+     "n": "Demarcus Robinson",
+     "p": "WR",
+     "t": "SF",
+     "h": "Thnu"
+    },
+    {
+     "n": "Christian Kirk",
+     "p": "WR",
+     "t": "SF",
+     "h": "Thnu"
+    },
+    {
+     "n": "Luke Farrell",
+     "p": "TE",
+     "t": "SF",
+     "h": "Thnu"
+    },
+    {
+     "n": "Mac Jones",
+     "p": "QB",
+     "t": "SF",
+     "h": "YoungBuck04"
+    },
+    {
+     "n": "Keenan Allen",
+     "p": "WR",
+     "t": "SF",
+     "h": "YoungBuck04"
+    },
+    {
+     "n": "Ricky Pearsall",
+     "p": "WR",
+     "t": "SF",
+     "h": "triccster"
+    }
+   ],
+   "managers": [
+    "BROCKSTARxD",
+    "Colt45Johnson",
+    "Thnu",
+    "TuanonStan",
+    "Wallner",
+    "YoungBuck04",
+    "brettmn13",
+    "triccster"
+   ],
+   "score": 15.0
   }
  ],
  "source": "ESPN NFL news, headlines and links only",

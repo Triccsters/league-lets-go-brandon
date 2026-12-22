@@ -3087,10 +3087,12 @@
    "format": {
     "teams": 12,
     "reg_weeks": 14,
-    "playoff_weeks": [],
+    "playoff_weeks": [
+     15
+    ],
     "scoring": "full PPR, 0.5 TE premium",
     "era": "sleeper",
-    "games": 84
+    "games": 88
    },
    "champion": null,
    "runner_up": null,
@@ -3165,7 +3167,9 @@
      "name": "triccster",
      "seed": 3,
      "pf_rank": 4,
-     "playoff": []
+     "playoff": [
+      "Quarterfinal"
+     ]
     },
     {
      "h": "HillBillyWorm",
@@ -3188,7 +3192,9 @@
      "name": "Let’s go Trump Ocean",
      "seed": 4,
      "pf_rank": 3,
-     "playoff": []
+     "playoff": [
+      "Quarterfinal"
+     ]
     },
     {
      "h": "DMsourbeer",
@@ -3211,7 +3217,9 @@
      "name": "DMsourbeer",
      "seed": 5,
      "pf_rank": 6,
-     "playoff": []
+     "playoff": [
+      "Quarterfinal"
+     ]
     },
     {
      "h": "TuanonStan",
@@ -3234,7 +3242,9 @@
      "name": "Dark Brandon",
      "seed": 6,
      "pf_rank": 7,
-     "playoff": []
+     "playoff": [
+      "Quarterfinal"
+     ]
     },
     {
      "h": "Wallner",
@@ -3257,7 +3267,9 @@
      "name": "Big Nix Energy",
      "seed": 7,
      "pf_rank": 5,
-     "playoff": []
+     "playoff": [
+      "Consolation"
+     ]
     },
     {
      "h": "BROCKSTARxD",
@@ -3280,7 +3292,9 @@
      "name": "BrockSTARS",
      "seed": 8,
      "pf_rank": 8,
-     "playoff": []
+     "playoff": [
+      "Consolation"
+     ]
     },
     {
      "h": "YoungBuck04",
@@ -3303,7 +3317,9 @@
      "name": "YoungBuck04",
      "seed": 9,
      "pf_rank": 9,
-     "playoff": []
+     "playoff": [
+      "Consolation"
+     ]
     },
     {
      "h": "brettmn13",
@@ -3326,7 +3342,9 @@
      "name": "Babayka",
      "seed": 10,
      "pf_rank": 10,
-     "playoff": []
+     "playoff": [
+      "Consolation"
+     ]
     },
     {
      "h": "Thnu",
@@ -3375,27 +3393,72 @@
      "playoff": []
     }
    ],
-   "bracket": {},
+   "bracket": {
+    "Quarterfinal": [
+     {
+      "week": 15,
+      "a": "TuanonStan",
+      "pa": 128.0,
+      "b": "triccster",
+      "pb": 141.06,
+      "winner": "triccster",
+      "aname": "Dark Brandon",
+      "bname": "triccster"
+     },
+     {
+      "week": 15,
+      "a": "DMsourbeer",
+      "pa": 111.86,
+      "b": "HillBillyWorm",
+      "pb": 169.08,
+      "winner": "HillBillyWorm",
+      "aname": "DMsourbeer",
+      "bname": "Let’s go Trump Ocean"
+     }
+    ],
+    "Consolation": [
+     {
+      "week": 15,
+      "a": "brettmn13",
+      "pa": 150.48,
+      "b": "Wallner",
+      "pb": 122.84,
+      "winner": "brettmn13",
+      "aname": "Babayka",
+      "bname": "Big Nix Energy"
+     },
+     {
+      "week": 15,
+      "a": "BROCKSTARxD",
+      "pa": 98.36,
+      "b": "YoungBuck04",
+      "pb": 90.18,
+      "winner": "BROCKSTARxD",
+      "aname": "BrockSTARS",
+      "bname": "YoungBuck04"
+     }
+    ]
+   },
    "awards": [
     {
      "key": "mvp",
      "title": "MVP",
      "h": "Colt45Johnson",
      "name": "Gibble on my Njigba’s",
-     "player": "Jahmyr Gibbs",
-     "pos": "RB",
-     "detail": "Jahmyr Gibbs (RB) scored 350.9 in 12 starts for Gibble on my Njigba’s",
-     "value": 350.9
+     "player": "Jaxon Smith-Njigba",
+     "pos": "WR",
+     "detail": "Jaxon Smith-Njigba (WR) scored 354.76 in 14 starts for Gibble on my Njigba’s",
+     "value": 354.76
     },
     {
      "key": "most_valuable",
      "title": "Most valuable to his team",
-     "h": "Thnu",
-     "name": "Thnu",
-     "player": "Christian Watson",
-     "pos": "WR",
-     "detail": "Christian Watson (WR) was 16.4% of Thnu's starting points, 236.2 in 13 starts",
-     "value": 0.1635
+     "h": "BROCKSTARxD",
+     "name": "BrockSTARS",
+     "player": "Christian McCaffrey",
+     "pos": "RB",
+     "detail": "Christian McCaffrey (RB) was 17.8% of BrockSTARS's starting points, 311.9 in 14 starts",
+     "value": 0.1777
     },
     {
      "key": "record",

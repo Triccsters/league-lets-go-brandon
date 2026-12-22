@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T23:13:07+00:00",
+ "generated": "2026-12-22T13:15:12+00:00",
  "site": {
   "league_name": "Lets go Brandon",
   "season": 2026,
@@ -5430,6 +5430,50 @@
    140.64,
    false,
    null
+  ],
+  [
+   2026,
+   15,
+   "sleeper",
+   "TuanonStan",
+   128.0,
+   "triccster",
+   141.06,
+   true,
+   "Quarterfinal"
+  ],
+  [
+   2026,
+   15,
+   "sleeper",
+   "brettmn13",
+   150.48,
+   "Wallner",
+   122.84,
+   true,
+   "Consolation"
+  ],
+  [
+   2026,
+   15,
+   "sleeper",
+   "BROCKSTARxD",
+   98.36,
+   "YoungBuck04",
+   90.18,
+   true,
+   "Consolation"
+  ],
+  [
+   2026,
+   15,
+   "sleeper",
+   "DMsourbeer",
+   111.86,
+   "HillBillyWorm",
+   169.08,
+   true,
+   "Quarterfinal"
   ]
  ]
 }
