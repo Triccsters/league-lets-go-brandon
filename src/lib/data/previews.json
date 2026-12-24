@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T13:16:07+00:00",
+ "generated": "2026-12-24T13:15:29+00:00",
  "season": 2026,
  "week": 16,
  "playoff": true,
@@ -7,7 +7,7 @@
   {
    "a": "Jbird531",
    "b": "Wallner",
-   "a_win": 29.4,
+   "a_win": 29.6,
    "rec": {
     "Jbird531": [
      2,
@@ -35,8 +35,8 @@
     ]
    },
    "proj": {
-    "Jbird531": 107.77,
-    "Wallner": 133.93
+    "Jbird531": 108.0,
+    "Wallner": 133.9
    },
    "h2h": {
     "Jbird531": 2,
@@ -63,62 +63,6 @@
    ],
    "nfl": [
     {
-     "headline": "Cardinals to again start Kedon Slovis at QB, with Carson Beck as his backup",
-     "url": "https://www.espn.com/nfl/story/_/id/50801827/cardinals-again-start-kedon-slovis-qb",
-     "date": "2026-12-16",
-     "both": true,
-     "score": 18.0,
-     "touches": {
-      "Jbird531": [
-       {
-        "n": "Trey Benson",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ],
-      "Wallner": [
-       {
-        "n": "Zonovan Knight",
-        "p": "RB",
-        "how": "ripple"
-       },
-       {
-        "n": "Tyler Allgeier",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Cardinals to start Carson Beck at QB for Saints game",
-     "url": "https://www.espn.com/nfl/story/_/id/50852404/cardinals-qb-carson-beck-start-vs-saints",
-     "date": "2026-12-22",
-     "both": true,
-     "score": 17.0,
-     "touches": {
-      "Jbird531": [
-       {
-        "n": "Trey Benson",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ],
-      "Wallner": [
-       {
-        "n": "Zonovan Knight",
-        "p": "RB",
-        "how": "ripple"
-       },
-       {
-        "n": "Tyler Allgeier",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
      "headline": "Jaguars rule out Trevor Lawrence, task Quinn Ewers with division-clinching shot",
      "url": "https://www.espn.com/nfl/story/_/id/50818733/jaguars-rule-qb-trevor-lawrence-vs-texans",
      "date": "2026-12-18",
@@ -142,16 +86,72 @@
      }
     },
     {
-     "headline": "Steelers turn to Will Howard as QB1 with Mason Rudolph out with hamstring injury",
-     "url": "https://www.espn.com/nfl/story/_/id/50850741/steelers-start-howard-qb-rudolph-hamstring-injured",
+     "headline": "Cardinals confident RB Jeremiyah Love will be activated Thursday",
+     "url": "https://www.espn.com/nfl/story/_/id/50868284/cardinals-confident-rb-jeremiyah-love-activated-thursday",
+     "date": "2026-12-23",
+     "both": true,
+     "score": 16.0,
+     "touches": {
+      "Jbird531": [
+       {
+        "n": "Trey Benson",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ],
+      "Wallner": [
+       {
+        "n": "Zonovan Knight",
+        "p": "RB",
+        "how": "ripple"
+       },
+       {
+        "n": "Tyler Allgeier",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Giants' Dart works on side with trainers, but return unlikely",
+     "url": "https://www.espn.com/nfl/story/_/id/50868963/giants-dart-works-side-trainers-return-unlikely",
+     "date": "2026-12-23",
+     "both": true,
+     "score": 16.0,
+     "touches": {
+      "Jbird531": [
+       {
+        "n": "J.J. McCarthy",
+        "p": "QB",
+        "how": "ripple"
+       }
+      ],
+      "Wallner": [
+       {
+        "n": "Isaiah Likely",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Eagles to start Tanner McKee at QB vs. Texans with Joe Milton III injured",
+     "url": "https://www.espn.com/nfl/story/_/id/50857960/eagles-start-mckee-qb-vs-texans-milton-injured",
      "date": "2026-12-22",
      "both": false,
      "score": 20.0,
      "touches": {
-      "Jbird531": [
+      "Wallner": [
        {
-        "n": "Germie Bernard",
-        "p": "WR",
+        "n": "Joe Milton",
+        "p": "QB",
+        "how": "named"
+       },
+       {
+        "n": "Tank Bigsby",
+        "p": "RB",
         "how": "ripple"
        }
       ]
@@ -162,7 +162,7 @@
   {
    "a": "butterygoop",
    "b": "triccster",
-   "a_win": 75.8,
+   "a_win": 76.2,
    "rec": {
     "butterygoop": [
      11,
@@ -190,8 +190,8 @@
     ]
    },
    "proj": {
-    "butterygoop": 161.76,
-    "triccster": 127.96
+    "butterygoop": 161.52,
+    "triccster": 127.18
    },
    "h2h": {
     "butterygoop": 3,
@@ -278,39 +278,6 @@
      }
     },
     {
-     "headline": "Cardinals to again start Kedon Slovis at QB, with Carson Beck as his backup",
-     "url": "https://www.espn.com/nfl/story/_/id/50801827/cardinals-again-start-kedon-slovis-qb",
-     "date": "2026-12-16",
-     "both": true,
-     "score": 18.0,
-     "touches": {
-      "triccster": [
-       {
-        "n": "Kedon Slovis",
-        "p": "QB",
-        "how": "named"
-       }
-      ],
-      "butterygoop": [
-       {
-        "n": "Gardner Minshew II",
-        "p": "QB",
-        "how": "ripple"
-       },
-       {
-        "n": "Trey McBride",
-        "p": "TE",
-        "how": "ripple"
-       },
-       {
-        "n": "Josh Johnson",
-        "p": "QB",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
      "headline": "Falcons to start Daniel Jones at QB against Buccaneers",
      "url": "https://www.espn.com/nfl/story/_/id/50859032/falcons-start-daniel-jones-vs-bucs-sources-say",
      "date": "2026-12-23",
@@ -337,13 +304,41 @@
        }
       ]
      }
+    },
+    {
+     "headline": "Rams rule star WR Davante Adams out for Christmas showdown vs. Seahawks",
+     "url": "https://www.espn.com/nfl/story/_/id/50869338/rams-rule-davante-adams-game-vs-seahawks",
+     "date": "2026-12-24",
+     "both": true,
+     "score": 16.0,
+     "touches": {
+      "butterygoop": [
+       {
+        "n": "Kyren Williams",
+        "p": "RB",
+        "how": "ripple"
+       },
+       {
+        "n": "Blake Corum",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ],
+      "triccster": [
+       {
+        "n": "Tutu Atwell",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
     }
    ]
   },
   {
    "a": "HillBillyWorm",
    "b": "Colt45Johnson",
-   "a_win": 26.8,
+   "a_win": 26.6,
    "rec": {
     "HillBillyWorm": [
      8,
@@ -371,8 +366,8 @@
     ]
    },
    "proj": {
-    "HillBillyWorm": 141.41,
-    "Colt45Johnson": 171.27
+    "HillBillyWorm": 141.69,
+    "Colt45Johnson": 171.8
    },
    "h2h": {
     "HillBillyWorm": 0,
@@ -402,7 +397,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50850741/steelers-start-howard-qb-rudolph-hamstring-injured",
      "date": "2026-12-22",
      "both": true,
-     "score": 20.0,
+     "score": 18.0,
      "touches": {
       "HillBillyWorm": [
        {
@@ -534,7 +529,7 @@
   {
    "a": "TuanonStan",
    "b": "DMsourbeer",
-   "a_win": 42.5,
+   "a_win": 43.0,
    "rec": {
     "TuanonStan": [
      8,
@@ -562,8 +557,8 @@
     ]
    },
    "proj": {
-    "TuanonStan": 121.8,
-    "DMsourbeer": 130.87
+    "TuanonStan": 122.03,
+    "DMsourbeer": 130.49
    },
    "h2h": {
     "TuanonStan": 3,
@@ -587,39 +582,6 @@
     "Revenge game: {TuanonStan} lost in week 14"
    ],
    "nfl": [
-    {
-     "headline": "Steelers turn to Will Howard as QB1 with Mason Rudolph out with hamstring injury",
-     "url": "https://www.espn.com/nfl/story/_/id/50850741/steelers-start-howard-qb-rudolph-hamstring-injured",
-     "date": "2026-12-22",
-     "both": true,
-     "score": 20.0,
-     "touches": {
-      "TuanonStan": [
-       {
-        "n": "Drew Allar",
-        "p": "QB",
-        "how": "ripple"
-       }
-      ],
-      "DMsourbeer": [
-       {
-        "n": "Michael Pittman Jr.",
-        "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "Darnell Washington",
-        "p": "TE",
-        "how": "ripple"
-       },
-       {
-        "n": "Pierre Strong",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
     {
      "headline": "Eagles to start Tanner McKee at QB vs. Texans with Joe Milton III injured",
      "url": "https://www.espn.com/nfl/story/_/id/50857960/eagles-start-mckee-qb-vs-texans-milton-injured",
@@ -649,6 +611,39 @@
      }
     },
     {
+     "headline": "Steelers turn to Will Howard as QB1 with Mason Rudolph out with hamstring injury",
+     "url": "https://www.espn.com/nfl/story/_/id/50850741/steelers-start-howard-qb-rudolph-hamstring-injured",
+     "date": "2026-12-22",
+     "both": true,
+     "score": 18.0,
+     "touches": {
+      "TuanonStan": [
+       {
+        "n": "Drew Allar",
+        "p": "QB",
+        "how": "ripple"
+       }
+      ],
+      "DMsourbeer": [
+       {
+        "n": "Michael Pittman Jr.",
+        "p": "WR",
+        "how": "ripple"
+       },
+       {
+        "n": "Darnell Washington",
+        "p": "TE",
+        "how": "ripple"
+       },
+       {
+        "n": "Pierre Strong",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
      "headline": "Falcons stun Commanders despite London, Robinson being sidelined with injuries",
      "url": "https://www.espn.com/nfl/story/_/id/50839214/falcons-wr-drake-london-suffers-concussion-commanders",
      "date": "2026-12-20",
@@ -672,22 +667,22 @@
      }
     },
     {
-     "headline": "Cardinals to again start Kedon Slovis at QB, with Carson Beck as his backup",
-     "url": "https://www.espn.com/nfl/story/_/id/50801827/cardinals-again-start-kedon-slovis-qb",
-     "date": "2026-12-16",
+     "headline": "Falcons to start Daniel Jones at QB against Buccaneers",
+     "url": "https://www.espn.com/nfl/story/_/id/50859032/falcons-start-daniel-jones-vs-bucs-sources-say",
+     "date": "2026-12-23",
      "both": true,
-     "score": 18.0,
+     "score": 17.5,
      "touches": {
-      "DMsourbeer": [
-       {
-        "n": "Carson Beck",
-        "p": "QB",
-        "how": "named"
-       }
-      ],
       "TuanonStan": [
        {
-        "n": "Michael Wilson",
+        "n": "Kyle Pitts Sr.",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ],
+      "DMsourbeer": [
+       {
+        "n": "Zachariah Branch",
         "p": "WR",
         "how": "ripple"
        }
@@ -699,7 +694,7 @@
   {
    "a": "brettmn13",
    "b": "BROCKSTARxD",
-   "a_win": 42.9,
+   "a_win": 44.1,
    "rec": {
     "brettmn13": [
      4,
@@ -727,8 +722,8 @@
     ]
    },
    "proj": {
-    "brettmn13": 114.31,
-    "BROCKSTARxD": 122.99
+    "brettmn13": 115.86,
+    "BROCKSTARxD": 123.0
    },
    "h2h": {
     "brettmn13": 2,
@@ -809,21 +804,33 @@
      }
     },
     {
-     "headline": "Steelers turn to Will Howard as QB1 with Mason Rudolph out with hamstring injury",
-     "url": "https://www.espn.com/nfl/story/_/id/50850741/steelers-start-howard-qb-rudolph-hamstring-injured",
-     "date": "2026-12-22",
-     "both": false,
-     "score": 20.0,
+     "headline": "Giants' Dart works on side with trainers, but return unlikely",
+     "url": "https://www.espn.com/nfl/story/_/id/50868963/giants-dart-works-side-trainers-return-unlikely",
+     "date": "2026-12-23",
+     "both": true,
+     "score": 16.0,
      "touches": {
-      "brettmn13": [
+      "BROCKSTARxD": [
        {
-        "n": "Will Howard",
+        "n": "Jaxson Dart",
         "p": "QB",
         "how": "named"
        },
        {
-        "n": "DK Metcalf",
+        "n": "Malachi Fields",
         "p": "WR",
+        "how": "ripple"
+       }
+      ],
+      "brettmn13": [
+       {
+        "n": "Theo Johnson",
+        "p": "TE",
+        "how": "ripple"
+       },
+       {
+        "n": "Jameis Winston",
+        "p": "QB",
         "how": "ripple"
        }
       ]
@@ -855,7 +862,7 @@
   {
    "a": "Thnu",
    "b": "YoungBuck04",
-   "a_win": 46.9,
+   "a_win": 45.4,
    "rec": {
     "Thnu": [
      4,
@@ -883,8 +890,8 @@
     ]
    },
    "proj": {
-    "Thnu": 114.08,
-    "YoungBuck04": 117.85
+    "Thnu": 112.49,
+    "YoungBuck04": 118.02
    },
    "h2h": {
     "Thnu": 1,
@@ -932,62 +939,6 @@
      }
     },
     {
-     "headline": "Cardinals to again start Kedon Slovis at QB, with Carson Beck as his backup",
-     "url": "https://www.espn.com/nfl/story/_/id/50801827/cardinals-again-start-kedon-slovis-qb",
-     "date": "2026-12-16",
-     "both": true,
-     "score": 18.0,
-     "touches": {
-      "Thnu": [
-       {
-        "n": "Jeremiyah Love",
-        "p": "RB",
-        "how": "named"
-       }
-      ],
-      "YoungBuck04": [
-       {
-        "n": "Kendrick Bourne",
-        "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "James Conner",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Cardinals to start Carson Beck at QB for Saints game",
-     "url": "https://www.espn.com/nfl/story/_/id/50852404/cardinals-qb-carson-beck-start-vs-saints",
-     "date": "2026-12-22",
-     "both": true,
-     "score": 17.0,
-     "touches": {
-      "Thnu": [
-       {
-        "n": "Jeremiyah Love",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ],
-      "YoungBuck04": [
-       {
-        "n": "Kendrick Bourne",
-        "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "James Conner",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
      "headline": "49ers' Mike Evans, Deebo Samuel likely not out long term",
      "url": "https://www.espn.com/nfl/story/_/id/50820622/49ers-mike-evans-deebo-samuel-likely-not-long-term",
      "date": "2026-12-18",
@@ -1024,6 +975,57 @@
        }
       ]
      }
+    },
+    {
+     "headline": "Rams rule star WR Davante Adams out for Christmas showdown vs. Seahawks",
+     "url": "https://www.espn.com/nfl/story/_/id/50869338/rams-rule-davante-adams-game-vs-seahawks",
+     "date": "2026-12-24",
+     "both": true,
+     "score": 16.0,
+     "touches": {
+      "Thnu": [
+       {
+        "n": "Davante Adams",
+        "p": "WR",
+        "how": "named"
+       }
+      ],
+      "YoungBuck04": [
+       {
+        "n": "Tyler Higbee",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Cardinals confident RB Jeremiyah Love will be activated Thursday",
+     "url": "https://www.espn.com/nfl/story/_/id/50868284/cardinals-confident-rb-jeremiyah-love-activated-thursday",
+     "date": "2026-12-23",
+     "both": true,
+     "score": 16.0,
+     "touches": {
+      "Thnu": [
+       {
+        "n": "Jeremiyah Love",
+        "p": "RB",
+        "how": "named"
+       }
+      ],
+      "YoungBuck04": [
+       {
+        "n": "Kendrick Bourne",
+        "p": "WR",
+        "how": "ripple"
+       },
+       {
+        "n": "James Conner",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
     }
    ]
   }
@@ -1031,6 +1033,6 @@
  "league_note": "",
  "byline": "",
  "note": "Win chances use each team's scoring this season, pulled toward last season while the sample is small.",
- "nfl_read_at": "2026-12-23T13:16+00:00",
+ "nfl_read_at": "2026-12-24T13:15+00:00",
  "nfl_note": "NFL headlines from ESPN that touch a player on either roster. A 'ripple' player was not in the headline; he plays on that NFL offence, so the story moves his value too."
 }
