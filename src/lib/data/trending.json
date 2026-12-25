@@ -6,106 +6,106 @@
    "n": "Emanuel Wilson",
    "p": "RB",
    "t": "SEA",
-   "c": 2653344,
+   "c": 2919807,
    "h": "BROCKSTARxD"
   },
   {
    "n": "New Orleans Saints",
    "p": "DEF",
    "t": "NO",
-   "c": 1625190,
+   "c": 1864615,
    "h": null
-  },
-  {
-   "n": "Tommy Tremble",
-   "p": "TE",
-   "t": "CAR",
-   "c": 1533580,
-   "h": "Thnu"
-  },
-  {
-   "n": "Brian Robinson Jr.",
-   "p": "RB",
-   "t": "ATL",
-   "c": 1267452,
-   "h": "HillBillyWorm"
   },
   {
    "n": "Tank Bigsby",
    "p": "RB",
    "t": "PHI",
-   "c": 1138340,
+   "c": 1684844,
    "h": "Wallner"
   },
   {
-   "n": "Raheim Sanders",
+   "n": "Brian Robinson Jr.",
    "p": "RB",
-   "t": "CLE",
-   "c": 1032072,
-   "h": "TuanonStan"
+   "t": "ATL",
+   "c": 1430382,
+   "h": "HillBillyWorm"
   },
   {
-   "n": "Josh Williams",
-   "p": "RB",
-   "t": "TB",
-   "c": 1025541,
-   "h": "brettmn13"
+   "n": "Tommy Tremble",
+   "p": "TE",
+   "t": "CAR",
+   "c": 1248952,
+   "h": "Thnu"
   },
   {
    "n": "Fernando Mendoza",
    "p": "QB",
    "t": "LV",
-   "c": 965664,
+   "c": 1121104,
    "h": "Jbird531"
   },
   {
    "n": "Gunnar Helm",
    "p": "TE",
    "t": "TEN",
-   "c": 890799,
+   "c": 1035874,
    "h": "DMsourbeer"
   },
   {
    "n": "Elic Ayomanor",
    "p": "WR",
    "t": "TEN",
-   "c": 858924,
+   "c": 945108,
    "h": "butterygoop"
   },
   {
-   "n": "Sean Tucker",
+   "n": "Raheim Sanders",
    "p": "RB",
-   "t": "TB",
-   "c": 792882,
-   "h": "brettmn13"
-  },
-  {
-   "n": "Houston Texans",
-   "p": "DEF",
-   "t": "HOU",
-   "c": 605290,
-   "h": null
-  },
-  {
-   "n": "Matt Gay",
-   "p": "K",
-   "t": "LV",
-   "c": 540170,
-   "h": null
+   "t": "CLE",
+   "c": 915360,
+   "h": "TuanonStan"
   },
   {
    "n": "Detroit Lions",
    "p": "DEF",
    "t": "DET",
-   "c": 538551,
+   "c": 642474,
    "h": null
   },
   {
-   "n": "Jason Sanders",
-   "p": "K",
-   "t": "NYJ",
-   "c": 463755,
+   "n": "Houston Texans",
+   "p": "DEF",
+   "t": "HOU",
+   "c": 642225,
    "h": null
+  },
+  {
+   "n": "Sean Tucker",
+   "p": "RB",
+   "t": "TB",
+   "c": 618966,
+   "h": "brettmn13"
+  },
+  {
+   "n": "Matt Gay",
+   "p": "K",
+   "t": "LV",
+   "c": 611670,
+   "h": null
+  },
+  {
+   "n": "Spencer Rattler",
+   "p": "QB",
+   "t": "NO",
+   "c": 486080,
+   "h": "DMsourbeer"
+  },
+  {
+   "n": "Pat Bryant",
+   "p": "WR",
+   "t": "DEN",
+   "c": 472272,
+   "h": "Wallner"
   }
  ],
  "drop": [
@@ -113,105 +113,105 @@
    "n": "Josh Williams",
    "p": "RB",
    "t": "TB",
-   "c": 1207809,
+   "c": 1300239,
    "h": "brettmn13"
   },
   {
    "n": "Isiah Pacheco",
    "p": "RB",
    "t": "DET",
-   "c": 919176,
+   "c": 895632,
    "h": "DMsourbeer"
   },
   {
    "n": "Sione Vaki",
    "p": "RB",
    "t": "DET",
-   "c": 903308,
+   "c": 773927,
    "h": "butterygoop"
   },
   {
    "n": "Cade Otton",
    "p": "TE",
    "t": "TB",
-   "c": 698922,
+   "c": 761670,
    "h": "Colt45Johnson"
   },
   {
    "n": "Washington Commanders",
    "p": "DEF",
    "t": "WAS",
-   "c": 604142,
+   "c": 703101,
    "h": null
-  },
-  {
-   "n": "Chris Rodriguez Jr.",
-   "p": "RB",
-   "t": "JAX",
-   "c": 594252,
-   "h": "BROCKSTARxD"
   },
   {
    "n": "Raheim Sanders",
    "p": "RB",
    "t": "CLE",
-   "c": 591496,
+   "c": 666056,
    "h": "TuanonStan"
-  },
-  {
-   "n": "Darren Waller",
-   "p": "TE",
-   "t": "CAR",
-   "c": 558189,
-   "h": "butterygoop"
   },
   {
    "n": "Emmett Johnson",
    "p": "RB",
    "t": "KC",
-   "c": 553446,
+   "c": 583956,
    "h": "YoungBuck04"
   },
   {
    "n": "Cleveland Browns",
    "p": "DEF",
    "t": "CLE",
-   "c": 547932,
+   "c": 515417,
    "h": null
+  },
+  {
+   "n": "Chris Rodriguez Jr.",
+   "p": "RB",
+   "t": "JAX",
+   "c": 499311,
+   "h": "BROCKSTARxD"
   },
   {
    "n": "Tyler Higbee",
    "p": "TE",
    "t": "LAR",
-   "c": 481473,
+   "c": 498528,
    "h": "YoungBuck04"
   },
   {
    "n": "Ted Hurst III",
    "p": "WR",
    "t": "TB",
-   "c": 461172,
+   "c": 482742,
    "h": "TuanonStan"
   },
   {
-   "n": "Konata Mumpfield",
-   "p": "WR",
-   "t": "LAR",
-   "c": 411336,
-   "h": "DMsourbeer"
+   "n": "Darren Waller",
+   "p": "TE",
+   "t": "CAR",
+   "c": 458676,
+   "h": "butterygoop"
   },
   {
    "n": "Shedeur Sanders",
    "p": "QB",
    "t": "CLE",
-   "c": 408264,
+   "c": 425872,
    "h": "YoungBuck04"
+  },
+  {
+   "n": "Konata Mumpfield",
+   "p": "WR",
+   "t": "LAR",
+   "c": 422928,
+   "h": "DMsourbeer"
   },
   {
    "n": "Omar Cooper Jr.",
    "p": "WR",
    "t": "NYJ",
-   "c": 383008,
+   "c": 412120,
    "h": "Jbird531"
   }
  ]
