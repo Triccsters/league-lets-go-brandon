@@ -1109,14 +1109,14 @@
        "@@BROCKSTARxD",
        4,
        8,
-       26.9,
+       27.0,
        "Win now"
       ],
       [
        "@@Colt45Johnson",
        9,
        3,
-       26.2,
+       26.3,
        "Built for later"
       ],
       [
@@ -1289,6 +1289,13 @@
       ],
       [
        "@@Colt45Johnson",
+       "Khalil Herbert",
+       28,
+       1,
+       "-"
+      ],
+      [
+       "@@Colt45Johnson",
        "Chuba Hubbard",
        27,
        1,
@@ -1360,13 +1367,6 @@
       [
        "@@Wallner",
        "Jonathan Taylor",
-       27,
-       5,
-       "-"
-      ],
-      [
-       "@@Wallner",
-       "Travis Etienne Jr.",
        27,
        5,
        "-"
