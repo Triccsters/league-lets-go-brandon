@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T13:15:35+00:00",
+ "generated": "2026-12-27T13:15:23+00:00",
  "season": 2026,
  "week": 16,
  "playoff": true,
@@ -7,7 +7,7 @@
   {
    "a": "Jbird531",
    "b": "Wallner",
-   "a_win": 30.2,
+   "a_win": 30.7,
    "rec": {
     "Jbird531": [
      2,
@@ -35,8 +35,8 @@
     ]
    },
    "proj": {
-    "Jbird531": 108.12,
-    "Wallner": 133.19
+    "Jbird531": 108.14,
+    "Wallner": 132.45
    },
    "h2h": {
     "Jbird531": 2,
@@ -61,6 +61,39 @@
     "{Wallner} owns this series 7-2"
    ],
    "nfl": [
+    {
+     "headline": "Star QBs face looming questions as NFL braces for potentially historic offseason",
+     "url": "https://www.espn.com/nfl/story/_/id/50885832/nfl-braces-historically-busy-offseason-qbs",
+     "date": "2026-12-27",
+     "both": true,
+     "score": 26.0,
+     "touches": {
+      "Wallner": [
+       {
+        "n": "Lamar Jackson",
+        "p": "QB",
+        "how": "named"
+       },
+       {
+        "n": "Bo Nix",
+        "p": "QB",
+        "how": "named"
+       }
+      ],
+      "Jbird531": [
+       {
+        "n": "J.J. McCarthy",
+        "p": "QB",
+        "how": "named"
+       },
+       {
+        "n": "Drake Maye",
+        "p": "QB",
+        "how": "named"
+       }
+      ]
+     }
+    },
     {
      "headline": "Bills' DJ Moore returns from injury scare to catch game-winning TD",
      "url": "https://www.espn.com/nfl/story/_/id/50881668/bills-wr-dj-moore-returns-injury-scare-catch-key-td",
@@ -113,50 +146,17 @@
      }
     },
     {
-     "headline": "Jaguars' Trevor Lawrence clears concussion protocol, to start",
-     "url": "https://www.espn.com/nfl/story/_/id/50874761/jaguars-trevor-lawrence-clears-concussion-protocol-start",
-     "date": "2026-12-24",
-     "both": true,
-     "score": 16.0,
-     "touches": {
-      "Jbird531": [
-       {
-        "n": "Josh Cameron",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ],
-      "Wallner": [
-       {
-        "n": "Parker Washington",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Receivers Evans, Samuel among four 49ers ruled out Sunday",
-     "url": "https://www.espn.com/nfl/story/_/id/50879937/receivers-evans-samuel-four-49ers-ruled-sunday",
+     "headline": "Bengals' Chase Brown out vs. Colts; Samaje Perine to be RB1",
+     "url": "https://www.espn.com/nfl/story/_/id/50886237/bengals-chase-brown-vs-colts-samaje-perine-rb1",
      "date": "2026-12-26",
      "both": false,
      "score": 20.0,
      "touches": {
       "Wallner": [
        {
-        "n": "Mike Evans",
-        "p": "WR",
+        "n": "Chase Brown",
+        "p": "RB",
         "how": "named"
-       },
-       {
-        "n": "Deebo Samuel Sr.",
-        "p": "WR",
-        "how": "named"
-       },
-       {
-        "n": "Jordan Watkins",
-        "p": "WR",
-        "how": "ripple"
        }
       ]
      }
@@ -166,7 +166,7 @@
   {
    "a": "butterygoop",
    "b": "triccster",
-   "a_win": 76.4,
+   "a_win": 76.2,
    "rec": {
     "butterygoop": [
      11,
@@ -195,7 +195,7 @@
    },
    "proj": {
     "butterygoop": 161.65,
-    "triccster": 126.96
+    "triccster": 127.2
    },
    "h2h": {
     "butterygoop": 3,
@@ -220,6 +220,29 @@
     "Upset watch: {triccster} is the underdog"
    ],
    "nfl": [
+    {
+     "headline": "Star QBs face looming questions as NFL braces for potentially historic offseason",
+     "url": "https://www.espn.com/nfl/story/_/id/50885832/nfl-braces-historically-busy-offseason-qbs",
+     "date": "2026-12-27",
+     "both": true,
+     "score": 26.0,
+     "touches": {
+      "triccster": [
+       {
+        "n": "Tyler Shough",
+        "p": "QB",
+        "how": "named"
+       }
+      ],
+      "butterygoop": [
+       {
+        "n": "C.J. Stroud",
+        "p": "QB",
+        "how": "named"
+       }
+      ]
+     }
+    },
     {
      "headline": "Falcons without star RB Bijan Robinson, WR Drake London vs. Buccaneers",
      "url": "https://www.espn.com/nfl/story/_/id/50879618/falcons-star-rb-robinson-wr-london-vs-buccaneers",
@@ -253,7 +276,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50857960/eagles-start-mckee-qb-vs-texans-milton-injured",
      "date": "2026-12-22",
      "both": true,
-     "score": 18.0,
+     "score": 17.0,
      "touches": {
       "butterygoop": [
        {
@@ -313,36 +336,13 @@
        }
       ]
      }
-    },
-    {
-     "headline": "Browns RB Judkins to return from 2-game absence vs. Ravens",
-     "url": "https://www.espn.com/nfl/story/_/id/50879760/browns-rb-judkins-return-2-game-absence-vs-ravens",
-     "date": "2026-12-25",
-     "both": true,
-     "score": 16.0,
-     "touches": {
-      "butterygoop": [
-       {
-        "n": "Dillon Gabriel",
-        "p": "QB",
-        "how": "ripple"
-       }
-      ],
-      "triccster": [
-       {
-        "n": "Harold Fannin Jr.",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ]
-     }
     }
    ]
   },
   {
    "a": "HillBillyWorm",
    "b": "Colt45Johnson",
-   "a_win": 25.9,
+   "a_win": 26.0,
    "rec": {
     "HillBillyWorm": [
      8,
@@ -370,8 +370,8 @@
     ]
    },
    "proj": {
-    "HillBillyWorm": 140.9,
-    "Colt45Johnson": 172.02
+    "HillBillyWorm": 140.64,
+    "Colt45Johnson": 171.68
    },
    "h2h": {
     "HillBillyWorm": 0,
@@ -396,6 +396,77 @@
     "Upset watch: {HillBillyWorm} is the underdog"
    ],
    "nfl": [
+    {
+     "headline": "Star QBs face looming questions as NFL braces for potentially historic offseason",
+     "url": "https://www.espn.com/nfl/story/_/id/50885832/nfl-braces-historically-busy-offseason-qbs",
+     "date": "2026-12-27",
+     "both": true,
+     "score": 26.0,
+     "touches": {
+      "Colt45Johnson": [
+       {
+        "n": "Kirk Cousins",
+        "p": "QB",
+        "how": "named"
+       },
+       {
+        "n": "Joe Burrow",
+        "p": "QB",
+        "how": "named"
+       },
+       {
+        "n": "Dak Prescott",
+        "p": "QB",
+        "how": "named"
+       }
+      ],
+      "HillBillyWorm": [
+       {
+        "n": "Justin Herbert",
+        "p": "QB",
+        "how": "named"
+       },
+       {
+        "n": "Sam Darnold",
+        "p": "QB",
+        "how": "named"
+       },
+       {
+        "n": "Caleb Williams",
+        "p": "QB",
+        "how": "named"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Bengals' Chase Brown out vs. Colts; Samaje Perine to be RB1",
+     "url": "https://www.espn.com/nfl/story/_/id/50886237/bengals-chase-brown-vs-colts-samaje-perine-rb1",
+     "date": "2026-12-26",
+     "both": true,
+     "score": 20.0,
+     "touches": {
+      "HillBillyWorm": [
+       {
+        "n": "Colbie Young",
+        "p": "WR",
+        "how": "ripple"
+       },
+       {
+        "n": "Tee Higgins",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ],
+      "Colt45Johnson": [
+       {
+        "n": "Joe Burrow",
+        "p": "QB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
     {
      "headline": "Falcons without star RB Bijan Robinson, WR Drake London vs. Buccaneers",
      "url": "https://www.espn.com/nfl/story/_/id/50879618/falcons-star-rb-robinson-wr-london-vs-buccaneers",
@@ -466,59 +537,13 @@
        }
       ]
      }
-    },
-    {
-     "headline": "Packers' Zaire Franklin adamant he did not try to injure Kyle Monangai",
-     "url": "https://www.espn.com/nfl/story/_/id/50880467/packers-franklin-adamant-did-not-try-injure-monangai",
-     "date": "2026-12-26",
-     "both": true,
-     "score": 16.0,
-     "touches": {
-      "HillBillyWorm": [
-       {
-        "n": "Caleb Williams",
-        "p": "QB",
-        "how": "ripple"
-       }
-      ],
-      "Colt45Johnson": [
-       {
-        "n": "Rome Odunze",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Bears TE Colston Loveland set to return Christmas Day against Packers",
-     "url": "https://www.espn.com/nfl/story/_/id/50875118/bears-colston-loveland-set-return-christmas-day-vs-packers",
-     "date": "2026-12-24",
-     "both": true,
-     "score": 16.0,
-     "touches": {
-      "HillBillyWorm": [
-       {
-        "n": "Caleb Williams",
-        "p": "QB",
-        "how": "ripple"
-       }
-      ],
-      "Colt45Johnson": [
-       {
-        "n": "Rome Odunze",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
     }
    ]
   },
   {
    "a": "TuanonStan",
    "b": "DMsourbeer",
-   "a_win": 43.3,
+   "a_win": 44.0,
    "rec": {
     "TuanonStan": [
      8,
@@ -546,8 +571,8 @@
     ]
    },
    "proj": {
-    "TuanonStan": 122.35,
-    "DMsourbeer": 130.43
+    "TuanonStan": 123.27,
+    "DMsourbeer": 130.5
    },
    "h2h": {
     "TuanonStan": 3,
@@ -572,6 +597,62 @@
    ],
    "nfl": [
     {
+     "headline": "Star QBs face looming questions as NFL braces for potentially historic offseason",
+     "url": "https://www.espn.com/nfl/story/_/id/50885832/nfl-braces-historically-busy-offseason-qbs",
+     "date": "2026-12-27",
+     "both": true,
+     "score": 26.0,
+     "touches": {
+      "TuanonStan": [
+       {
+        "n": "Jalen Hurts",
+        "p": "QB",
+        "how": "named"
+       },
+       {
+        "n": "Matthew Stafford",
+        "p": "QB",
+        "how": "named"
+       }
+      ],
+      "DMsourbeer": [
+       {
+        "n": "Geno Smith",
+        "p": "QB",
+        "how": "named"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Bengals' Chase Brown out vs. Colts; Samaje Perine to be RB1",
+     "url": "https://www.espn.com/nfl/story/_/id/50886237/bengals-chase-brown-vs-colts-samaje-perine-rb1",
+     "date": "2026-12-26",
+     "both": true,
+     "score": 20.0,
+     "touches": {
+      "TuanonStan": [
+       {
+        "n": "Samaje Perine",
+        "p": "RB",
+        "how": "named"
+       }
+      ],
+      "DMsourbeer": [
+       {
+        "n": "Mike Gesicki",
+        "p": "TE",
+        "how": "ripple"
+       },
+       {
+        "n": "Jack Endries",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
      "headline": "Falcons without star RB Bijan Robinson, WR Drake London vs. Buccaneers",
      "url": "https://www.espn.com/nfl/story/_/id/50879618/falcons-star-rb-robinson-wr-london-vs-buccaneers",
      "date": "2026-12-25",
@@ -588,34 +669,6 @@
       "DMsourbeer": [
        {
         "n": "Zachariah Branch",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Eagles to start Tanner McKee at QB vs. Texans with Joe Milton III injured",
-     "url": "https://www.espn.com/nfl/story/_/id/50857960/eagles-start-mckee-qb-vs-texans-milton-injured",
-     "date": "2026-12-22",
-     "both": true,
-     "score": 18.0,
-     "touches": {
-      "TuanonStan": [
-       {
-        "n": "Tanner McKee",
-        "p": "QB",
-        "how": "named"
-       },
-       {
-        "n": "Jalen Hurts",
-        "p": "QB",
-        "how": "ripple"
-       }
-      ],
-      "DMsourbeer": [
-       {
-        "n": "DeVonta Smith",
         "p": "WR",
         "how": "ripple"
        }
@@ -644,46 +697,13 @@
        }
       ]
      }
-    },
-    {
-     "headline": "Steelers turn to Will Howard as QB1 with Mason Rudolph out with hamstring injury",
-     "url": "https://www.espn.com/nfl/story/_/id/50850741/steelers-start-howard-qb-rudolph-hamstring-injured",
-     "date": "2026-12-22",
-     "both": true,
-     "score": 17.0,
-     "touches": {
-      "TuanonStan": [
-       {
-        "n": "Drew Allar",
-        "p": "QB",
-        "how": "ripple"
-       }
-      ],
-      "DMsourbeer": [
-       {
-        "n": "Michael Pittman Jr.",
-        "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "Darnell Washington",
-        "p": "TE",
-        "how": "ripple"
-       },
-       {
-        "n": "Pierre Strong",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ]
-     }
     }
    ]
   },
   {
    "a": "brettmn13",
    "b": "BROCKSTARxD",
-   "a_win": 44.1,
+   "a_win": 43.8,
    "rec": {
     "brettmn13": [
      4,
@@ -711,8 +731,8 @@
     ]
    },
    "proj": {
-    "brettmn13": 115.98,
-    "BROCKSTARxD": 123.09
+    "brettmn13": 115.83,
+    "BROCKSTARxD": 123.32
    },
    "h2h": {
     "brettmn13": 2,
@@ -736,6 +756,62 @@
     "Revenge game: {BROCKSTARxD} lost in week 8"
    ],
    "nfl": [
+    {
+     "headline": "Star QBs face looming questions as NFL braces for potentially historic offseason",
+     "url": "https://www.espn.com/nfl/story/_/id/50885832/nfl-braces-historically-busy-offseason-qbs",
+     "date": "2026-12-27",
+     "both": true,
+     "score": 26.0,
+     "touches": {
+      "BROCKSTARxD": [
+       {
+        "n": "Jaxson Dart",
+        "p": "QB",
+        "how": "named"
+       }
+      ],
+      "brettmn13": [
+       {
+        "n": "Malik Willis",
+        "p": "QB",
+        "how": "named"
+       },
+       {
+        "n": "Bryce Young",
+        "p": "QB",
+        "how": "named"
+       },
+       {
+        "n": "Jayden Daniels",
+        "p": "QB",
+        "how": "named"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Bengals' Chase Brown out vs. Colts; Samaje Perine to be RB1",
+     "url": "https://www.espn.com/nfl/story/_/id/50886237/bengals-chase-brown-vs-colts-samaje-perine-rb1",
+     "date": "2026-12-26",
+     "both": true,
+     "score": 20.0,
+     "touches": {
+      "brettmn13": [
+       {
+        "n": "Joe Flacco",
+        "p": "QB",
+        "how": "ripple"
+       }
+      ],
+      "BROCKSTARxD": [
+       {
+        "n": "Andrei Iosivas",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
     {
      "headline": "Receivers Evans, Samuel among four 49ers ruled out Sunday",
      "url": "https://www.espn.com/nfl/story/_/id/50879937/receivers-evans-samuel-four-49ers-ruled-sunday",
@@ -791,57 +867,13 @@
        }
       ]
      }
-    },
-    {
-     "headline": "Bills' DJ Moore returns from injury scare to catch game-winning TD",
-     "url": "https://www.espn.com/nfl/story/_/id/50881668/bills-wr-dj-moore-returns-injury-scare-catch-key-td",
-     "date": "2026-12-26",
-     "both": true,
-     "score": 17.0,
-     "touches": {
-      "brettmn13": [
-       {
-        "n": "Ray Davis",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ],
-      "BROCKSTARxD": [
-       {
-        "n": "Tyrell Shavers",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Eagles to start Tanner McKee at QB vs. Texans with Joe Milton III injured",
-     "url": "https://www.espn.com/nfl/story/_/id/50857960/eagles-start-mckee-qb-vs-texans-milton-injured",
-     "date": "2026-12-22",
-     "both": false,
-     "score": 18.0,
-     "touches": {
-      "brettmn13": [
-       {
-        "n": "Darius Cooper",
-        "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "Eli Stowers",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ]
-     }
     }
    ]
   },
   {
    "a": "Thnu",
    "b": "YoungBuck04",
-   "a_win": 46.5,
+   "a_win": 46.4,
    "rec": {
     "Thnu": [
      4,
@@ -869,8 +901,8 @@
     ]
    },
    "proj": {
-    "Thnu": 113.53,
-    "YoungBuck04": 117.75
+    "Thnu": 113.47,
+    "YoungBuck04": 117.85
    },
    "h2h": {
     "Thnu": 1,
@@ -933,29 +965,6 @@
      }
     },
     {
-     "headline": "Eagles to start Tanner McKee at QB vs. Texans with Joe Milton III injured",
-     "url": "https://www.espn.com/nfl/story/_/id/50857960/eagles-start-mckee-qb-vs-texans-milton-injured",
-     "date": "2026-12-22",
-     "both": true,
-     "score": 18.0,
-     "touches": {
-      "Thnu": [
-       {
-        "n": "A.J. Dillon",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ],
-      "YoungBuck04": [
-       {
-        "n": "Dallas Goedert",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
      "headline": "Bills' DJ Moore returns from injury scare to catch game-winning TD",
      "url": "https://www.espn.com/nfl/story/_/id/50881668/bills-wr-dj-moore-returns-injury-scare-catch-key-td",
      "date": "2026-12-26",
@@ -973,6 +982,29 @@
        {
         "n": "Ty Johnson",
         "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Eagles to start Tanner McKee at QB vs. Texans with Joe Milton III injured",
+     "url": "https://www.espn.com/nfl/story/_/id/50857960/eagles-start-mckee-qb-vs-texans-milton-injured",
+     "date": "2026-12-22",
+     "both": true,
+     "score": 17.0,
+     "touches": {
+      "Thnu": [
+       {
+        "n": "A.J. Dillon",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ],
+      "YoungBuck04": [
+       {
+        "n": "Dallas Goedert",
+        "p": "TE",
         "how": "ripple"
        }
       ]
@@ -1012,6 +1044,6 @@
  "league_note": "",
  "byline": "",
  "note": "Win chances use each team's scoring this season, pulled toward last season while the sample is small.",
- "nfl_read_at": "2026-12-26T13:15+00:00",
+ "nfl_read_at": "2026-12-27T13:15+00:00",
  "nfl_note": "NFL headlines from ESPN that touch a player on either roster. A 'ripple' player was not in the headline; he plays on that NFL offence, so the story moves his value too."
 }
