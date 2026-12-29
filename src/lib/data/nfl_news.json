@@ -1,7 +1,7 @@
 {
- "read_at": "2026-12-28T13:15+00:00",
+ "read_at": "2026-12-29T13:15+00:00",
  "days": 7,
- "count": 107,
+ "count": 114,
  "items": [
   {
    "headline": "Star QBs face looming questions as NFL braces for potentially historic offseason",
@@ -371,236 +371,112 @@
     "brettmn13",
     "triccster"
    ],
-   "score": 20.0
+   "score": 18.0
   },
   {
-   "headline": "Receivers Evans, Samuel among four 49ers ruled out Sunday",
-   "url": "https://www.espn.com/nfl/story/_/id/50879937/receivers-evans-samuel-four-49ers-ruled-sunday",
-   "date": "2026-12-26",
+   "headline": "Patriots' Drake Maye to remain out vs. Broncos but could return for season finale",
+   "url": "https://www.espn.com/nfl/story/_/id/50902045/patriots-qb-drake-maye-not-practicing-likely-vs-broncos",
+   "date": "2026-12-28",
    "kind": "news",
    "teams": [
-    "SF"
+    "NE"
    ],
    "named": [
     {
-     "n": "Mike Evans",
-     "p": "WR",
-     "t": "SF",
-     "h": "Wallner"
+     "n": "Drake Maye",
+     "p": "QB",
+     "t": "NE",
+     "h": "Jbird531"
     },
     {
-     "n": "Deebo Samuel Sr.",
-     "p": "WR",
-     "t": "SF",
-     "h": "Wallner"
+     "n": "Tommy DeVito",
+     "p": "QB",
+     "t": "NE",
+     "h": "Thnu"
     }
    ],
    "lead": [
-    "Mike Evans",
-    "Deebo Samuel Sr."
+    "Drake Maye"
    ],
    "ripple": [
     {
-     "n": "De'Zhaun Stribling",
+     "n": "Kyle Williams",
      "p": "WR",
-     "t": "SF",
+     "t": "NE",
      "h": "TuanonStan"
     },
     {
-     "n": "Kaelon Black",
-     "p": "RB",
-     "t": "SF",
+     "n": "Romeo Doubs",
+     "p": "WR",
+     "t": "NE",
      "h": "brettmn13"
     },
     {
-     "n": "Brock Purdy",
-     "p": "QB",
-     "t": "SF",
+     "n": "Mack Hollins",
+     "p": "WR",
+     "t": "NE",
      "h": "BROCKSTARxD"
     },
     {
-     "n": "Christian McCaffrey",
+     "n": "Rhamondre Stevenson",
      "p": "RB",
-     "t": "SF",
-     "h": "BROCKSTARxD"
+     "t": "NE",
+     "h": "butterygoop"
     },
     {
-     "n": "Brandin Cooks",
+     "n": "A.J. Brown",
      "p": "WR",
-     "t": "SF",
-     "h": "BROCKSTARxD"
+     "t": "NE",
+     "h": "butterygoop"
     },
     {
-     "n": "Jordan Watkins",
-     "p": "WR",
-     "t": "SF",
-     "h": "Wallner"
-    },
-    {
-     "n": "Jordan James",
+     "n": "Corey Kiner",
      "p": "RB",
-     "t": "SF",
-     "h": "Colt45Johnson"
+     "t": "NE",
+     "h": "HillBillyWorm"
     },
     {
-     "n": "George Kittle",
-     "p": "TE",
-     "t": "SF",
-     "h": "Colt45Johnson"
-    },
-    {
-     "n": "Jake Tonges",
-     "p": "TE",
-     "t": "SF",
-     "h": "Colt45Johnson"
-    },
-    {
-     "n": "Demarcus Robinson",
+     "n": "DeMario Douglas",
      "p": "WR",
-     "t": "SF",
-     "h": "Thnu"
+     "t": "NE",
+     "h": "Colt45Johnson"
     },
     {
-     "n": "Christian Kirk",
+     "n": "TreVeyon Henderson",
+     "p": "RB",
+     "t": "NE",
+     "h": "Colt45Johnson"
+    },
+    {
+     "n": "Efton Chism III",
      "p": "WR",
-     "t": "SF",
+     "t": "NE",
      "h": "Thnu"
     },
     {
-     "n": "Luke Farrell",
+     "n": "Eli Raridon",
      "p": "TE",
-     "t": "SF",
-     "h": "Thnu"
-    },
-    {
-     "n": "Mac Jones",
-     "p": "QB",
-     "t": "SF",
+     "t": "NE",
      "h": "YoungBuck04"
     },
     {
-     "n": "Keenan Allen",
-     "p": "WR",
-     "t": "SF",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "Ricky Pearsall",
-     "p": "WR",
-     "t": "SF",
+     "n": "Hunter Henry",
+     "p": "TE",
+     "t": "NE",
      "h": "triccster"
     }
    ],
    "managers": [
     "BROCKSTARxD",
     "Colt45Johnson",
-    "Thnu",
-    "TuanonStan",
-    "Wallner",
-    "YoungBuck04",
-    "brettmn13",
-    "triccster"
-   ],
-   "score": 18.0
-  },
-  {
-   "headline": "Steelers turn to Will Howard as QB1 with Mason Rudolph out with hamstring injury",
-   "url": "https://www.espn.com/nfl/story/_/id/50850741/steelers-start-howard-qb-rudolph-hamstring-injured",
-   "date": "2026-12-22",
-   "kind": "news",
-   "teams": [
-    "CAR",
-    "PIT"
-   ],
-   "named": [
-    {
-     "n": "Will Howard",
-     "p": "QB",
-     "t": "PIT",
-     "h": "brettmn13"
-    },
-    {
-     "n": "Mason Rudolph",
-     "p": "QB",
-     "t": "PIT",
-     "h": "YoungBuck04"
-    }
-   ],
-   "lead": [
-    "Will Howard",
-    "Mason Rudolph"
-   ],
-   "ripple": [
-    {
-     "n": "Germie Bernard",
-     "p": "WR",
-     "t": "PIT",
-     "h": "Jbird531"
-    },
-    {
-     "n": "Drew Allar",
-     "p": "QB",
-     "t": "PIT",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "DK Metcalf",
-     "p": "WR",
-     "t": "PIT",
-     "h": "brettmn13"
-    },
-    {
-     "n": "Jaylen Warren",
-     "p": "RB",
-     "t": "PIT",
-     "h": "butterygoop"
-    },
-    {
-     "n": "Michael Pittman Jr.",
-     "p": "WR",
-     "t": "PIT",
-     "h": "DMsourbeer"
-    },
-    {
-     "n": "Darnell Washington",
-     "p": "TE",
-     "t": "PIT",
-     "h": "DMsourbeer"
-    },
-    {
-     "n": "Pierre Strong",
-     "p": "RB",
-     "t": "PIT",
-     "h": "DMsourbeer"
-    },
-    {
-     "n": "Pat Freiermuth",
-     "p": "TE",
-     "t": "PIT",
-     "h": "HillBillyWorm"
-    },
-    {
-     "n": "Roman Wilson",
-     "p": "WR",
-     "t": "PIT",
-     "h": "HillBillyWorm"
-    },
-    {
-     "n": "Rico Dowdle",
-     "p": "RB",
-     "t": "PIT",
-     "h": "Colt45Johnson"
-    }
-   ],
-   "managers": [
-    "Colt45Johnson",
-    "DMsourbeer",
     "HillBillyWorm",
     "Jbird531",
+    "Thnu",
     "TuanonStan",
     "YoungBuck04",
     "brettmn13",
-    "butterygoop"
+    "butterygoop",
+    "triccster"
    ],
    "score": 17.0
   },
@@ -718,6 +594,210 @@
    "score": 17.0
   },
   {
+   "headline": "Giants' J.J. McCarthy injures right thumb in loss to Lions, will know more Tue.",
+   "url": "https://www.espn.com/nfl/story/_/id/50907648/giants-qb-jj-mccarthy-injures-right-thumb-loss-lions",
+   "date": "2026-12-29",
+   "kind": "news",
+   "teams": [
+    "NYG"
+   ],
+   "named": [
+    {
+     "n": "J.J. McCarthy",
+     "p": "QB",
+     "t": "NYG",
+     "h": "Jbird531"
+    }
+   ],
+   "lead": [
+    "J.J. McCarthy"
+   ],
+   "ripple": [
+    {
+     "n": "Theo Johnson",
+     "p": "TE",
+     "t": "NYG",
+     "h": "brettmn13"
+    },
+    {
+     "n": "Jameis Winston",
+     "p": "QB",
+     "t": "NYG",
+     "h": "brettmn13"
+    },
+    {
+     "n": "Malachi Fields",
+     "p": "WR",
+     "t": "NYG",
+     "h": "BROCKSTARxD"
+    },
+    {
+     "n": "Jaxson Dart",
+     "p": "QB",
+     "t": "NYG",
+     "h": "BROCKSTARxD"
+    },
+    {
+     "n": "Isaiah Likely",
+     "p": "TE",
+     "t": "NYG",
+     "h": "Wallner"
+    },
+    {
+     "n": "Malik Nabers",
+     "p": "WR",
+     "t": "NYG",
+     "h": "Colt45Johnson"
+    },
+    {
+     "n": "Darnell Mooney",
+     "p": "WR",
+     "t": "NYG",
+     "h": "Thnu"
+    },
+    {
+     "n": "Tyrone Tracy Jr.",
+     "p": "RB",
+     "t": "NYG",
+     "h": "triccster"
+    },
+    {
+     "n": "Cam Skattebo",
+     "p": "RB",
+     "t": "NYG",
+     "h": "triccster"
+    },
+    {
+     "n": "Devin Singletary",
+     "p": "RB",
+     "t": "NYG",
+     "h": "triccster"
+    }
+   ],
+   "managers": [
+    "BROCKSTARxD",
+    "Colt45Johnson",
+    "Jbird531",
+    "Thnu",
+    "Wallner",
+    "brettmn13",
+    "triccster"
+   ],
+   "score": 16.0
+  },
+  {
+   "headline": "Cardinals sticking with QB Carson Beck despite 3 INTs vs. Saints",
+   "url": "https://www.espn.com/nfl/story/_/id/50904035/cardinals-qb-carson-beck-start-week-vs-raiders",
+   "date": "2026-12-28",
+   "kind": "news",
+   "teams": [
+    "ARI"
+   ],
+   "named": [
+    {
+     "n": "Carson Beck",
+     "p": "QB",
+     "t": "ARI",
+     "h": "DMsourbeer"
+    }
+   ],
+   "lead": [
+    "Carson Beck"
+   ],
+   "ripple": [
+    {
+     "n": "Trey Benson",
+     "p": "RB",
+     "t": "ARI",
+     "h": "Jbird531"
+    },
+    {
+     "n": "Michael Wilson",
+     "p": "WR",
+     "t": "ARI",
+     "h": "TuanonStan"
+    },
+    {
+     "n": "Reggie Virgil",
+     "p": "WR",
+     "t": "ARI",
+     "h": "brettmn13"
+    },
+    {
+     "n": "Harrison Wallace III",
+     "p": "WR",
+     "t": "ARI",
+     "h": "brettmn13"
+    },
+    {
+     "n": "Gardner Minshew II",
+     "p": "QB",
+     "t": "ARI",
+     "h": "butterygoop"
+    },
+    {
+     "n": "Trey McBride",
+     "p": "TE",
+     "t": "ARI",
+     "h": "butterygoop"
+    },
+    {
+     "n": "Josh Johnson",
+     "p": "QB",
+     "t": "ARI",
+     "h": "butterygoop"
+    },
+    {
+     "n": "Zonovan Knight",
+     "p": "RB",
+     "t": "ARI",
+     "h": "Wallner"
+    },
+    {
+     "n": "Tyler Allgeier",
+     "p": "RB",
+     "t": "ARI",
+     "h": "Wallner"
+    },
+    {
+     "n": "Jeremiyah Love",
+     "p": "RB",
+     "t": "ARI",
+     "h": "Thnu"
+    },
+    {
+     "n": "Kendrick Bourne",
+     "p": "WR",
+     "t": "ARI",
+     "h": "YoungBuck04"
+    },
+    {
+     "n": "James Conner",
+     "p": "RB",
+     "t": "ARI",
+     "h": "YoungBuck04"
+    },
+    {
+     "n": "Kedon Slovis",
+     "p": "QB",
+     "t": "ARI",
+     "h": "triccster"
+    }
+   ],
+   "managers": [
+    "DMsourbeer",
+    "Jbird531",
+    "Thnu",
+    "TuanonStan",
+    "Wallner",
+    "YoungBuck04",
+    "brettmn13",
+    "butterygoop",
+    "triccster"
+   ],
+   "score": 16.0
+  },
+  {
    "headline": "Falcons QB Daniel Jones expected to start in Week 17 against Saints",
    "url": "https://www.espn.com/nfl/story/_/id/50895352/falcons-qb-daniel-jones-expected-start-week-17",
    "date": "2026-12-28",
@@ -805,6 +885,93 @@
     "TuanonStan",
     "butterygoop",
     "triccster"
+   ],
+   "score": 16.0
+  },
+  {
+   "headline": "Sources: Packers LB Franklin expected to be fined, not suspended for Monangai play",
+   "url": "https://www.espn.com/nfl/story/_/id/50904019/packers-not-expecting-franklin-suspension-monangai-injury",
+   "date": "2026-12-28",
+   "kind": "news",
+   "teams": [
+    "CHI",
+    "GB"
+   ],
+   "named": [
+    {
+     "n": "Kyle Monangai",
+     "p": "RB",
+     "t": "CHI",
+     "h": "Jbird531"
+    }
+   ],
+   "lead": [
+    "Kyle Monangai"
+   ],
+   "ripple": [
+    {
+     "n": "Colston Loveland",
+     "p": "TE",
+     "t": "CHI",
+     "h": "Jbird531"
+    },
+    {
+     "n": "Luther Burden III",
+     "p": "WR",
+     "t": "CHI",
+     "h": "TuanonStan"
+    },
+    {
+     "n": "D'Andre Swift",
+     "p": "RB",
+     "t": "CHI",
+     "h": "brettmn13"
+    },
+    {
+     "n": "Cole Kmet",
+     "p": "TE",
+     "t": "CHI",
+     "h": "butterygoop"
+    },
+    {
+     "n": "Caleb Williams",
+     "p": "QB",
+     "t": "CHI",
+     "h": "HillBillyWorm"
+    },
+    {
+     "n": "Rome Odunze",
+     "p": "WR",
+     "t": "CHI",
+     "h": "Colt45Johnson"
+    },
+    {
+     "n": "Sam Roush",
+     "p": "TE",
+     "t": "CHI",
+     "h": "YoungBuck04"
+    },
+    {
+     "n": "Roschon Johnson",
+     "p": "RB",
+     "t": "CHI",
+     "h": "YoungBuck04"
+    },
+    {
+     "n": "Zavion Thomas",
+     "p": "WR",
+     "t": "CHI",
+     "h": "YoungBuck04"
+    }
+   ],
+   "managers": [
+    "Colt45Johnson",
+    "HillBillyWorm",
+    "Jbird531",
+    "TuanonStan",
+    "YoungBuck04",
+    "brettmn13",
+    "butterygoop"
    ],
    "score": 16.0
   },
@@ -1007,89 +1174,120 @@
    "score": 16.0
   },
   {
-   "headline": "Sources: Bears' Kyle Monangai avoided major injury on Zaire Franklin leg grab",
-   "url": "https://www.espn.com/nfl/story/_/id/50891303/sources-bears-kyle-monangai-avoids-major-knee-injury",
-   "date": "2026-12-27",
+   "headline": "Commanders turn to another ex-49er to aid hurting WR corps, sign Jauan Jennings",
+   "url": "https://www.espn.com/nfl/story/_/id/50902991/commanders-sign-wr-jauan-jennings-practice-squad",
+   "date": "2026-12-28",
    "kind": "news",
    "teams": [
-    "CHI",
-    "GB"
+    "WAS"
    ],
    "named": [
     {
-     "n": "Kyle Monangai",
-     "p": "RB",
-     "t": "CHI",
-     "h": "Jbird531"
+     "n": "Jauan Jennings",
+     "p": "WR",
+     "t": "",
+     "h": "Colt45Johnson"
     }
    ],
    "lead": [
-    "Kyle Monangai"
+    "Jauan Jennings"
    ],
    "ripple": [
     {
-     "n": "Colston Loveland",
-     "p": "TE",
-     "t": "CHI",
+     "n": "Devin Neal",
+     "p": "RB",
+     "t": "WAS",
      "h": "Jbird531"
     },
     {
-     "n": "Luther Burden III",
+     "n": "Luke McCaffrey",
      "p": "WR",
-     "t": "CHI",
+     "t": "WAS",
      "h": "TuanonStan"
     },
     {
-     "n": "D'Andre Swift",
+     "n": "Rachaad White",
      "p": "RB",
-     "t": "CHI",
+     "t": "WAS",
+     "h": "TuanonStan"
+    },
+    {
+     "n": "Chig Okonkwo",
+     "p": "TE",
+     "t": "WAS",
+     "h": "TuanonStan"
+    },
+    {
+     "n": "Jayden Daniels",
+     "p": "QB",
+     "t": "WAS",
      "h": "brettmn13"
     },
     {
-     "n": "Cole Kmet",
-     "p": "TE",
-     "t": "CHI",
-     "h": "butterygoop"
+     "n": "Jacory Croskey-Merritt",
+     "p": "RB",
+     "t": "WAS",
+     "h": "brettmn13"
     },
     {
-     "n": "Caleb Williams",
-     "p": "QB",
-     "t": "CHI",
+     "n": "Jeremy McNichols",
+     "p": "RB",
+     "t": "WAS",
+     "h": "BROCKSTARxD"
+    },
+    {
+     "n": "Terry McLaurin",
+     "p": "WR",
+     "t": "WAS",
+     "h": "Wallner"
+    },
+    {
+     "n": "Treylon Burks",
+     "p": "WR",
+     "t": "WAS",
+     "h": "Wallner"
+    },
+    {
+     "n": "Austin Ekeler",
+     "p": "RB",
+     "t": "WAS",
      "h": "HillBillyWorm"
     },
     {
-     "n": "Rome Odunze",
+     "n": "Brandon Aiyuk",
      "p": "WR",
-     "t": "CHI",
-     "h": "Colt45Johnson"
+     "t": "WAS",
+     "h": "Thnu"
     },
     {
-     "n": "Sam Roush",
-     "p": "TE",
-     "t": "CHI",
+     "n": "Marcus Mariota",
+     "p": "QB",
+     "t": "WAS",
      "h": "YoungBuck04"
     },
     {
-     "n": "Roschon Johnson",
-     "p": "RB",
-     "t": "CHI",
+     "n": "Stefon Diggs",
+     "p": "WR",
+     "t": "WAS",
      "h": "YoungBuck04"
     },
     {
-     "n": "Zavion Thomas",
+     "n": "Antonio Williams",
      "p": "WR",
-     "t": "CHI",
+     "t": "WAS",
      "h": "YoungBuck04"
     }
    ],
    "managers": [
+    "BROCKSTARxD",
     "Colt45Johnson",
     "HillBillyWorm",
     "Jbird531",
+    "Thnu",
     "TuanonStan",
+    "Wallner",
     "YoungBuck04",
-    "brettmn13",
-    "butterygoop"
+    "brettmn13"
    ],
    "score": 16.0
   },
@@ -1176,105 +1374,6 @@
     "Wallner",
     "brettmn13",
     "triccster"
-   ],
-   "score": 16.0
-  },
-  {
-   "headline": "Steelers rule out TE Pat Freiermuth (knee, hamstring)",
-   "url": "https://www.espn.com/nfl/story/_/id/50885262/steelers-rule-te-pat-freiermuth-knee-hamstring",
-   "date": "2026-12-26",
-   "kind": "news",
-   "teams": [
-    "PIT"
-   ],
-   "named": [
-    {
-     "n": "Pat Freiermuth",
-     "p": "TE",
-     "t": "PIT",
-     "h": "HillBillyWorm"
-    }
-   ],
-   "lead": [
-    "Pat Freiermuth"
-   ],
-   "ripple": [
-    {
-     "n": "Germie Bernard",
-     "p": "WR",
-     "t": "PIT",
-     "h": "Jbird531"
-    },
-    {
-     "n": "Drew Allar",
-     "p": "QB",
-     "t": "PIT",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "Will Howard",
-     "p": "QB",
-     "t": "PIT",
-     "h": "brettmn13"
-    },
-    {
-     "n": "DK Metcalf",
-     "p": "WR",
-     "t": "PIT",
-     "h": "brettmn13"
-    },
-    {
-     "n": "Jaylen Warren",
-     "p": "RB",
-     "t": "PIT",
-     "h": "butterygoop"
-    },
-    {
-     "n": "Michael Pittman Jr.",
-     "p": "WR",
-     "t": "PIT",
-     "h": "DMsourbeer"
-    },
-    {
-     "n": "Darnell Washington",
-     "p": "TE",
-     "t": "PIT",
-     "h": "DMsourbeer"
-    },
-    {
-     "n": "Pierre Strong",
-     "p": "RB",
-     "t": "PIT",
-     "h": "DMsourbeer"
-    },
-    {
-     "n": "Roman Wilson",
-     "p": "WR",
-     "t": "PIT",
-     "h": "HillBillyWorm"
-    },
-    {
-     "n": "Rico Dowdle",
-     "p": "RB",
-     "t": "PIT",
-     "h": "Colt45Johnson"
-    },
-    {
-     "n": "Mason Rudolph",
-     "p": "QB",
-     "t": "PIT",
-     "h": "YoungBuck04"
-    }
-   ],
-   "managers": [
-    "Colt45Johnson",
-    "DMsourbeer",
-    "HillBillyWorm",
-    "Jbird531",
-    "TuanonStan",
-    "YoungBuck04",
-    "brettmn13",
-    "butterygoop"
    ],
    "score": 16.0
   },
@@ -1369,113 +1468,6 @@
     "triccster"
    ],
    "score": 16.0
-  },
-  {
-   "headline": "Sources: Drake Maye likely to practice next week, could play for Pats in Week 18",
-   "url": "https://www.espn.com/nfl/story/_/id/50885553/sources-patriots-drake-maye-likely-practice-next-week",
-   "date": "2026-12-27",
-   "kind": "news",
-   "teams": [
-    "NE"
-   ],
-   "named": [
-    {
-     "n": "Drake Maye",
-     "p": "QB",
-     "t": "NE",
-     "h": "Jbird531"
-    },
-    {
-     "n": "Tommy DeVito",
-     "p": "QB",
-     "t": "NE",
-     "h": "Thnu"
-    }
-   ],
-   "lead": [
-    "Drake Maye"
-   ],
-   "ripple": [
-    {
-     "n": "Kyle Williams",
-     "p": "WR",
-     "t": "NE",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "Romeo Doubs",
-     "p": "WR",
-     "t": "NE",
-     "h": "brettmn13"
-    },
-    {
-     "n": "Mack Hollins",
-     "p": "WR",
-     "t": "NE",
-     "h": "BROCKSTARxD"
-    },
-    {
-     "n": "Rhamondre Stevenson",
-     "p": "RB",
-     "t": "NE",
-     "h": "butterygoop"
-    },
-    {
-     "n": "A.J. Brown",
-     "p": "WR",
-     "t": "NE",
-     "h": "butterygoop"
-    },
-    {
-     "n": "Corey Kiner",
-     "p": "RB",
-     "t": "NE",
-     "h": "HillBillyWorm"
-    },
-    {
-     "n": "DeMario Douglas",
-     "p": "WR",
-     "t": "NE",
-     "h": "Colt45Johnson"
-    },
-    {
-     "n": "TreVeyon Henderson",
-     "p": "RB",
-     "t": "NE",
-     "h": "Colt45Johnson"
-    },
-    {
-     "n": "Efton Chism III",
-     "p": "WR",
-     "t": "NE",
-     "h": "Thnu"
-    },
-    {
-     "n": "Eli Raridon",
-     "p": "TE",
-     "t": "NE",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "Hunter Henry",
-     "p": "TE",
-     "t": "NE",
-     "h": "triccster"
-    }
-   ],
-   "managers": [
-    "BROCKSTARxD",
-    "Colt45Johnson",
-    "HillBillyWorm",
-    "Jbird531",
-    "Thnu",
-    "TuanonStan",
-    "YoungBuck04",
-    "brettmn13",
-    "butterygoop",
-    "triccster"
-   ],
-   "score": 15.0
   }
  ],
  "source": "ESPN NFL news, headlines and links only",

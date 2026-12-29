@@ -3088,11 +3088,12 @@
     "teams": 12,
     "reg_weeks": 14,
     "playoff_weeks": [
-     15
+     15,
+     16
     ],
     "scoring": "full PPR, 0.5 TE premium",
     "era": "sleeper",
-    "games": 88
+    "games": 94
    },
    "champion": null,
    "runner_up": null,
@@ -3121,7 +3122,9 @@
      "name": "Gibble on my Njigba’s",
      "seed": 1,
      "pf_rank": 1,
-     "playoff": []
+     "playoff": [
+      "Semifinal"
+     ]
     },
     {
      "h": "butterygoop",
@@ -3144,7 +3147,9 @@
      "name": "Black guys like tonay",
      "seed": 2,
      "pf_rank": 2,
-     "playoff": []
+     "playoff": [
+      "Semifinal"
+     ]
     },
     {
      "h": "triccster",
@@ -3168,7 +3173,8 @@
      "seed": 3,
      "pf_rank": 4,
      "playoff": [
-      "Quarterfinal"
+      "Quarterfinal",
+      "Semifinal"
      ]
     },
     {
@@ -3193,7 +3199,8 @@
      "seed": 4,
      "pf_rank": 3,
      "playoff": [
-      "Quarterfinal"
+      "Quarterfinal",
+      "Semifinal"
      ]
     },
     {
@@ -3218,6 +3225,7 @@
      "seed": 5,
      "pf_rank": 6,
      "playoff": [
+      "5th place",
       "Quarterfinal"
      ]
     },
@@ -3243,6 +3251,7 @@
      "seed": 6,
      "pf_rank": 7,
      "playoff": [
+      "5th place",
       "Quarterfinal"
      ]
     },
@@ -3367,7 +3376,9 @@
      "name": "Thnu",
      "seed": 11,
      "pf_rank": 11,
-     "playoff": []
+     "playoff": [
+      "Consolation"
+     ]
     },
     {
      "h": "Jbird531",
@@ -3390,7 +3401,9 @@
      "name": "The dirty somalian",
      "seed": 12,
      "pf_rank": 12,
-     "playoff": []
+     "playoff": [
+      "Consolation"
+     ]
     }
    ],
    "bracket": {
@@ -3436,6 +3449,70 @@
       "winner": "BROCKSTARxD",
       "aname": "BrockSTARS",
       "bname": "YoungBuck04"
+     },
+     {
+      "week": 16,
+      "a": "Jbird531",
+      "pa": 88.12,
+      "b": "Wallner",
+      "pb": 129.76,
+      "winner": "Wallner",
+      "aname": "The dirty somalian",
+      "bname": "Big Nix Energy"
+     },
+     {
+      "week": 16,
+      "a": "brettmn13",
+      "pa": 115.8,
+      "b": "BROCKSTARxD",
+      "pb": 88.42,
+      "winner": "brettmn13",
+      "aname": "Babayka",
+      "bname": "BrockSTARS"
+     },
+     {
+      "week": 16,
+      "a": "Thnu",
+      "pa": 85.42,
+      "b": "YoungBuck04",
+      "pb": 85.16,
+      "winner": "Thnu",
+      "aname": "Thnu",
+      "bname": "YoungBuck04"
+     }
+    ],
+    "5th place": [
+     {
+      "week": 16,
+      "a": "TuanonStan",
+      "pa": 141.7,
+      "b": "DMsourbeer",
+      "pb": 123.04,
+      "winner": "TuanonStan",
+      "aname": "Dark Brandon",
+      "bname": "DMsourbeer"
+     }
+    ],
+    "Semifinal": [
+     {
+      "week": 16,
+      "a": "butterygoop",
+      "pa": 111.7,
+      "b": "triccster",
+      "pb": 100.5,
+      "winner": "butterygoop",
+      "aname": "Black guys like tonay",
+      "bname": "triccster"
+     },
+     {
+      "week": 16,
+      "a": "HillBillyWorm",
+      "pa": 127.22,
+      "b": "Colt45Johnson",
+      "pb": 172.26,
+      "winner": "Colt45Johnson",
+      "aname": "Let’s go Trump Ocean",
+      "bname": "Gibble on my Njigba’s"
      }
     ]
    },
@@ -3447,8 +3524,8 @@
      "name": "Gibble on my Njigba’s",
      "player": "Jaxon Smith-Njigba",
      "pos": "WR",
-     "detail": "Jaxon Smith-Njigba (WR) scored 354.76 in 14 starts for Gibble on my Njigba’s",
-     "value": 354.76
+     "detail": "Jaxon Smith-Njigba (WR) scored 381.96 in 15 starts for Gibble on my Njigba’s",
+     "value": 381.96
     },
     {
      "key": "most_valuable",
@@ -3457,8 +3534,8 @@
      "name": "BrockSTARS",
      "player": "Christian McCaffrey",
      "pos": "RB",
-     "detail": "Christian McCaffrey (RB) was 17.8% of BrockSTARS's starting points, 311.9 in 14 starts",
-     "value": 0.1777
+     "detail": "Christian McCaffrey (RB) was 18.3% of BrockSTARS's starting points, 321.6 in 15 starts",
+     "value": 0.1833
     },
     {
      "key": "record",
@@ -3559,10 +3636,10 @@
     {
      "key": "closest",
      "title": "Closest game",
-     "h": "YoungBuck04",
-     "name": "YoungBuck04",
-     "detail": "beat BrockSTARS by 0.46 in week 4",
-     "value": 0.46
+     "h": "Thnu",
+     "name": "Thnu",
+     "detail": "beat YoungBuck04 by 0.26 in week 16",
+     "value": 0.26
     },
     {
      "key": "hard_luck",
@@ -3575,10 +3652,10 @@
     {
      "key": "cheap_win",
      "title": "Fewest points in a win",
-     "h": "TuanonStan",
-     "name": "Dark Brandon",
-     "detail": "won with 92.9 over Big Nix Energy in week 11",
-     "value": 92.9
+     "h": "Thnu",
+     "name": "Thnu",
+     "detail": "won with 85.42 over YoungBuck04 in week 16",
+     "value": 85.42
     }
    ]
   }
