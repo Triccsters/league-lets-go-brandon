@@ -1,0 +1,2073 @@
+{
+ "slug": "2026-w16",
+ "masthead": "Lets go Brandon Weekly",
+ "tagline": "The Lets go Brandon league newsletter · est. 2022 · Week 16, the semifinals",
+ "headline": "Monday night kept Colt45Johnson alive, and butterygoop is waiting",
+ "dek": "The top two seeds play for it, two night games decide Triccster's semifinal, and the closest game in league history happened elsewhere.",
+ "lead": "Colt45Johnson won its semifinal by 45.04. It still took Monday night. Without the points from that game, HillBillyWorm wins the semifinal by 0.96.",
+ "used_notes": [],
+ "managers": [],
+ "moves": {
+  "intro": "",
+  "items": []
+ },
+ "trends": [],
+ "history": [],
+ "ahead": "Colt45Johnson takes a 13-game winning streak into the title game against butterygoop, and HillBillyWorm meets Triccster for third.",
+ "gotw": {
+  "week": 17,
+  "teams": [
+   "butterygoop",
+   "Colt45Johnson"
+  ]
+ },
+ "nfl": {
+  "read_at": "2026-12-30T13:15+00:00",
+  "note": "Headlines as ESPN reported them on the date shown. Injury and depth-chart news can change before kickoff.",
+  "intro": "The headlines that touch this league's rosters.",
+  "items": [
+   {
+    "headline": "Star QBs face looming questions as NFL braces for potentially historic offseason",
+    "url": "https://www.espn.com/nfl/story/_/id/50885832/nfl-braces-historically-busy-offseason-qbs",
+    "date": "2026-12-27",
+    "kind": "news",
+    "teams": [],
+    "named": [
+     {
+      "n": "Lamar Jackson",
+      "p": "QB",
+      "t": "BAL",
+      "h": "Wallner"
+     },
+     {
+      "n": "Jalen Hurts",
+      "p": "QB",
+      "t": "PHI",
+      "h": "TuanonStan"
+     },
+     {
+      "n": "Matthew Stafford",
+      "p": "QB",
+      "t": "LAR",
+      "h": "TuanonStan"
+     },
+     {
+      "n": "Kirk Cousins",
+      "p": "QB",
+      "t": "MIN",
+      "h": "Colt45Johnson"
+     },
+     {
+      "n": "Joe Burrow",
+      "p": "QB",
+      "t": "CIN",
+      "h": "Colt45Johnson"
+     },
+     {
+      "n": "Justin Herbert",
+      "p": "QB",
+      "t": "LAC",
+      "h": "HillBillyWorm"
+     },
+     {
+      "n": "Dak Prescott",
+      "p": "QB",
+      "t": "DAL",
+      "h": "Colt45Johnson"
+     },
+     {
+      "n": "Geno Smith",
+      "p": "QB",
+      "t": "NYJ",
+      "h": "DMsourbeer"
+     },
+     {
+      "n": "Tyler Shough",
+      "p": "QB",
+      "t": "NO",
+      "h": "triccster"
+     },
+     {
+      "n": "Shedeur Sanders",
+      "p": "QB",
+      "t": "CLE",
+      "h": "YoungBuck04"
+     },
+     {
+      "n": "J.J. McCarthy",
+      "p": "QB",
+      "t": "NYG",
+      "h": "Jbird531"
+     },
+     {
+      "n": "Jaxson Dart",
+      "p": "QB",
+      "t": "NYG",
+      "h": "BROCKSTARxD"
+     },
+     {
+      "n": "Malik Willis",
+      "p": "QB",
+      "t": "MIA",
+      "h": "brettmn13"
+     },
+     {
+      "n": "Sam Darnold",
+      "p": "QB",
+      "t": "SEA",
+      "h": "HillBillyWorm"
+     },
+     {
+      "n": "Bryce Young",
+      "p": "QB",
+      "t": "CAR",
+      "h": "brettmn13"
+     },
+     {
+      "n": "C.J. Stroud",
+      "p": "QB",
+      "t": "HOU",
+      "h": "butterygoop"
+     },
+     {
+      "n": "Caleb Williams",
+      "p": "QB",
+      "t": "CHI",
+      "h": "HillBillyWorm"
+     },
+     {
+      "n": "Jayden Daniels",
+      "p": "QB",
+      "t": "WAS",
+      "h": "brettmn13"
+     },
+     {
+      "n": "Drake Maye",
+      "p": "QB",
+      "t": "NE",
+      "h": "Jbird531"
+     },
+     {
+      "n": "Bo Nix",
+      "p": "QB",
+      "t": "DEN",
+      "h": "Wallner"
+     }
+    ],
+    "lead": [],
+    "ripple": [],
+    "managers": [
+     "BROCKSTARxD",
+     "Colt45Johnson",
+     "DMsourbeer",
+     "HillBillyWorm",
+     "Jbird531",
+     "TuanonStan",
+     "Wallner",
+     "YoungBuck04",
+     "brettmn13",
+     "butterygoop",
+     "triccster"
+    ],
+    "note": "The offseason quarterback questions reach most of the league, Triccster's Tyler Shough included."
+   },
+   {
+    "headline": "Steelers to start QB Drew Allar in Week 17 after rookie replaces Will Howard",
+    "url": "https://www.espn.com/nfl/story/_/id/50896428/steelers-stick-drew-allar-qb1-week-17",
+    "date": "2026-12-28",
+    "kind": "news",
+    "teams": [
+     "PIT"
+    ],
+    "named": [
+     {
+      "n": "Drew Allar",
+      "p": "QB",
+      "t": "PIT",
+      "h": "TuanonStan"
+     },
+     {
+      "n": "Will Howard",
+      "p": "QB",
+      "t": "PIT",
+      "h": "brettmn13"
+     }
+    ],
+    "lead": [
+     "Drew Allar",
+     "Will Howard"
+    ],
+    "ripple": [
+     {
+      "n": "Germie Bernard",
+      "p": "WR",
+      "t": "PIT",
+      "h": "Jbird531"
+     },
+     {
+      "n": "DK Metcalf",
+      "p": "WR",
+      "t": "PIT",
+      "h": "brettmn13"
+     },
+     {
+      "n": "Jaylen Warren",
+      "p": "RB",
+      "t": "PIT",
+      "h": "butterygoop"
+     },
+     {
+      "n": "Michael Pittman Jr.",
+      "p": "WR",
+      "t": "PIT",
+      "h": "DMsourbeer"
+     },
+     {
+      "n": "Darnell Washington",
+      "p": "TE",
+      "t": "PIT",
+      "h": "DMsourbeer"
+     },
+     {
+      "n": "Pierre Strong",
+      "p": "RB",
+      "t": "PIT",
+      "h": "DMsourbeer"
+     },
+     {
+      "n": "Pat Freiermuth",
+      "p": "TE",
+      "t": "PIT",
+      "h": "HillBillyWorm"
+     },
+     {
+      "n": "Roman Wilson",
+      "p": "WR",
+      "t": "PIT",
+      "h": "HillBillyWorm"
+     },
+     {
+      "n": "Rico Dowdle",
+      "p": "RB",
+      "t": "PIT",
+      "h": "Colt45Johnson"
+     },
+     {
+      "n": "Mason Rudolph",
+      "p": "QB",
+      "t": "PIT",
+      "h": "YoungBuck04"
+     }
+    ],
+    "managers": [
+     "Colt45Johnson",
+     "DMsourbeer",
+     "HillBillyWorm",
+     "Jbird531",
+     "TuanonStan",
+     "YoungBuck04",
+     "brettmn13",
+     "butterygoop"
+    ],
+    "note": "Drew Allar starting in Pittsburgh matters to TuanonStan, who rosters him, and to brettmn13, who has Will Howard."
+   },
+   {
+    "headline": "Giants QB J.J. McCarthy has fractured thumb, to miss a 'few weeks'",
+    "url": "https://www.espn.com/nfl/story/_/id/50910489/sources-giants-qb-jj-mccarthy-fractured-thumb",
+    "date": "2026-12-30",
+    "kind": "news",
+    "teams": [
+     "NYG"
+    ],
+    "named": [
+     {
+      "n": "J.J. McCarthy",
+      "p": "QB",
+      "t": "NYG",
+      "h": "Jbird531"
+     },
+     {
+      "n": "Jameis Winston",
+      "p": "QB",
+      "t": "NYG",
+      "h": "brettmn13"
+     }
+    ],
+    "lead": [
+     "J.J. McCarthy"
+    ],
+    "ripple": [
+     {
+      "n": "Theo Johnson",
+      "p": "TE",
+      "t": "NYG",
+      "h": "brettmn13"
+     },
+     {
+      "n": "Malachi Fields",
+      "p": "WR",
+      "t": "NYG",
+      "h": "BROCKSTARxD"
+     },
+     {
+      "n": "Jaxson Dart",
+      "p": "QB",
+      "t": "NYG",
+      "h": "BROCKSTARxD"
+     },
+     {
+      "n": "Isaiah Likely",
+      "p": "TE",
+      "t": "NYG",
+      "h": "Wallner"
+     },
+     {
+      "n": "Malik Nabers",
+      "p": "WR",
+      "t": "NYG",
+      "h": "Colt45Johnson"
+     },
+     {
+      "n": "Darnell Mooney",
+      "p": "WR",
+      "t": "NYG",
+      "h": "Thnu"
+     },
+     {
+      "n": "Tyrone Tracy Jr.",
+      "p": "RB",
+      "t": "NYG",
+      "h": "triccster"
+     },
+     {
+      "n": "Cam Skattebo",
+      "p": "RB",
+      "t": "NYG",
+      "h": "triccster"
+     },
+     {
+      "n": "Devin Singletary",
+      "p": "RB",
+      "t": "NYG",
+      "h": "triccster"
+     }
+    ],
+    "managers": [
+     "BROCKSTARxD",
+     "Colt45Johnson",
+     "Jbird531",
+     "Thnu",
+     "Wallner",
+     "brettmn13",
+     "triccster"
+    ],
+    "note": "J.J. McCarthy's thumb is Jbird531's quarterback problem."
+   },
+   {
+    "headline": "Patriots' Drake Maye to remain out vs. Broncos but could return for season finale",
+    "url": "https://www.espn.com/nfl/story/_/id/50902045/patriots-qb-drake-maye-not-practicing-likely-vs-broncos",
+    "date": "2026-12-28",
+    "kind": "news",
+    "teams": [
+     "NE"
+    ],
+    "named": [
+     {
+      "n": "Drake Maye",
+      "p": "QB",
+      "t": "NE",
+      "h": "Jbird531"
+     },
+     {
+      "n": "Tommy DeVito",
+      "p": "QB",
+      "t": "NE",
+      "h": "Thnu"
+     }
+    ],
+    "lead": [
+     "Drake Maye"
+    ],
+    "ripple": [
+     {
+      "n": "Kyle Williams",
+      "p": "WR",
+      "t": "NE",
+      "h": "TuanonStan"
+     },
+     {
+      "n": "Romeo Doubs",
+      "p": "WR",
+      "t": "NE",
+      "h": "brettmn13"
+     },
+     {
+      "n": "Mack Hollins",
+      "p": "WR",
+      "t": "NE",
+      "h": "BROCKSTARxD"
+     },
+     {
+      "n": "Rhamondre Stevenson",
+      "p": "RB",
+      "t": "NE",
+      "h": "butterygoop"
+     },
+     {
+      "n": "A.J. Brown",
+      "p": "WR",
+      "t": "NE",
+      "h": "butterygoop"
+     },
+     {
+      "n": "Corey Kiner",
+      "p": "RB",
+      "t": "NE",
+      "h": "HillBillyWorm"
+     },
+     {
+      "n": "DeMario Douglas",
+      "p": "WR",
+      "t": "NE",
+      "h": "Colt45Johnson"
+     },
+     {
+      "n": "TreVeyon Henderson",
+      "p": "RB",
+      "t": "NE",
+      "h": "Colt45Johnson"
+     },
+     {
+      "n": "Efton Chism III",
+      "p": "WR",
+      "t": "NE",
+      "h": "Thnu"
+     },
+     {
+      "n": "Eli Raridon",
+      "p": "TE",
+      "t": "NE",
+      "h": "YoungBuck04"
+     },
+     {
+      "n": "Hunter Henry",
+      "p": "TE",
+      "t": "NE",
+      "h": "triccster"
+     }
+    ],
+    "managers": [
+     "BROCKSTARxD",
+     "Colt45Johnson",
+     "HillBillyWorm",
+     "Jbird531",
+     "Thnu",
+     "TuanonStan",
+     "YoungBuck04",
+     "brettmn13",
+     "butterygoop",
+     "triccster"
+    ],
+    "note": "Drake Maye staying out touches Jbird531, and Thnu is starting Tommy DeVito as set on December 30."
+   },
+   {
+    "headline": "Bears' Ben Johnson calls out Franklin's actions that led to Monangai injury",
+    "url": "https://www.espn.com/nfl/story/_/id/50913686/bears-ben-johnson-addresses-zaire-franklin-post-whistle-actions-injured-kyle-monangai",
+    "date": "2026-12-30",
+    "kind": "news",
+    "teams": [
+     "CHI",
+     "GB"
+    ],
+    "named": [
+     {
+      "n": "Kyle Monangai",
+      "p": "RB",
+      "t": "CHI",
+      "h": "Jbird531"
+     }
+    ],
+    "lead": [
+     "Kyle Monangai"
+    ],
+    "ripple": [
+     {
+      "n": "Colston Loveland",
+      "p": "TE",
+      "t": "CHI",
+      "h": "Jbird531"
+     },
+     {
+      "n": "Luther Burden III",
+      "p": "WR",
+      "t": "CHI",
+      "h": "TuanonStan"
+     },
+     {
+      "n": "D'Andre Swift",
+      "p": "RB",
+      "t": "CHI",
+      "h": "brettmn13"
+     },
+     {
+      "n": "Cole Kmet",
+      "p": "TE",
+      "t": "CHI",
+      "h": "butterygoop"
+     },
+     {
+      "n": "Caleb Williams",
+      "p": "QB",
+      "t": "CHI",
+      "h": "HillBillyWorm"
+     },
+     {
+      "n": "Rome Odunze",
+      "p": "WR",
+      "t": "CHI",
+      "h": "Colt45Johnson"
+     },
+     {
+      "n": "Sam Roush",
+      "p": "TE",
+      "t": "CHI",
+      "h": "YoungBuck04"
+     },
+     {
+      "n": "Roschon Johnson",
+      "p": "RB",
+      "t": "CHI",
+      "h": "YoungBuck04"
+     },
+     {
+      "n": "Zavion Thomas",
+      "p": "WR",
+      "t": "CHI",
+      "h": "YoungBuck04"
+     }
+    ],
+    "managers": [
+     "Colt45Johnson",
+     "HillBillyWorm",
+     "Jbird531",
+     "TuanonStan",
+     "YoungBuck04",
+     "brettmn13",
+     "butterygoop"
+    ],
+    "note": "The Bears' account of the Monangai injury matters to Jbird531."
+   },
+   {
+    "headline": "Cardinals sticking with QB Carson Beck despite 3 INTs vs. Saints",
+    "url": "https://www.espn.com/nfl/story/_/id/50904035/cardinals-qb-carson-beck-start-week-vs-raiders",
+    "date": "2026-12-28",
+    "kind": "news",
+    "teams": [
+     "ARI"
+    ],
+    "named": [
+     {
+      "n": "Carson Beck",
+      "p": "QB",
+      "t": "ARI",
+      "h": "DMsourbeer"
+     }
+    ],
+    "lead": [
+     "Carson Beck"
+    ],
+    "ripple": [
+     {
+      "n": "Trey Benson",
+      "p": "RB",
+      "t": "ARI",
+      "h": "Jbird531"
+     },
+     {
+      "n": "Michael Wilson",
+      "p": "WR",
+      "t": "ARI",
+      "h": "TuanonStan"
+     },
+     {
+      "n": "Reggie Virgil",
+      "p": "WR",
+      "t": "ARI",
+      "h": "brettmn13"
+     },
+     {
+      "n": "Harrison Wallace III",
+      "p": "WR",
+      "t": "ARI",
+      "h": "brettmn13"
+     },
+     {
+      "n": "Gardner Minshew II",
+      "p": "QB",
+      "t": "ARI",
+      "h": "butterygoop"
+     },
+     {
+      "n": "Trey McBride",
+      "p": "TE",
+      "t": "ARI",
+      "h": "butterygoop"
+     },
+     {
+      "n": "Josh Johnson",
+      "p": "QB",
+      "t": "ARI",
+      "h": "butterygoop"
+     },
+     {
+      "n": "Zonovan Knight",
+      "p": "RB",
+      "t": "ARI",
+      "h": "Wallner"
+     },
+     {
+      "n": "Tyler Allgeier",
+      "p": "RB",
+      "t": "ARI",
+      "h": "Wallner"
+     },
+     {
+      "n": "Jeremiyah Love",
+      "p": "RB",
+      "t": "ARI",
+      "h": "Thnu"
+     },
+     {
+      "n": "Kendrick Bourne",
+      "p": "WR",
+      "t": "ARI",
+      "h": "YoungBuck04"
+     },
+     {
+      "n": "James Conner",
+      "p": "RB",
+      "t": "ARI",
+      "h": "YoungBuck04"
+     },
+     {
+      "n": "Kedon Slovis",
+      "p": "QB",
+      "t": "ARI",
+      "h": "triccster"
+     }
+    ],
+    "managers": [
+     "DMsourbeer",
+     "Jbird531",
+     "Thnu",
+     "TuanonStan",
+     "Wallner",
+     "YoungBuck04",
+     "brettmn13",
+     "butterygoop",
+     "triccster"
+    ],
+    "note": "Carson Beck keeping the Arizona job is a DMsourbeer note."
+   },
+   {
+    "headline": "Commanders turn to another ex-49er to aid hurting WR corps, sign Jauan Jennings",
+    "url": "https://www.espn.com/nfl/story/_/id/50902991/commanders-sign-wr-jauan-jennings-practice-squad",
+    "date": "2026-12-28",
+    "kind": "news",
+    "teams": [
+     "WAS"
+    ],
+    "named": [
+     {
+      "n": "Jauan Jennings",
+      "p": "WR",
+      "t": "",
+      "h": "Colt45Johnson"
+     }
+    ],
+    "lead": [
+     "Jauan Jennings"
+    ],
+    "ripple": [
+     {
+      "n": "Devin Neal",
+      "p": "RB",
+      "t": "WAS",
+      "h": "Jbird531"
+     },
+     {
+      "n": "Luke McCaffrey",
+      "p": "WR",
+      "t": "WAS",
+      "h": "TuanonStan"
+     },
+     {
+      "n": "Rachaad White",
+      "p": "RB",
+      "t": "WAS",
+      "h": "TuanonStan"
+     },
+     {
+      "n": "Chig Okonkwo",
+      "p": "TE",
+      "t": "WAS",
+      "h": "TuanonStan"
+     },
+     {
+      "n": "Jayden Daniels",
+      "p": "QB",
+      "t": "WAS",
+      "h": "brettmn13"
+     },
+     {
+      "n": "Jacory Croskey-Merritt",
+      "p": "RB",
+      "t": "WAS",
+      "h": "brettmn13"
+     },
+     {
+      "n": "Jeremy McNichols",
+      "p": "RB",
+      "t": "WAS",
+      "h": "BROCKSTARxD"
+     },
+     {
+      "n": "Terry McLaurin",
+      "p": "WR",
+      "t": "WAS",
+      "h": "Wallner"
+     },
+     {
+      "n": "Treylon Burks",
+      "p": "WR",
+      "t": "WAS",
+      "h": "Wallner"
+     },
+     {
+      "n": "Austin Ekeler",
+      "p": "RB",
+      "t": "WAS",
+      "h": "HillBillyWorm"
+     },
+     {
+      "n": "Brandon Aiyuk",
+      "p": "WR",
+      "t": "WAS",
+      "h": "Thnu"
+     },
+     {
+      "n": "Marcus Mariota",
+      "p": "QB",
+      "t": "WAS",
+      "h": "YoungBuck04"
+     },
+     {
+      "n": "Stefon Diggs",
+      "p": "WR",
+      "t": "WAS",
+      "h": "YoungBuck04"
+     },
+     {
+      "n": "Antonio Williams",
+      "p": "WR",
+      "t": "WAS",
+      "h": "YoungBuck04"
+     }
+    ],
+    "managers": [
+     "BROCKSTARxD",
+     "Colt45Johnson",
+     "HillBillyWorm",
+     "Jbird531",
+     "Thnu",
+     "TuanonStan",
+     "Wallner",
+     "YoungBuck04",
+     "brettmn13"
+    ],
+    "note": "Washington signing Jauan Jennings touches Colt45Johnson, who rosters him."
+   },
+   {
+    "headline": "Giants' Cam Skattebo downplays MNF sideline exchange with John Harbaugh",
+    "url": "https://www.espn.com/nfl/story/_/id/50909579/cam-skattebo-downplays-john-harbaugh-sideline-exchange",
+    "date": "2026-12-29",
+    "kind": "news",
+    "teams": [
+     "NYG"
+    ],
+    "named": [
+     {
+      "n": "Cam Skattebo",
+      "p": "RB",
+      "t": "NYG",
+      "h": "triccster"
+     },
+     {
+      "n": "Tyrone Tracy Jr.",
+      "p": "RB",
+      "t": "NYG",
+      "h": "triccster"
+     }
+    ],
+    "lead": [
+     "Cam Skattebo"
+    ],
+    "ripple": [
+     {
+      "n": "J.J. McCarthy",
+      "p": "QB",
+      "t": "NYG",
+      "h": "Jbird531"
+     },
+     {
+      "n": "Theo Johnson",
+      "p": "TE",
+      "t": "NYG",
+      "h": "brettmn13"
+     },
+     {
+      "n": "Jameis Winston",
+      "p": "QB",
+      "t": "NYG",
+      "h": "brettmn13"
+     },
+     {
+      "n": "Malachi Fields",
+      "p": "WR",
+      "t": "NYG",
+      "h": "BROCKSTARxD"
+     },
+     {
+      "n": "Jaxson Dart",
+      "p": "QB",
+      "t": "NYG",
+      "h": "BROCKSTARxD"
+     },
+     {
+      "n": "Isaiah Likely",
+      "p": "TE",
+      "t": "NYG",
+      "h": "Wallner"
+     },
+     {
+      "n": "Malik Nabers",
+      "p": "WR",
+      "t": "NYG",
+      "h": "Colt45Johnson"
+     },
+     {
+      "n": "Darnell Mooney",
+      "p": "WR",
+      "t": "NYG",
+      "h": "Thnu"
+     },
+     {
+      "n": "Devin Singletary",
+      "p": "RB",
+      "t": "NYG",
+      "h": "triccster"
+     }
+    ],
+    "managers": [
+     "BROCKSTARxD",
+     "Colt45Johnson",
+     "Jbird531",
+     "Thnu",
+     "Wallner",
+     "brettmn13",
+     "triccster"
+    ],
+    "note": "Cam Skattebo's sideline exchange belongs to Triccster's lineup."
+   }
+  ]
+ },
+ "features": [
+  {
+   "id": "the-bracket",
+   "style": "article",
+   "place": "after-lead",
+   "label": "The bracket",
+   "title": "The bracket",
+   "dek": "",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Week 16"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Semifinal: Colt45Johnson 172.26, HillBillyWorm 127.22",
+      "Semifinal: butterygoop 111.7, Triccster 100.5",
+      "Fifth place: TuanonStan 141.7, DMsourbeer 123.04"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Week 17"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Title game: butterygoop against Colt45Johnson",
+      "Third place: HillBillyWorm against Triccster",
+      "Also playing: Wallner against Thnu, and Jbird531 against YoungBuck04"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "The [playoff picture](/playoff-picture) has the rest."
+    }
+   ]
+  },
+  {
+   "id": "title-game",
+   "style": "article",
+   "place": "after-lead",
+   "label": "The title game",
+   "title": "butterygoop against Colt45Johnson for the title",
+   "dek": "Seeds 1 and 2, and the two highest point totals.",
+   "blocks": [
+    {
+     "type": "table",
+     "cols": [
+      "",
+      "butterygoop",
+      "Colt45Johnson"
+     ],
+     "rows": [
+      [
+       "Seed",
+       "2",
+       "1"
+      ],
+      [
+       "Regular season",
+       "11-3",
+       "13-1"
+      ],
+      [
+       "Points for",
+       "2367.24",
+       "2500.5"
+      ],
+      [
+       "All-time, regular season",
+       "47-23",
+       "47-23"
+      ],
+      [
+       "Titles before",
+       "1",
+       "1"
+      ],
+      [
+       "Finals before",
+       "2",
+       "2"
+      ],
+      [
+       "Projected, as set December 30",
+       "164.99",
+       "189.0"
+      ],
+      [
+       "Win chance",
+       "41%",
+       "59%"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "butterygoop advanced with 26.14 from Josh Allen, 16.9 from Chris Olave and 15.5 from Blake Corum. Colt45Johnson had Jaxon Smith-Njigba at 27.2, Ashton Jeanty at 24.7 and Jahmyr Gibbs at 23.4."
+    },
+    {
+     "type": "p",
+     "text": "Colt45Johnson leads the regular season series 3-2 and won their only playoff meeting. Their last meeting, week 11 this year, also went to Colt45Johnson, 211.10 to 172.32. butterygoop holds the biggest margin, 91.72."
+    },
+    {
+     "type": "p",
+     "text": "Bench options for butterygoop: Drake London (15.4 projected), Khalil Shakir (12.41), Sam LaPorta (12.28) and Kyren Williams (10.31)."
+    },
+    {
+     "type": "p",
+     "text": "Bench options for Colt45Johnson: Kirk Cousins (16.23) and Daniel Jones (12.1) at quarterback, Rico Dowdle (9.9) and AJ Barner (9.42)."
+    },
+    {
+     "type": "list",
+     "items": [
+      "CeeDee Lamb, butterygoop's starter: concussion in week 16, must clear the protocol to play week 17 (FantasyPros news, December 28).",
+      "Drake London, butterygoop's bench: trending toward playing Sunday after a concussion kept him out of week 16 (FantasyPros news, December 30).",
+      "Jahmyr Gibbs, Colt45Johnson's starter: hip contusion Monday night, does not seem in danger of missing time (FantasyPros news).",
+      "Saquon Barkley, butterygoop's bench: IR, neck, as of Wednesday.",
+      "Darren Waller, butterygoop's bench: knee, not practicing as of December 24."
+     ]
+    },
+    {
+     "type": "fold",
+     "summary": "Both lineups as set on December 30",
+     "blocks": [
+      {
+       "type": "table",
+       "cols": [
+        "Slot",
+        "butterygoop",
+        "NFL",
+        "Projection"
+       ],
+       "rows": [
+        [
+         "QB",
+         "C.J. Stroud",
+         "at GB",
+         "14.32"
+        ],
+        [
+         "RB",
+         "Blake Corum",
+         "at TB",
+         "16.84"
+        ],
+        [
+         "RB",
+         "Rhamondre Stevenson",
+         "vs DEN",
+         "14.53"
+        ],
+        [
+         "WR",
+         "Chris Olave",
+         "at ATL",
+         "15.48"
+        ],
+        [
+         "WR",
+         "CeeDee Lamb",
+         "vs NYG",
+         "18.80"
+        ],
+        [
+         "WR",
+         "Nico Collins",
+         "at GB",
+         "13.11"
+        ],
+        [
+         "TE",
+         "Trey McBride",
+         "vs LV",
+         "19.47"
+        ],
+        [
+         "FLEX",
+         "Jaylen Warren",
+         "at TEN",
+         "12.36"
+        ],
+        [
+         "FLEX",
+         "Javonte Williams",
+         "vs NYG",
+         "14.47"
+        ],
+        [
+         "SFLX",
+         "Josh Allen",
+         "at MIA",
+         "25.60"
+        ]
+       ]
+      },
+      {
+       "type": "table",
+       "cols": [
+        "Slot",
+        "Colt45Johnson",
+        "NFL",
+        "Projection"
+       ],
+       "rows": [
+        [
+         "QB",
+         "Joe Burrow",
+         "vs BAL",
+         "26.19"
+        ],
+        [
+         "RB",
+         "Jahmyr Gibbs",
+         "at CHI",
+         "24.17"
+        ],
+        [
+         "RB",
+         "Chuba Hubbard",
+         "vs SEA",
+         "17.15"
+        ],
+        [
+         "WR",
+         "Jaxon Smith-Njigba",
+         "at CAR",
+         "24.98"
+        ],
+        [
+         "WR",
+         "Malik Nabers",
+         "at DAL",
+         "16.21"
+        ],
+        [
+         "WR",
+         "Rome Odunze",
+         "vs DET",
+         "14.85"
+        ],
+        [
+         "TE",
+         "George Kittle",
+         "vs PHI",
+         "15.27"
+        ],
+        [
+         "FLEX",
+         "Ashton Jeanty",
+         "at ARI",
+         "15.31"
+        ],
+        [
+         "FLEX",
+         "Jameson Williams",
+         "at CHI",
+         "13.32"
+        ],
+        [
+         "SFLX",
+         "Dak Prescott",
+         "vs NYG",
+         "21.56"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "third-place",
+   "style": "article",
+   "place": "after-lead",
+   "label": "Third place",
+   "title": "HillBillyWorm against Triccster for third",
+   "dek": "",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "HillBillyWorm is the fourth seed at 8-6 with 1916.74 points. Triccster is the third seed at 9-5 with 1879.2. Neither has a title. As set on December 30 the projection is 132.77 to 122.81 and the win chance is HillBillyWorm 61%, Triccster 39%."
+    },
+    {
+     "type": "p",
+     "text": "HillBillyWorm lost with Tetairoa McMillan at 21.7 and Justin Herbert at 18.92. Triccster lost with Audric Estime's 23.7 on the bench."
+    },
+    {
+     "type": "p",
+     "text": "They split the 2 meetings this season. Triccster won the last one, week 14, 140.64 to 136.28. HillBillyWorm has the bigger margin, 26.66. There is no playoff history."
+    },
+    {
+     "type": "list",
+     "items": [
+      "HillBillyWorm's bench: Trevor Lawrence (17.92 projected) and Sam Darnold (16.39) are bench options over Justin Herbert. Bijan Robinson (17.39 projected) missed week 16 with a knee and practiced Wednesday (FantasyPros news, December 30). Zach Charbonnet (14.31) is in concussion protocol with the team optimistic for week 17, and Pat Freiermuth (10.88) is hopeful to return (both FantasyPros news, December 28). Brian Thomas Jr. is Questionable with a hamstring as of Wednesday.",
+      "Triccster's bench: Tyrone Tracy Jr. (12.41) and Audric Estime (11.29) are the options. Tyler Shough will not play week 17 (FantasyPros news, December 28). Bucky Irving missed week 16 with an ankle. Kedon Slovis is day-to-day with an abdomen (FantasyPros news)."
+     ]
+    },
+    {
+     "type": "fold",
+     "summary": "Both lineups as set on December 30",
+     "blocks": [
+      {
+       "type": "table",
+       "cols": [
+        "Slot",
+        "HillBillyWorm",
+        "NFL",
+        "Projection"
+       ],
+       "rows": [
+        [
+         "QB",
+         "Caleb Williams",
+         "vs DET",
+         "19.93"
+        ],
+        [
+         "RB",
+         "RJ Harvey",
+         "at NE",
+         "9.59"
+        ],
+        [
+         "RB",
+         "Bhayshul Tuten",
+         "vs WAS",
+         "12.25"
+        ],
+        [
+         "WR",
+         "Tetairoa McMillan",
+         "vs SEA",
+         "14.76"
+        ],
+        [
+         "WR",
+         "Tee Higgins",
+         "vs BAL",
+         "19.52"
+        ],
+        [
+         "WR",
+         "Matthew Golden",
+         "vs HOU",
+         "16.45"
+        ],
+        [
+         "TE",
+         "Juwan Johnson",
+         "at ATL",
+         "9.43"
+        ],
+        [
+         "FLEX",
+         "Brian Robinson Jr.",
+         "vs NO",
+         "5.72"
+        ],
+        [
+         "FLEX",
+         "Jalen Coker",
+         "vs SEA",
+         "11.00"
+        ],
+        [
+         "SFLX",
+         "Justin Herbert",
+         "vs KC",
+         "14.13"
+        ]
+       ]
+      },
+      {
+       "type": "table",
+       "cols": [
+        "Slot",
+        "Triccster",
+        "NFL",
+        "Projection"
+       ],
+       "rows": [
+        [
+         "QB",
+         "Jared Goff",
+         "at CHI",
+         "15.99"
+        ],
+        [
+         "RB",
+         "Jonah Coleman",
+         "at NE",
+         "12.71"
+        ],
+        [
+         "RB",
+         "Derrick Henry",
+         "at CIN",
+         "11.14"
+        ],
+        [
+         "WR",
+         "Ja'Marr Chase",
+         "vs BAL",
+         "21.33"
+        ],
+        [
+         "WR",
+         "Jaylen Waddle",
+         "at NE",
+         "9.72"
+        ],
+        [
+         "WR",
+         "Jakobi Meyers",
+         "vs WAS",
+         "8.47"
+        ],
+        [
+         "TE",
+         "Harold Fannin Jr.",
+         "vs IND",
+         "13.69"
+        ],
+        [
+         "FLEX",
+         "Braelon Allen",
+         "vs MIN",
+         "9.38"
+        ],
+        [
+         "FLEX",
+         "Cam Skattebo",
+         "at DAL",
+         "10.90"
+        ],
+        [
+         "SFLX",
+         "Hunter Henry",
+         "vs DEN",
+         "9.47"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "primetime",
+   "style": "article",
+   "place": "after-lead",
+   "label": "Primetime",
+   "title": "Night games",
+   "dek": "",
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Week 16, looking back"
+    },
+    {
+     "type": "p",
+     "text": "Monday night flipped a semifinal, as above."
+    },
+    {
+     "type": "list",
+     "items": [
+      "butterygoop over Triccster: without Thursday night, Triccster wins by 7.16. Without Friday night, by 4.3.",
+      "TuanonStan over DMsourbeer: without Sunday night, DMsourbeer wins by 12.64.",
+      "Thnu over YoungBuck04: without Thursday night, YoungBuck04 wins by 9.64."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Week 17, looking ahead"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Title game: butterygoop has 1 starter on Sunday night and 2 on Monday. Colt45Johnson has 1 on Thursday.",
+      "Third place: HillBillyWorm has 1 starter in each of Thursday, Washington at Jacksonville, Kansas City at Los Angeles, Sunday night and Monday. Triccster has 2 on Thursday, 1 in Washington at Jacksonville and 3 on Sunday night.",
+      "Wallner against Thnu: Wallner has 1 on Thursday, Washington at Jacksonville, Kansas City at Los Angeles and Sunday night. Thnu has 1 on Thursday, 2 on Sunday night and 2 on Monday.",
+      "Jbird531 against YoungBuck04: YoungBuck04 has 1 on Thursday, 1 in Washington at Jacksonville and 2 in Kansas City at Los Angeles. Jbird531 has 1 in each of those two Saturday games and 1 on Monday."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "week-16-elsewhere",
+   "style": "article",
+   "place": "after-lead",
+   "label": "Week 16 elsewhere",
+   "title": "Week 16 elsewhere",
+   "dek": "",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "TuanonStan: took fifth place, with 31.6 from Samaje Perine. No week 17 game.",
+      "DMsourbeer: lost the fifth place game by 18.66. No week 17 game.",
+      "Wallner: beat Jbird531 by 41.64 and gets Thnu, projected 133.91 to 94.66.",
+      "Thnu: won the closest game on file and draws Wallner. Thnu won their week 8 meeting, 140.60 to 132.88.",
+      "Jbird531: meets YoungBuck04 and is projected 73.71 to 115.84 as set December 30. J.J. McCarthy is Out with a fractured thumb as of Wednesday and Kyle Monangai has an MCL sprain (FantasyPros news). Both are in the lineup as set, with Tyler Warren and Jordan Addison on the bench.",
+      "YoungBuck04: lost the closest game on file, with Antonio Williams's 21.3 on the bench. Jbird531 is next.",
+      "brettmn13: beat BROCKSTARxD 115.8 to 88.42. No week 17 game.",
+      "BROCKSTARxD: season complete with that loss."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "position-groups",
+   "style": "article",
+   "place": "after-lead",
+   "label": "Position groups",
+   "title": "Position groups, through week 16",
+   "dek": "",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Two views. From the lineup is what a manager's starters banked at the spot. On paper is every point the current roster's players have scored on any roster in this league this season."
+    },
+    {
+     "type": "table",
+     "cols": [
+      "Spot",
+      "Most from the lineup",
+      "Least from the lineup",
+      "Best room on paper"
+     ],
+     "rows": [
+      [
+       "QB",
+       "Colt45Johnson 684.76, butterygoop 629.28, DMsourbeer 597.24",
+       "Thnu 247.06, TuanonStan 316.94",
+       "Colt45Johnson 1046.02"
+      ],
+      [
+       "RB",
+       "Colt45Johnson 898.80, brettmn13 814.10, Triccster 754.38",
+       "Jbird531 292.60, YoungBuck04 299.30",
+       "Colt45Johnson 1256.30"
+      ],
+      [
+       "WR",
+       "Colt45Johnson 992.26, TuanonStan 968.68, butterygoop 947.10",
+       "brettmn13 419.00, Thnu 470.36",
+       "butterygoop 1691.70"
+      ],
+      [
+       "TE",
+       "butterygoop 369.10, Jbird531 355.80, Thnu 337.60",
+       "brettmn13 136.40, HillBillyWorm 183.80",
+       "DMsourbeer 746.60"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Colt45Johnson leads the lineup view at quarterback, running back and receiver."
+    }
+   ]
+  },
+  {
+   "id": "on-ir",
+   "style": "article",
+   "place": "after-lead",
+   "label": "On IR",
+   "title": "On IR",
+   "dek": "",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Each team has 2 IR slots."
+    },
+    {
+     "type": "list",
+     "items": [
+      "BROCKSTARxD: Terrance Ferguson, Alec Pierce",
+      "DMsourbeer: David Montgomery, De'Von Achane",
+      "HillBillyWorm: Jayden Higgins, Jadarian Price",
+      "Colt45Johnson: Trey Lance, Jake Tonges",
+      "Thnu: Jayden Reed, Davante Adams",
+      "YoungBuck04: James Conner, Malik Davis",
+      "Triccster: Michael Penix Jr., Ricky Pearsall",
+      "butterygoop: A.J. Brown, with 1 slot open",
+      "Wallner: Terry McLaurin, with 1 slot open"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Jbird531, TuanonStan and brettmn13 have both slots open."
+    }
+   ]
+  },
+  {
+   "id": "records",
+   "style": "article",
+   "place": "after-lead",
+   "label": "Records",
+   "title": "The closest game on file",
+   "dek": "",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Thnu 85.42, YoungBuck04 85.16. The 0.26 margin is the closest game in league history.",
+      "Thnu's score is the fourth-fewest points in a winning score."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Marks run from 2022 and include playoff and consolation games. The [record book](/record-book) has the rest."
+    }
+   ]
+  }
+ ],
+ "power": {
+  "through_week": 14,
+  "dynasty": true,
+  "teams": [
+   {
+    "h": "Colt45Johnson",
+    "rank": 1,
+    "prev": 1,
+    "ros_rank": 9,
+    "ppg_rank": 1,
+    "allplay": 0.877,
+    "dyn_rank": 3
+   },
+   {
+    "h": "butterygoop",
+    "rank": 2,
+    "prev": 2,
+    "ros_rank": 5,
+    "ppg_rank": 2,
+    "allplay": 0.877,
+    "dyn_rank": 1
+   },
+   {
+    "h": "HillBillyWorm",
+    "rank": 3,
+    "prev": 3,
+    "ros_rank": 8,
+    "ppg_rank": 3,
+    "allplay": 0.571,
+    "dyn_rank": 2
+   },
+   {
+    "h": "triccster",
+    "rank": 4,
+    "prev": 5,
+    "ros_rank": 12,
+    "ppg_rank": 4,
+    "allplay": 0.584,
+    "dyn_rank": 6
+   },
+   {
+    "h": "Wallner",
+    "rank": 5,
+    "prev": 6,
+    "ros_rank": 6,
+    "ppg_rank": 5,
+    "allplay": 0.487,
+    "dyn_rank": 4
+   },
+   {
+    "h": "DMsourbeer",
+    "rank": 6,
+    "prev": 4,
+    "ros_rank": 7,
+    "ppg_rank": 6,
+    "allplay": 0.468,
+    "dyn_rank": 7
+   },
+   {
+    "h": "TuanonStan",
+    "rank": 7,
+    "prev": 8,
+    "ros_rank": 2,
+    "ppg_rank": 7,
+    "allplay": 0.481,
+    "dyn_rank": 5
+   },
+   {
+    "h": "BROCKSTARxD",
+    "rank": 8,
+    "prev": 7,
+    "ros_rank": 4,
+    "ppg_rank": 8,
+    "allplay": 0.481,
+    "dyn_rank": 8
+   },
+   {
+    "h": "YoungBuck04",
+    "rank": 9,
+    "prev": 9,
+    "ros_rank": 11,
+    "ppg_rank": 9,
+    "allplay": 0.318,
+    "dyn_rank": 12
+   },
+   {
+    "h": "brettmn13",
+    "rank": 10,
+    "prev": 12,
+    "ros_rank": 3,
+    "ppg_rank": 10,
+    "allplay": 0.351,
+    "dyn_rank": 10
+   },
+   {
+    "h": "Thnu",
+    "rank": 11,
+    "prev": 10,
+    "ros_rank": 10,
+    "ppg_rank": 11,
+    "allplay": 0.273,
+    "dyn_rank": 11
+   },
+   {
+    "h": "Jbird531",
+    "rank": 12,
+    "prev": 11,
+    "ros_rank": 1,
+    "ppg_rank": 12,
+    "allplay": 0.234,
+    "dyn_rank": 9
+   }
+  ]
+ },
+ "board": {
+  "review": [
+   {
+    "id": "hot",
+    "title": "Hot hand",
+    "note": "Points per game over the last three weeks against the season average.",
+    "cols": [
+     "Team",
+     "Last 3",
+     "Season",
+     "Change"
+    ],
+    "rows": [
+     [
+      "@@YoungBuck04",
+      134.8,
+      116.3,
+      18.5
+     ],
+     [
+      "@@BROCKSTARxD",
+      136.6,
+      125.3,
+      11.2
+     ],
+     [
+      "@@brettmn13",
+      118.2,
+      113.2,
+      5.0
+     ]
+    ],
+    "race": false
+   },
+   {
+    "id": "coach",
+    "title": "Coach of the year",
+    "note": "Average lineup efficiency: started points as a share of the best possible lineup each week. Wire flips: losses one free agent would have turned into wins.",
+    "cols": [
+     "Team",
+     "Efficiency",
+     "Weeks",
+     "Wire flips"
+    ],
+    "rows": [
+     [
+      "@@Colt45Johnson",
+      "89.6%",
+      14,
+      1
+     ],
+     [
+      "@@BROCKSTARxD",
+      "86.2%",
+      14,
+      3
+     ],
+     [
+      "@@TuanonStan",
+      "86.1%",
+      14,
+      1
+     ]
+    ],
+    "race": true
+   },
+   {
+    "id": "pickup",
+    "title": "Pickup of the year",
+    "note": "Waiver and free-agent adds this season, by points scored in that team's starting lineup since.",
+    "cols": [
+     "Team",
+     "Player",
+     "Started pts",
+     "Starts",
+     "FAAB"
+    ],
+    "rows": [
+     [
+      "@@Jbird531",
+      "Caleb Douglas",
+      63.3,
+      7,
+      "-"
+     ],
+     [
+      "@@YoungBuck04",
+      "Tyler Higbee",
+      57.5,
+      7,
+      "$51"
+     ],
+     [
+      "@@Wallner",
+      "Tyler Huntley",
+      52.6,
+      3,
+      "-"
+     ]
+    ],
+    "race": true
+   },
+   {
+    "id": "gm",
+    "title": "GM of the year",
+    "note": "Points started this season by players brought in by trade or off the wire, not the draft. Wire pts missed: each week's best possible free-agent upgrade over a starter, added up.",
+    "cols": [
+     "Team",
+     "Started pts",
+     "Players used",
+     "Wire pts missed"
+    ],
+    "rows": [
+     [
+      "@@butterygoop",
+      423.5,
+      3,
+      161.1
+     ],
+     [
+      "@@brettmn13",
+      403.5,
+      11,
+      215.9
+     ],
+     [
+      "@@triccster",
+      366.2,
+      3,
+      216.3
+     ]
+    ],
+    "race": true
+   },
+   {
+    "id": "gotaway",
+    "title": "The one that got away",
+    "note": "Players cut this season, by points they have since scored in someone else's starting lineup.",
+    "cols": [
+     "Cut by",
+     "Player",
+     "Pos",
+     "Week",
+     "Now starting for",
+     "Pts since"
+    ],
+    "rows": [
+     [
+      "@@Wallner",
+      "Tyler Higbee",
+      "TE",
+      1,
+      "@@YoungBuck04",
+      57.5
+     ],
+     [
+      "@@Jbird531",
+      "Kendre Miller",
+      "RB",
+      1,
+      "@@YoungBuck04",
+      24.7
+     ],
+     [
+      "@@Wallner",
+      "Noah Fant",
+      "TE",
+      1,
+      "@@Thnu",
+      19.8
+     ]
+    ],
+    "race": false
+   },
+   {
+    "id": "regret",
+    "title": "Bench regret",
+    "note": "Points left on the bench all season: the best lineup each week on real points, minus the lineup that was started.",
+    "cols": [
+     "Team",
+     "Points left",
+     "Lineup efficiency"
+    ],
+    "rows": [
+     [
+      "@@HillBillyWorm",
+      479.3,
+      "81%"
+     ],
+     [
+      "@@Wallner",
+      451.2,
+      "80%"
+     ],
+     [
+      "@@butterygoop",
+      447.7,
+      "84%"
+     ]
+    ],
+    "race": false
+   },
+   {
+    "id": "beatproj",
+    "title": "Who beats Sleeper's projections",
+    "note": "Points from started players this season against what Sleeper projected for those same players.",
+    "cols": [
+     "Team",
+     "Scored",
+     "Projected",
+     "Over / under"
+    ],
+    "rows": [
+     [
+      "@@Colt45Johnson",
+      2500.5,
+      2262.4,
+      238.1
+     ],
+     [
+      "@@YoungBuck04",
+      1628.7,
+      1600.1,
+      28.6
+     ],
+     [
+      "@@BROCKSTARxD",
+      1754.8,
+      1763.6,
+      -8.8
+     ]
+    ],
+    "race": false
+   },
+   {
+    "id": "tep",
+    "title": "TE premium payoff",
+    "note": "Extra points this season from the +0.5 per TE catch, started tight ends only.",
+    "cols": [
+     "Team",
+     "Premium pts",
+     "Top earner"
+    ],
+    "rows": [
+     [
+      "@@Jbird531",
+      65.0,
+      "Tyler Warren"
+     ],
+     [
+      "@@butterygoop",
+      63.0,
+      "Trey McBride"
+     ],
+     [
+      "@@YoungBuck04",
+      48.5,
+      "T.J. Hockenson"
+     ]
+    ],
+    "race": false
+   }
+  ],
+  "ahead": [
+   {
+    "id": "locks",
+    "title": "Locks and long shots",
+    "note": "Playoff chances from 10,000 simulated seasons, and the move since week 1.",
+    "cols": [
+     "Team",
+     "Playoffs",
+     "Status",
+     "Since week 1"
+    ],
+    "rows": [
+     [
+      "@@Colt45Johnson",
+      "100.0%",
+      "Lock",
+      "+12.6"
+     ],
+     [
+      "@@butterygoop",
+      "100.0%",
+      "Lock",
+      "+16.7"
+     ],
+     [
+      "@@HillBillyWorm",
+      "100.0%",
+      "Lock",
+      0.0
+     ],
+     [
+      "@@triccster",
+      "100.0%",
+      "Lock",
+      "+55.3"
+     ],
+     [
+      "@@TuanonStan",
+      "100.0%",
+      "Lock",
+      "+38.8"
+     ],
+     [
+      "@@DMsourbeer",
+      "100.0%",
+      "Lock",
+      "+81.8"
+     ],
+     [
+      "@@Wallner",
+      "0.0%",
+      "Long shot",
+      -23.6
+     ],
+     [
+      "@@BROCKSTARxD",
+      "0.0%",
+      "Long shot",
+      0.0
+     ],
+     [
+      "@@Thnu",
+      "0.0%",
+      "Long shot",
+      0.0
+     ],
+     [
+      "@@YoungBuck04",
+      "0.0%",
+      "Long shot",
+      -27.4
+     ],
+     [
+      "@@brettmn13",
+      "0.0%",
+      "Long shot",
+      -33.3
+     ],
+     [
+      "@@Jbird531",
+      "0.0%",
+      "Long shot",
+      -98.4
+     ]
+    ],
+    "race": false
+   },
+   {
+    "id": "quadrant",
+    "title": "Contender or rebuilder",
+    "note": "This year: rest-of-season projection rank. Future: FantasyPros dynasty roster value rank. Age: average age of rostered QB, RB, WR and TE.",
+    "cols": [
+     "Team",
+     "This year",
+     "Future",
+     "Avg age",
+     "Window"
+    ],
+    "rows": [
+     [
+      "@@butterygoop",
+      5,
+      1,
+      27.3,
+      "Dynasty power"
+     ],
+     [
+      "@@TuanonStan",
+      2,
+      5,
+      25.6,
+      "Dynasty power"
+     ],
+     [
+      "@@HillBillyWorm",
+      8,
+      2,
+      25.3,
+      "Built for later"
+     ]
+    ],
+    "race": false
+   },
+   {
+    "id": "capital",
+    "title": "Draft capital",
+    "note": "Picks owned for 2027 to 2029, from Sleeper's traded-pick ledger. Sorted with earlier rounds worth more.",
+    "cols": [
+     "Team",
+     "1sts",
+     "2nds",
+     "Total",
+     "By year"
+    ],
+    "rows": [
+     [
+      "@@Jbird531",
+      5,
+      7,
+      18,
+      "27:10 28:4 29:4"
+     ],
+     [
+      "@@brettmn13",
+      6,
+      3,
+      14,
+      "27:5 28:5 29:4"
+     ],
+     [
+      "@@Thnu",
+      3,
+      4,
+      13,
+      "27:5 28:4 29:4"
+     ]
+    ],
+    "race": false
+   }
+  ]
+ },
+ "links": [
+  {
+   "href": "/trackers",
+   "label": "League trackers",
+   "why": "Season races, the trade market, bench depth and bye-week danger."
+  },
+  {
+   "href": "/standings",
+   "label": "Standings, with a median toggle",
+   "why": "Flip between head-to-head and a league-median game and see who moves."
+  },
+  {
+   "href": "/preview",
+   "label": "Week 17 preview",
+   "why": "Every matchup with win odds and the head-to-head history."
+  },
+  {
+   "href": "/rivalries",
+   "label": "Rivalries",
+   "why": "Every series, game by game."
+  },
+  {
+   "href": "/record-book",
+   "label": "Record book",
+   "why": "The highs, lows and blowouts on record."
+  },
+  {
+   "href": "/transactions",
+   "label": "Transactions",
+   "why": "Every add, drop and trade this season."
+  }
+ ]
+}
