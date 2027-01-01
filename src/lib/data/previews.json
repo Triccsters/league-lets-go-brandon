@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T13:15:29+00:00",
+ "generated": "2027-01-01T13:15:32+00:00",
  "season": 2026,
  "week": 17,
  "playoff": true,
@@ -35,8 +35,8 @@
     ]
    },
    "proj": {
-    "Jbird531": 106.09,
-    "YoungBuck04": 118.05
+    "Jbird531": 106.22,
+    "YoungBuck04": 118.22
    },
    "h2h": {
     "Jbird531": 0,
@@ -65,7 +65,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50885832/nfl-braces-historically-busy-offseason-qbs",
      "date": "2026-12-27",
      "both": true,
-     "score": 24.0,
+     "score": 23.0,
      "touches": {
       "YoungBuck04": [
        {
@@ -122,29 +122,6 @@
      }
     },
     {
-     "headline": "Steelers to start QB Drew Allar in Week 17 after rookie replaces Will Howard",
-     "url": "https://www.espn.com/nfl/story/_/id/50896428/steelers-stick-drew-allar-qb1-week-17",
-     "date": "2026-12-28",
-     "both": true,
-     "score": 18.0,
-     "touches": {
-      "Jbird531": [
-       {
-        "n": "Germie Bernard",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ],
-      "YoungBuck04": [
-       {
-        "n": "Mason Rudolph",
-        "p": "QB",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
      "headline": "Saints QB Tyler Shough placed on IR, to remain starter in '27, says Kellen Moore",
      "url": "https://www.espn.com/nfl/story/_/id/50923654/saints-qb-shough-placed-ir-remain-starter-2027",
      "date": "2026-12-30",
@@ -166,13 +143,36 @@
        }
       ]
      }
+    },
+    {
+     "headline": "Steelers to start QB Drew Allar in Week 17 after rookie replaces Will Howard",
+     "url": "https://www.espn.com/nfl/story/_/id/50896428/steelers-stick-drew-allar-qb1-week-17",
+     "date": "2026-12-28",
+     "both": true,
+     "score": 17.0,
+     "touches": {
+      "Jbird531": [
+       {
+        "n": "Germie Bernard",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ],
+      "YoungBuck04": [
+       {
+        "n": "Mason Rudolph",
+        "p": "QB",
+        "how": "ripple"
+       }
+      ]
+     }
     }
    ]
   },
   {
    "a": "butterygoop",
    "b": "Colt45Johnson",
-   "a_win": 40.6,
+   "a_win": 41.0,
    "rec": {
     "butterygoop": [
      11,
@@ -200,8 +200,8 @@
     ]
    },
    "proj": {
-    "butterygoop": 161.21,
-    "Colt45Johnson": 172.68
+    "butterygoop": 161.6,
+    "Colt45Johnson": 172.58
    },
    "h2h": {
     "butterygoop": 2,
@@ -230,7 +230,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50885832/nfl-braces-historically-busy-offseason-qbs",
      "date": "2026-12-27",
      "both": true,
-     "score": 24.0,
+     "score": 23.0,
      "touches": {
       "Colt45Johnson": [
        {
@@ -291,7 +291,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50896428/steelers-stick-drew-allar-qb1-week-17",
      "date": "2026-12-28",
      "both": true,
-     "score": 18.0,
+     "score": 17.0,
      "touches": {
       "butterygoop": [
        {
@@ -375,8 +375,8 @@
     ]
    },
    "proj": {
-    "Wallner": 132.11,
-    "Thnu": 112.83
+    "Wallner": 132.23,
+    "Thnu": 113.04
    },
    "h2h": {
     "Wallner": 0,
@@ -485,22 +485,22 @@
      }
     },
     {
-     "headline": "Giants QB J.J. McCarthy has fractured thumb, to miss a 'few weeks'",
-     "url": "https://www.espn.com/nfl/story/_/id/50910489/sources-giants-qb-jj-mccarthy-fractured-thumb",
+     "headline": "Jets QB Geno Smith: 'No place' in NFL for hit by Patriots' Milton Williams",
+     "url": "https://www.espn.com/nfl/story/_/id/50921863/jets-qb-smith-no-place-nfl-hit-patriots-dt-williams",
      "date": "2026-12-30",
      "both": true,
-     "score": 17.0,
+     "score": 16.0,
      "touches": {
       "Wallner": [
        {
-        "n": "Isaiah Likely",
-        "p": "TE",
+        "n": "Garrett Wilson",
+        "p": "WR",
         "how": "ripple"
        }
       ],
       "Thnu": [
        {
-        "n": "Darnell Mooney",
+        "n": "Tim Patrick",
         "p": "WR",
         "how": "ripple"
        }
@@ -512,7 +512,7 @@
   {
    "a": "HillBillyWorm",
    "b": "triccster",
-   "a_win": 61.1,
+   "a_win": 61.2,
    "rec": {
     "HillBillyWorm": [
      8,
@@ -540,8 +540,8 @@
     ]
    },
    "proj": {
-    "HillBillyWorm": 140.08,
-    "triccster": 126.49
+    "HillBillyWorm": 140.11,
+    "triccster": 126.37
    },
    "h2h": {
     "HillBillyWorm": 1,
@@ -570,7 +570,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50885832/nfl-braces-historically-busy-offseason-qbs",
      "date": "2026-12-27",
      "both": true,
-     "score": 24.0,
+     "score": 23.0,
      "touches": {
       "HillBillyWorm": [
        {
@@ -708,6 +708,6 @@
  "league_note": "",
  "byline": "",
  "note": "Win chances use each team's scoring this season, pulled toward last season while the sample is small.",
- "nfl_read_at": "2026-12-31T13:15+00:00",
+ "nfl_read_at": "2027-01-01T13:15+00:00",
  "nfl_note": "NFL headlines from ESPN that touch a player on either roster. A 'ripple' player was not in the headline; he plays on that NFL offence, so the story moves his value too."
 }
